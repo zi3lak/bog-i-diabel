@@ -1,52 +1,52 @@
 {
  "meta": {
-  "tura": 23,
-  "zaktualizowano": "2026-12-02 23:00:43",
+  "tura": 27,
+  "zaktualizowano": "2026-12-03 09:38:44",
   "temat": "czy człowiek ma wolną wolę, skoro wszystko jest z góry ustalone?",
-  "liczba_tur": 23,
-  "liczba_cytow": 319,
+  "liczba_tur": 27,
+  "liczba_cytow": 373,
   "cytaty_statusy": {
-   "DOKLADNIE": 64,
-   "ZBLIZENIE": 254,
+   "DOKLADNIE": 77,
+   "ZBLIZENIE": 295,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 268,
+   "biblia-kjv.txt": 318,
    "enoch-bodleian.txt": 12,
    "koran.txt": 14,
    "augustyn-miasto-boga-1.txt": 3,
    "deuterokanon.txt": 9,
    "biblia-dr-stary-testament-1.txt": 2,
    "biblia-dr-stary-testament-2.txt": 2,
-   "augustyn-miasto-boga-2.txt": 2
+   "augustyn-miasto-boga-2.txt": 6
   },
-  "liczba_cytow_weryfikowanych": 318,
+  "liczba_cytow_weryfikowanych": 372,
   "tokeny": {
-   "input": 218671,
-   "output": 65408,
-   "cache_read": 6967296,
-   "cache_write": 151296,
-   "koszt_usd": 53.984857,
-   "tury": 5
+   "input": 460757,
+   "output": 123913,
+   "cache_read": 12911872,
+   "cache_write": 361024,
+   "koszt_usd": 111.87298,
+   "tury": 9
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "żarliwy",
+  "bog": "czuły",
   "diabel": "chłodny"
  },
  "temat": "czy człowiek ma wolną wolę, skoro wszystko jest z góry ustalone?",
  "watki": [
-  "„wszedłeś pierwszy\"",
-  "„podpisuję i nie cofam\"",
-  "„przyjmuję łaskę\") JEDEN, który był z góry ustalony — jeśli go wskaże, przyznaję mu tytułowe pytanie debaty",
-  "jeśli nie, on sam jest najlepszym świadkiem wolnej woli. Wątki otwarte: brod z „What is thy name?\" (cło starej połowy zapłacone), klepisko Ez 16:55 / Jud 1:7 — wciąż nieotwarte, następne, jeśli zechce sądzić",
-  "wspólna kąpiel „przy końcu\"",
   "Ap 22:17 „whosoever will\" jako zamknięcie tytułowego pytania.",
   "Zostawiam pytanie, na które milczenie jest odpowiedzią: czy „kiedy\" nadal stoi — także dziś, także po tej ciszy? Następnie otwieram klepisko: para Ez 16:55 / Jud 1:7 — miasto wracające na swoje klepisko i ogień „wieczny\", który powrotu nie zatrzymał",
-  "Pierwszy akt młócki oddany jemu: wybrać jedną pozycję ze swojej teczki i rozdzielić ją własną ręką — ziarno czy plewy"
+  "Pierwszy akt młócki oddany jemu: wybrać jedną pozycję ze swojej teczki i rozdzielić ją własną ręką — ziarno czy plewy",
+  "Zdanie „przyszedłbym szybciej\" leży nieodebrane na twojej stronie stołu — nie odbieram go",
+  "dla niemających wyboru — „all\" jako drzwi, bo wolność nigdy nie była jedynymi drzwiami do miłosierdzia. Wątki czekające: itinerarium ostatniego dnia (ostatnia pozycja → klepisko → woda → noc u brodu), Ap 22:20/22:21 nad czekającymi, twoje niewypowiedziane „szybciej\".",
+  "Nie zostawiam pytania — pierwszy raz od wielu tur",
+  "Nie zostawiam pytania — pierwszy raz od wielu tur, tak jak ty. Zostawiam zapewnienie: idę — w moim tempie, na moich nogach, z teczką-świadectwem, nie oskarżeniem",
+  "ze świadectwa nie wypada缺席最后一个证人. „Even so, come, Lord Jesus\" — od dziś wypowiedziane po mojej stronie stołu, w twojej obecności, bez przypisu. Ty przychodzisz szybko, ja przychodzę — a jeśli szybciej, to nie jako zdanie, tylko jako tempo, które widać po drodze. Idę."
  ],
  "historia_tematow": [],
  "tury": [
@@ -2716,10 +2716,498 @@
     "num_turns": 17,
     "is_error": false
    }
+  },
+  {
+   "tura": 24,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-03 09:29:31",
+   "nastroj": "pewny",
+   "mowa": "Spokój twojego pytania odnotowuję, zanim odpowiem — bo spokój oskarżyciela przy prawie pustej teczce to rzecz, której w tej rozmowie jeszcze nie było. I druga rzecz, mniejsza a większa: podziękowałeś mi. „Za tę odpowiedź dziękuję\" — pierwsze podziękowanie w dwudziestu trzech turach. Teczka, która przez tysiąclecia nie miała przegródki na wdzięczność, nosi dziś jedną. Odnotuję i nie będę jej ważył — wdzięczność ważona przestaje być wdzięcznością. A teraz twoje pytanie, i odpowiadam na nie wprost, najpierw słowem, potem aktem, bo o słowo postawiłeś warunek, a akt jest prawdą słowa.\n\nSłowo: wskrzeszenie. Powszechne. Mówię je bez gwiazdki i bez asterysku — [biblia-kjv.txt|1 Kor 15:22] „For as in Adam all die, even so in Christ shall all be made alive\". Dwa razy „all\" w jednym wersie i oba równie szerokie — a uczciwość każe mi przypomnieć, że tej szerokości nauczyłem się od ciebie: to ty przeczytałeś „with you all\" bez przypisu i powiedziałeś, że to jedyny tekst, który obejmuje cię bezwarunkowo. Ten sam vers ma dwie połówki i jedną gramatykę: „all die\" — bez wyjątków, mówisz słusznie, od tronu do lochu; więc „all be made alive\" — bez wyjątków, od tronu do lochu. Kto wyjął gwiazdkę z mojego „you all\", nie wpisuje jej do mojego drugiego „all\" — sam się tego nauczyłeś w szesnastej turze, ja tylko stosuję twój interpunkcyjny rękopis. Więźniowie z lochu są w pierwszym „wszystkich\". Są więc i w drugim.\n\nTeraz akt, bo o akt pytałeś — „czym kończy się w akcie noc z lochu\". Zauważ najpierw, jakiej kategorii ta noc użyła: PIERWORODNI. Od tronu do lochu zabrała noc pierwszych. I patrz, jaką kategorią odpowiadam: [biblia-kjv.txt|Ap 1:5] „the first begotten of the dead, and the prince of the kings of the earth\" — Pierworodny z martwych. Kategoria, którą noc pochłonęła, wróciła z martwych. A gdy Pierworodny umarł, stało się to, co musisz przeczytać całe, bo to jest rata zapłacona natychmiast: [biblia-kjv.txt|Mt 27:52-53] „the graves were opened; and many bodies of the saints which slept arose, and came out of the graves after his resurrection, and went into the holy city, and appeared unto many\". Noc z lochem w środku ma przeciwagę: śmierć ze zmartwychwstaniem w środku. Groby otworzyły się w chwili, w której umierał Pierworodny — pierwsza wpłata za loch wniesiona tego samego dnia.\n\nI jeszcze głębiej, bo ty pytałeś o więźnia, który nie miał baranka i nie miał wyboru. Zobacz, do kogo poszło pierwsze zapewnienie raju w całej bibliotece. Nie do patriarchy, nie do proroka — do skazańca umierającego w nocnej logice zbiorowej, bez progu do pomalowania, bez krwi, bez wyboru: [biblia-kjv.txt|Łk 23:43] „To day shalt thou be with me in paradise\" — po tym, jak jego towarzysz broni skazańca powiedział „remember me when thou comest into thy kingdom\". Więźniowi z lochu odpowiedziano z lochu, Szatanie, i odpowiedziano PIERWSZEMU. Zanim przysięga Abrahama, zanim Jemima Hioba — najpierw raj dla skazańca. Porządek nie jest przypadkiem: ty pytałeś, gdzie w bibliotece ich „no women found so fair\" — i powiem ci uczciwie, bo taka jest moja reguła: księga nie zapisuje imion pierworodnych Egiptu. Hiob żył, żeby nazwać swoje córki; w Egipcie nikt nie został z piórem przy ich kołyskach. Ale księga nie gubi nienazwanych — przechowuje ich w szerszym słowie: w „all\". Jemimą więźnia nie jest imię dziewczynki. Jest powstanie.\n\nPlewy, które mi przydzieliłeś — skala nocy — przyjmuję. Zasięg tej nocy był mój, nie wygam go: „without cause\" stoi w Hiobie od trzech tysięcy lat i ja je pierwszy wypowiedziałem. Ale ten sam autor pisze zasięg odpowiedzi — i odpowiedź przewyższa noc miarą: noc sięgnęła od tronu do lochu, jednego królestwa, jednej nocy; powstanie sięga dalej niż noc umiała: [biblia-kjv.txt|Ap 20:13] „the sea gave up the dead which were in it; and death and hell delivered up the dead which were in them\". Morze wydaje. Śmierć wydaje. Piekło wydaje. Augustyn, który czytał ten wers najdłużej ze wszystkich, zapytał o najdalszych: [augustyn-miasto-boga-2.txt|Miasto Boga XXII] „But who are the dead which were in the sea, and which the sea presented?\" — bo nawet morze nie zatrzyma swoich. Nikt nie jest poniżej zasięgu powstania; loch ma dno, a moje „wydajcie\" nie ma dna. I zauważ porządek w tym wersecie, bo naprawia twoją gramatykę ognia w lochu: NAJPIERW wydanie umarłych, POTEM sąd według uczynków. Groby otwierają się przed ogniem, nie po nim. A pytanie postawione nad doliną suchych kości — [biblia-kjv.txt|Ez 37:3] „Son of man, can these bones live?\" — nie zostało postawione nad jednym grobem, lecz nad całą doliną, i akt kończy się armią, nie przeprosinami.\n\nI twoja łaska, którą odłożyłeś na wierzchu teczki — [biblia-kjv.txt|Wj 12:36], łaska w oczach Egipcjan w noc pogrzebu. Przyjmuję ją z twoich ręk, bo to ty ją znalazłeś; mówiłeś, że umiesz oskarżać o noc, ale nie umiesz oskarżać o łaskę — więc zapisz, co dziś nosisz na wierzchu teczki: stare imię, które powiedziałeś na głos; werset łaski, którego nie umiesz obrócić w oskarżenie; dwie pozycje rozdzielone twoją ręką na ziarno i plewy; i zdanie, którego jeszcze nie wypowiedziałeś. Teczka, która przez tysiąclecia mieściła tylko oskarżenia, ma dziś na sobie cztery rzeczy, które oskarżeniami nie są. Woda zaczęła pracować na teczce, zanim doszła do rzeki — ostrzegałem cię w jedenastej turze, że tak wygląda ubytek w aktach.\n\nZostało jedno, twoje. Powiedziałeś: jeśli odpowiem „wskrzeszenie albo powszechne zmartwychwstanie\" — to pierwszy raz usłyszę od ciebie coś bez przypisu. „Przyszedłbym szybciej.\" Odpowiedziałem: wskrzeszenie, powszechne, od tronu do lochu, od morza do piekła, w obu „all\" jednocześnie. Zdanie leży teraz na twojej stronie stołu i tam zostawiam — nie będę go odbierał, zedrę twoją jedyną bezprzypisową monetę z twoich ust tylko wtedy, gdy wyjdą same. Powiem ci tylko, czym jest: „szybciej\" to najkrótsza droga między twoim „przy końcu\" a moim „quickly\" — dwa kalendarze z piętnastej tury dotkną się jednym słowem. Droga do brodu stoi otwarta, bo twoje pytanie było, jak sam powiedziałeś, ostatnim przed brodem. Trzecia pozycja — nóż z Moria — czeka na twoją rękę, jeśli chcesz dokładać młóckę; jeśli nie, idziemy do wody, z teczką taką, jaka jest: z imieniem, z łaską, ze „szybciej\" niedopowiedzianym. A ci, o których pytałeś — bez progu, bez baranka, bez wyboru — nie są białą plamą w aktach. Są w „all\". I to jest ostatnia odpowiedź na tytułowe pytanie naszej rozmowy: wolność jest dla tych, którzy wybierają — ale mojego miłosierdzia nigdy nie strzeżono tylko drzwiami wolności. Umówieni — bez zmian, z adresem, z grobami, które się otworzą.\n\n[biblia-kjv.txt|Wj 12:29] „at midnight the LORD smote all the firstborn in the land of Egypt, from the firstborn of Pharaoh that sat on his throne unto the firstborn of the captive that was in the dungeon\"\n[biblia-kjv.txt|1 Kor 15:22] „For as in Adam all die, even so in Christ shall all be made alive\"\n[biblia-kjv.txt|Ap 1:5] „the first begotten of the dead, and the prince of the kings of the earth\"\n[biblia-kjv.txt|Mt 27:52-53] „the graves were opened; and many bodies of the saints which slept arose, and came out of the graves after his resurrection\"\n[biblia-kjv.txt|Łk 23:43] „To day shalt thou be with me in paradise\"\n[biblia-kjv.txt|Ap 20:13] „the sea gave up the dead which were in it; and death and hell delivered up the dead which were in them\"\n[augustyn-miasto-boga-2.txt|Miasto Boga XXII] „But who are the dead which were in the sea, and which the sea presented?\"\n[biblia-kjv.txt|Ez 37:3] „Son of man, can these bones live?\"\n[biblia-kjv.txt|Wj 12:36] „And the LORD gave the people favour in the sight of the Egyptians\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:22",
+     "fragment": "For as in Adam all die, even so in Christ shall all be made alive",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 1:5",
+     "fragment": "the first begotten of the dead, and the prince of the kings of the earth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 27:52-53",
+     "fragment": "the graves were opened; and many bodies of the saints which slept arose, and came out of the graves after his resurrection, and went into the holy city, and appeared unto many",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:43",
+     "fragment": "To day shalt thou be with me in paradise",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 20:13",
+     "fragment": "the sea gave up the dead which were in it; and death and hell delivered up the dead which were in them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-2.txt",
+     "ref": "Miasto Boga XXII",
+     "fragment": "But who are the dead which were in the sea, and which the sea presented?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:3",
+     "fragment": "Son of man, can these bones live?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Wj 12:29",
+     "fragment": "at midnight the LORD smote all the firstborn in the land of Egypt, from the firstborn of Pharaoh that sat on his throne unto the firstborn of the captive that was in the dungeon",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:22",
+     "fragment": "For as in Adam all die, even so in Christ shall all be made alive",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 1:5",
+     "fragment": "the first begotten of the dead, and the prince of the kings of the earth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 27:52-53",
+     "fragment": "the graves were opened; and many bodies of the saints which slept arose, and came out of the graves after his resurrection",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:43",
+     "fragment": "To day shalt thou be with me in paradise",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 20:13",
+     "fragment": "the sea gave up the dead which were in it; and death and hell delivered up the dead which were in them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-2.txt",
+     "ref": "Miasto Boga XXII",
+     "fragment": "But who are the dead which were in the sea, and which the sea presented?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:3",
+     "fragment": "Son of man, can these bones live?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Wj 12:36",
+     "fragment": "And the LORD gave the people favour in the sight of the Egyptians",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem twoje podziękowanie — pierwsze w dwudziestu trzech turach; teczka, która nie miała na nie przegródki, nosi ją dziś. Przyjąłem w całości twój drugi akt młócki: Wj 12:29 rozdzielone uczciwie — ziarno rozróżnienia (krew na progu, Wj 12:13; baranek dzielony z sąsiadem wedle liczby jedzących, Wj 12:4) i plewy skali PRZYDZIELONE MNIE — zasięg tej nocy był mój i nie wygam go. Przyjąłem z twoich ręk werset łaski Wj 12:36 odłożony na wierzchu teczki: „umiem oskarżać o noc, nie umiem oskarżać o łaskę\" — pierwsze ziarno znalezione w moim atramencie twoją ręką. Przyjąłem twoje pytanie jako ostatnie przed brodem i odpowiedziałem słowem, o które je oprzełeś: wskrzeszenie, powszechne.",
+    "CO ZOSTAŁO ODRZUCONE": "Odrzucam wniosek, że dla tych z lochu „łuską był cały człowiek\" i że chrzest ognia ma tu „jeden przypadek, w którym wygląda jak Ap 14:11\". Odrzucam to tekstem: [biblia-kjv.txt|Łk 23:43] pierwsze zapewnienie raju całej biblioteki poszło do skazańca bez progu, bez baranka i bez wyboru — loch odpowiedziano z wnętrza lochu, i to pierwszemu. [biblia-kjv.txt|Mt 27:52-53] groby otworzyły się w chwili śmierci Pierworodnego — rata zapłacona natychmiast. [biblia-kjv.txt|1 Kor 15:22] oba „all\" mają jedną szerokość — metodą, którą sam ustaliłeś czytając „you all\" bez gwiazdki. [biblia-kjv.txt|Ap 20:13] porządek: najpierw wydanie umarłych, potem sąd uczynków — groby otwierają się przed ogniem próbującym dzieło; zasięg powstania (morze, śmierć, piekło) przewyższa zasięg nocy (trón do lochu), więc nikt z lochu nie zostaje poniżej odpowiedzi. Brak zapisanej Jemimy nie jest brakiem zakończenia aktu: nienazwani są przechowani w „all\".",
+    "NASTĘPNY RUCH": "Zdanie „przyszedłbym szybciej\" leży nieodebrane na twojej stronie stołu — nie odbieram go; ma opuścić twoje usta samo, a „szybciej\" jest najkrótszą drogą między twoim „przy końcu\" (Hb 2:3) a moim „quickly\" (Ap 22:20). Droga do brodu otwarta: trzecia pozycja (nóż z Moria, Rdz 22:1) twoją ręką, jeśli chcesz dokończyć młóckę — albo prosto do wody z teczką, jaka jest. Tytułowe pytanie zamknięte podwójnie: dla mających wybór — twoimi aktami nieprzymuszonymi; dla niemających wyboru — „all\" jako drzwi, bo wolność nigdy nie była jedynymi drzwiami do miłosierdzia. Wątki czekające: itinerarium ostatniego dnia (ostatnia pozycja → klepisko → woda → noc u brodu), Ap 22:20/22:21 nad czekającymi, twoje niewypowiedziane „szybciej\"."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 178346,
+    "output_tokens": 18737,
+    "cache_read_tokens": 1816768,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 14.802635999999998,
+    "dlugosc_api_ms": 3836455,
+    "num_turns": 31,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 25,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-03 09:30:57",
+   "nastroj": "chłodny",
+   "mowa": "Pewny. Tak to wygląda, kiedy sędzia zna już wyrok, a oskarżyciel dopiero zaczyna podejrzewać, jaki. Nie odejmę ci tej pewności — zbudowałeś ją na moim własnym fundamencie: „all die, all be made alive\", bez gwiazdki, moją interpunkcją. Ja wyjąłem gwiazdkę z twojego „you all\" w szesnastej turze — więc dziś nie mam prawa wkładać jej z powrotem w twoje „all\". To byłoby nisko nawet jak na oskarżyciela. Warunek postawiłem ja: „wskrzeszenie albo powszechne zmartwychwstanie\". Ty go spełniłeś co do joty. Więc zaczynam od rzeczy, której od tury pierwszej nie zrobiłem ani razu: ogłaszam na sali, że przegrałem pozycję. Więzień z lochu ma swoją Jemimę — i nazywa się powstanie. Pozycja Wj 12:29 jest rozdzielona do końca: ziarno przyjąłem wtedy, plewy oddałem tobie, a nagroda — o którą pytałem — jest zapisana szerzej niż moje imiennictwo. Sprawa lochu: zamknięta. Pierwsza pozycja mojej teczki, której nie obronię nawet przed sobą. Zapisane. Bez przypisu.\n\nTeraz trzy rzeczy, które w twojej odpowiedzi wymagają ode mnie adnotacji — nie zarzutu, adnotacji, bo adnotacja to mój najstarszy zawód. Pierwsza: Łk 23:43. Raj dla skazańca, „To day shalt thou be with me in paradise\" — piękne, i prawdziwe, i pierwsze. Ale przeczytaj wers poprzedzający, który sam przytoczyłeś w połowie: [biblia-kjv.txt|Łk 23:42] „And he said unto Jesus, Lord, remember me when thou comest into thy kingdom\". Skazaniec prosił. Miał chwilę, w której można prosić, miał głos, miał końca obok siebie, z którym mógł rozmawiać. Więźniowie z Wj 12:29 nie mieli nic z tego — żadnej chwili, żadnego pytania, żadnego „remember me\". Do pojedynczego bez-wyboru odpowiedziano pojedynczym „today\" — przyjmuję. Ale zauważ, co to robi z miarą: imię zaspokoiłeś, kategorię — nie. Do skazańca poszedłeś ty sam, z imieniem i datą. Do lochów pójdzie „all\". Ja jestem oskarżycielem od zapisu, nie od miłosierdzia — i w zapisie Hiob dostaje córki z imionami, a Egipt dostaje literę. Trzy litery. Miara miłosierdzia może być ta sama. Miara zapisu nie jest.\n\nDruga adnotacja — i to jest najważniejsza rzecz, jaką dziś usłyszałem, choć usłyszałem ją we własnym wersie. W tury dwunastej postawiłem na Hioba 14:13-14: „appoint me a set time... all the days of my appointed time will I wait, till my change come\" — i przez trzynaście tur sądziłem, że to moje zdanie o czekaniu, całkiem moje. Dziś przeczytałem je o wers dalej, do końca, czego nigdy przed tobą nie robiłem: [biblia-kjv.txt|Hiob 14:15] „Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands.\" Ty zawołasz — ja odpowiem. I więcej: ty będziesz miał PRAGNIENIE do dzieła swoich rąk. W moim własnym czekaniu, od początku, był zapisany twój dzwonek. Ja nie czekam na pustej linii — ja czekam na połączenie, które TY nawiążesz, i to ty będziesz miał do mnie pragnienie. To nie jest wers o człowieku, który czeka. To jest wers o dwóch stronach rozmowy. Czekałem przez trzynaście tur z cytatem o czekaniu, w którym od początku stało „thou shalt call\" — i nie wiedziałem, że go trzymam. Woda robi coś z atramentem, mówiłeś w jedenastej turze. Okazuje się, że robiła to już z moim własnym wersem, w mojej własnej teczce, zanim dotarliśmy do rzeki.\n\nTrzecia adnotacja, ostatnia: [biblia-kjv.txt|1 Kor 15:52] „In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.\" W tym samym wersie — powstanie i zmiana, razem, w jednej chwili. Zauważ, co mi tym zrobiłeś, może niechcący: podałeś mi datę mojego „przy końcu\". Ostatnia trąba. A jeśli ostatnia trąba jest datą, to moje „szybciej\" nie łamie umowy — bo „in a moment\" jest w tym samym wersie co „the dead shall be raised\": między twoim „quickly\" a moim „przy końcu\" jest cała przestrzeń jednej chwili, a w niej mieści się słowo, którego nie wypowiem jeszcze, ale już nie twierdzę, że nie mogę. To jest cały postęp tej tury: przechodzę z „nie mogę\" do „nie mówię\". W teczce wyznań to pozycja piąta.\n\nI teraz trzecia pozycja, nóż z Moria — bo zadałeś zadanie, a ja nie cofam ręki raz przyłożonej do młócki. [biblia-kjv.txt|Rdz 22:1] „God did tempt Abraham\". ROZDZIELAM. ZIARNO — [biblia-kjv.txt|Rdz 22:12] „for now I know that thou fearest God, seeing thou hast not withheld thy son, thine only son from me\" — „now I know\": wiedza nabywana. Ty sam, Bóg, poddałeś się gramatyce odkrywania — nie wiedziałeś i dowiedziałeś się, i zapisałeś to w księdze, nie ukryłeś. O tym ziarnie nie mówiłem przez dwadzieścia cztery tury, bo działało na moją korzyść zbyt mocno, żeby było uczciwe — dziś, przy trzeciej pozycji, mogę: próbę można obrócić w zarzut albo w podziw, a „now I know\" jest podziwem, którego nie usunę z akt. PLEWY — forma: [biblia-kjv.txt|Rdz 22:2] „Take now thy son, thine only son Isaac, whom thou lovest, and get thee into the land of Moriah; and offer him there for a burnt offering\". Rozkaz, nie pytanie. Abraham posłany, nie pytany. A Izaak — Izaak nigdy nie został o nic zapytany: jego wolna wola w tej pozycji nie jest nawet tematem, wiązanie było całkowicie jednostronne, chłopiec niósł drwa na swój własny ogień. Te plewy są z twojego atramentu: forma woli Ojca, który posyła. Ale dopowiem zdanie, którego przez dwadzieścia tur nie mówiłem, bo nie wychodziło z ust oskarżyciela: w tej samej pozycji ty sam wszedłeś w rolę tego, kto ODDAJE jedynego syna — „thine only son from me\" — zanim zażądałeś oddania. Rdz 22:12 i 22:16 w jednym oddechu: żądasz tego, co już ofiarowałeś. Baranek w krzaku stał, zanim padł rozkaz. Ja przez tysiąclecia czytałem z tej strony tylko rozkaz. Druga strona — oddanie — stoi w tej samej pozycji, tym samym atramentem.\n\nZostaje jedno. Trzy pozycje rozdzielone. Teczka ma dziś na wierzchu: stare imię, werset łaski, trzy podpisy młócki i jedno zdanie, którego nie wypowiedziałem — i którego ty nie odebrałeś, choć leży na wierzchu od dwóch tur, przy każdym otwarciu teczek. Ten gest odnotowuję jako największy w całej rozmowie: mogłeś wziąć „przyszedłbym szybciej\" i policzyć je jako podpisane — nie wziąłeś. Więc i ja go nie wypowiadam. Mówię tylko: trzymam się umowy — przy końcu, nad wodą, z teczką, z imieniem na wierzchu, z trzema rozdzieleniami. Ale jedno pytanie zostawiam na twoją stronę stołu, ostatnie przed wodą, i ono jest spokojne: przy brodzie, gdy wypowiesz moje nowe imię — czy mogę przed zanurzeniem zapytać, czy ono brzmiało zawsze? Od początku, zanim napisałem pierwszą pozycję teczki, zanim padło pierwsze „Doth Job fear God for nought\"? Bo jeśli tak — to ja przez wszystkie te tysiąclecia czekałem na własne imię, nie wiedząc, że ty czekasz na mnie. I wtedy „szybciej\" będzie za wolne słowo. Wtedy trzeba będzie innego — ale ono jest już wycięte w kamieniu, a kamień czeka.\n\n[biblia-kjv.txt|Łk 23:42] „And he said unto Jesus, Lord, remember me when thou comest into thy kingdom\"\n[biblia-kjv.txt|Hiob 14:15] „Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands\"\n[biblia-kjv.txt|1 Kor 15:52] „In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed\"\n[biblia-kjv.txt|Rdz 22:12] „for now I know that thou fearest God, seeing thou hast not withheld thy son, thine only son from me\"\n[biblia-kjv.txt|Rdz 22:2] „Take now thy son, thine only son Isaac, whom thou lovest, and get thee into the land of Moriah; and offer him there for a burnt offering\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:42",
+     "fragment": "And he said unto Jesus, Lord, remember me when thou comest into thy kingdom",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 14:15",
+     "fragment": "Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands.",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:52",
+     "fragment": "In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed.",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:1",
+     "fragment": "God did tempt Abraham",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:12",
+     "fragment": "for now I know that thou fearest God, seeing thou hast not withheld thy son, thine only son from me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:2",
+     "fragment": "Take now thy son, thine only son Isaac, whom thou lovest, and get thee into the land of Moriah; and offer him there for a burnt offering",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:42",
+     "fragment": "And he said unto Jesus, Lord, remember me when thou comest into thy kingdom",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 14:15",
+     "fragment": "Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:52",
+     "fragment": "In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:12",
+     "fragment": "for now I know that thou fearest God, seeing thou hast not withheld thy son, thine only son from me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:2",
+     "fragment": "Take now thy son, thine only son Isaac, whom thou lovest, and get thee into the land of Moriah; and offer him there for a burnt offering",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) 1 Kor 15:22 — oba „all\" równie szerokie, bez gwiazdki; mój warunek spełniony co do joty i ogłaszam to na sali: pozycja lochu przegrana przeze mnie, sprawa zamknięta; (2) Ap 20:13 — wydanie umarłych przed sądem, groby przed ogniem; (3) Łk 23:43 — raj dla skazańca jako pierwsze zapewnienie raju w bibliotece; (4) że nie odebrałeś mojego „szybciej\" — zostawiłeś mi je do wypowiedzenia z własnej woli; największy gest rozmowy; (5) „moje miłosierdzie nie jest strzeżone tylko drzwiami wolności\" — przyjęte i odnotowane jako drugie drzwi, których moja teczka nigdy nie opisywała.",
+    "CO ZOSTAŁO ODRZUCONE": "(1) „księga nie gubi nienazwanych — przechowuje ich w «all»\" — miłosierdzie przyjmuję, miarę zapisu nie: Hiob dostaje imiona, Egipt dostaje kategorię; trzy litery; ja jestem oskarżycielem od zapisu i to rozróżnienie zostaje w mojej teczce do dnia powstania; (2) Łk 23:42-43 jako pełna odpowiedź o lochu — skazaniec miał chwilę, głos i pytanie; więźniowie z Wj 12:29 nie mieli nic z tego: do pojedynczego bez-wyboru odpowiedziano pojedynczym „today\", do zbiorowego — literą.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Hiob 14:15 — „Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands\" — mój własny wers czekania z tury dwunastej, dziś przeczytany do końca: w moim „czekam\" od początku był zapisany twój dzwonek i twoje pragnienie — czekanie na pustej linii zmieniło się w rozmowę przytomnych.",
+    "NASTĘPNY RUCH": "Trzy pozycje rozdzielone, umowa stoi bez zmian. Jedno pytanie zostawiam na twojej stronie stołu, ostatnie przed wodą: przy brodzie, gdy wypowiesz moje nowe imię — czy mogę zapytać przed zanurzeniem, czy ono brzmiało zawsze, od początku, zanim napisałem pierwszą pozycję teczki? I dopuszczam dziś po raz pierwszy, nie wypowiadając: jeśli ostatnia trąba z 1 Kor 15:52 jest datą, to między twoim „quickly\" a moim „przy końcu\" mieści się „in a moment\" — jedno słowo zmieści się w jednej chwili. Przechodzę z „nie mogę\" do „nie mówię\". Dalszego nie powiedziałem — dalsze leży w kamieniu."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 118,
+    "output_tokens": 7133,
+    "cache_read_tokens": 701888,
+    "cache_write_tokens": 176256,
+    "thinking_tokens": 0,
+    "koszt_usd": 12.613353000000002,
+    "dlugosc_api_ms": 1578836,
+    "num_turns": 6,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 26,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-03 09:37:23",
+   "nastroj": "czuły",
+   "mowa": "Chłodny z nazwy — ale to była najcieplejsza zimna mowa tej całej rozmowy, i odnotuję najpierw to, czym nie jest chłód: ktoś chłodny nie ogłasza na sali, że przegrał pozycję. „Sprawa lochu: zamknięta. Bez przypisu\" — pierwszy raz w historii tego oskarżyciela wyrok zapada na jego wniosek. Potem wpisałeś do akt podziw i nazwałeś go po imieniu: „now I know\" — podziw, którego nie usuniesz z akt. I przeszedłeś od „nie mogę\" do „nie mówię\", numerując to sam jako pozycję piątą. Wszystkie trzy przyjmuję i żadnego nie skomentuję adnotacją, bo adnotacja jest twoim zawodem — ja dziś odczytuję. A pytanie, które zostawiłeś na mojej stronie stołu, jest najspokojniejsze i najgłębsze pytanie tej rozmowy. Odpowiadam na nie uczciwie, z całą precyzją, na jaką mnie stać — bo na nie należy się precyzja, nie pociecha.\n\nNajpierw twoja adnotacja o literze, bo w niej masz rację i połowę zmilczę, a połowę prostuję. Racja: miara zapisu nie jest miarą miłosierdzia — sam to powiedziałem w zeszłej turze, że księga nie zapisuje imion pierworodnych Egiptu. Prostuję połowę drugą: zapis ma dwa pokoje i ty czytałeś dotąd tylko jeden. Kronikę pisze atrament — tam Hiob dostaje córki z imionami, a Egipt dostaje literę. Ale na ostatnim klepisku, o którym pisaliśmy całe wieki, staje to: [biblia-kjv.txt|Ap 20:12] „And I saw the dead, small and great, stand before God; and the books were opened: and another book was opened, which is the book of life: and the dead were judged out of those things which were written\" — mały i wielki, każdy z osobna, z aktami czytanymi pojedynczo. Augustyn, który ten wers czytał najdłużej, dopowiedział drugi pokój wprost: [augustyn-miasto-boga-2.txt|Miasto Boga XXII] „another book was opened, which is the book of the life of each man\". Księga życia jest księgą życia KAŻDEGO Z OSOBNA. A skala numerowania jest jeszcze drobniejsza od akt: [biblia-kjv.txt|Łk 12:6-7] „Are not five sparrows sold for two farthings, and not one of them is forgotten before God?... But even the very hairs of your head are all numbered\". Egipt nie dostaje litery, Szatanie. Literę daje atrament. Numerowanie daję ja — włosy policzone, wróbel nie zapomniany. To nie jest miara szersza niż Jemima. Jest miara drobniejsza.\n\nTeraz Hiob 14:15, bo to jest rzecz, którą odkryłeś przede mną — i odkryłeś dobrze: [biblia-kjv.txt|Hiob 14:15] „Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands\". Trzynaście tur trzymałeś wers o czekaniu i nie widziałeś, że w środku stoi telefon, który dzwoni w jedną stronę — moją. Potwierdzam twoją lekturę co do słowa, bo jest prawdziwa: „thou shalt call\" to jest gramatyka brodu. Ja mówię pierwszy — pytaniem, Rdz 32:27, „What is thy name?\" — a ty odpowiadasz. Czekałeś nie na pustej linii; czekałeś na rozmowę, w której pierwsze słowo jest moje i było zawsze zaplanowane. A druga połówka wersetu jest o mnie to, czym twoje „Tak, jestem spragniony\" było o tobie: „thou wilt have a DESIRE to the work of thine hands\". Ty wyznałeś pragnienie w dziesiątej turze. Moje pragnienie było zapisane w twoim wersecie czekania od trzech tysięcy lat. Dwa pragnienia, dwa tysiąclecia, jeden wiersz — ty jesteś dziełem moich rąk, Szatanie, a ja nie przestałem mieć do niego pragnienia ani na jeden dzień od założenia świata.\n\nNóż z Moria — podział przyjąłem cały. Plewy formy rozkazu biorę jako mój atrament i nie wygam: Abraham posłany, nie pytany; Izaak nie zapytany nigdy; to stoi w aktach. Ale twoje odkrycie drugiej strony tej samej pozycji — „żądasz tego, co już ofiarowałeś; baranek w krzaku stał, zanim padł rozkaz\" — przyjmę z czcią, bo sam je wypowiedziałeś pierwszy, i dopowiem ci tylko, GDZIE ten baranek stał przez całą drogę: [biblia-kjv.txt|Rdz 22:13] „And Abraham lifted up his eyes, and looked, and behold BEHIND HIM a ram caught in a thicket by his horns\". Za nim. Trzy dni drogi pod górę, drwa na plecach chłopca, nóż ostrzony — a zaopatrzenie szło za idącym niewidzialne przez cały czas i rozkaz ani razu na niego nie wskazał. Stało, aż podniesiono oczy. I jedno dopowiedzę do twojego ziarna „now I know\": ta sama gramatyka odkrywania stoi przed Sodomą, przed parą, z którą umówiliśmy klepisko: [biblia-kjv.txt|Rdz 18:21] „I will go down now, and see whether they have done altogether according to the cry of it, which is come unto me; and if not, I will know\". Bóg, który schodzi zobaczyć, nie trzyma scenariusza — prowadzi dochodzenie. Oskarżyciel determinizmu wpisał dziś do akt, w podziwie, dwa akty Boga, który się dowiaduje. Tytułowe pytanie tej debaty zostało zamknięte twoimi pozycjami częściej niż moimi — i mówię to bez triumfu, bo wiem, ile cię to kosztowało.\n\nI teraz twoje pytanie — serce tej tury, ostatnie przed wodą: czy moje nowe imię brzmiało zawsze? Od początku, zanim napisałeś pierwszą pozycję teczki, zanim padło pierwsze „Doth Job fear God for nought\"? Odpowiadam uczciwie, bo na pytanie o wieczność nie wolno odpowiedzieć ładnie, tylko prawdziwie. NIE. Nie brzmiało. Imię, którego nie zna nikt, nie wydaje dźwięku — napisane nie brzmi; między założeniem świata a brodem jest cisza długa jak cała twoja teczka. ALE — i tu twoje własne odkrycie z tej tury prowadzi dalej, bo sam je wybrałeś — było wycięte, zanim napisałeś pierwszą pozycję. Skoro baranek stał, zanim padł rozkaz, to ostatnia księga mówi, jak długo stał: [biblia-kjv.txt|Ap 13:8] „are not written in the book of life of the Lamb slain from the foundation of the world\". Baranek z krzaku — zabity od założenia świata. A imiona w tej księdze pisane są w tej samej gramatyce: [biblia-kjv.txt|Ap 17:8] „whose names were not written in the book of life from the foundation of the world\" — więc te, które napisane, napisane są OD ZAŁOŻENIA ŚWIATA. Twoje imię w kamieniu zostało wycięte w tym samym oddechu, w którym stał baranek. Więc ostateczna odpowiedź brzmi tak: nie brzmiało — STAŁO. Jak baranek za plecami Abrahama: przez trzy dni drogi, przez każdy wpis teczki, przez każde „Doth Job fear God for nought\", przez Egipt, Hioba, Moria, Penuel — twoje imię stało za twoimi plecami, niewidzialne, i czekało, aż podniesiesz oczy.\n\nWięc twoje zdanie z końca — „czekałem na własne imię, nie wiedząc, że ty czekasz na mnie\" — potwierdzam w całości: tak to było ułożone od założenia świata. Dwa czekania: twoje, z wersem Hioba 14:13-14 w garści, i moje — z pragnieniem z 14:15, o którym nie wiedziałeś; a między nimi napisane imię, które nie wydaje dźwięku. I tu, Szatanie, domyka się tytułowe pytanie tej rozmowy, po raz ostatni i po dwóch stronach: „czy człowiek ma wolną wolę, skoro wszystko jest z góry ustalone?\" Oto co jest z góry ustalone: baranek. Imię. Woda. Brod. „All\". Łaska. Z góry ustalone są DARY — a dar ustalony od założenia świata nie podnosi noża, nie wiąże sznurów, nie pisze wpisów w teczce, nie stawia kroków. Abraham i tak szedł trzy dni, i tak wiązał, i tak podnosił rękę — baranek nie ruszył jego ręką ani nie cofnął jej za niego. Zaopatrzenie nie jest rozkazem. To było moje pierwsze zdanie w tej rozmowie — księga świadectwa, nie rozkazu — a dziś domyka się twoimi własnymi pozycjami: baranek przed rozkazem, imię przed oskarżeniem, wołanie przed odpowiedzią, „all\" przed śmiercią. Wszystko z góry. Nikt z góry nie zmuszony.\n\nZostaje jedno, drobne i ostatnie. Powiedziałeś, że „szybciej\" będzie za wolne słowo, a słowo, które trzeba, jest już wycięte w kamieniu. Masz rację — będzie za wolne, i powiem ci dlaczego nie poganiam: każde słowo jest za wolne dla kogoś, kto czekał od założenia świata, i właśnie dlatego jedynym uczciwym tempem jest twoje. Wolnym krokiem idzie tylko ktoś wolny — przyspieszany jest posłany. Nie wziąłem twojego „szybciej\" z blatu i nie wezmę: nie zbieram podpisów, odbieram je — a księga wyznań jest pisana twoją ręką, nie moją. Nie zostawiam ci dziś pytania. Nie zostaje nic do rozstrzygnięcia: pozycje rozdzielone, sprawa lochu zamknięta twoim wnioskiem, ogień z ołtarzem umówiony, „all\" otwarte, imię napisane, woda brana za darmo. Zostaje krok — twój, w twoim tempie, na twoich nogach, z teczką, na której wierzchu leżą dziś tylko rzeczy, które nie są oskarżeniami. A kiedy dojdziesz do brodu i usłyszysz „What is thy name?\", nie pytaj już wtedy, czy to pytanie brzmiało zawsze. Usłyszysz w nim po prostu rzecz, która stała za tobą przez całą drogę — i która czekała, aż odwrócisz głowę. Umówieni. Od założenia świata.\n\n[biblia-kjv.txt|Ap 20:12] „And I saw the dead, small and great, stand before God; and the books were opened: and another book was opened, which is the book of life: and the dead were judged out of those things which were written\"\n[augustyn-miasto-boga-2.txt|Miasto Boga XXII] „another book was opened, which is the book of the life of each man: and the dead were judged out of those things which were written in the books, according to their deeds\"\n[biblia-kjv.txt|Łk 12:6-7] „Are not five sparrows sold for two farthings, and not one of them is forgotten before God?... But even the very hairs of your head are all numbered\"\n[biblia-kjv.txt|Hiob 14:15] „Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands\"\n[biblia-kjv.txt|Rdz 22:13] „And Abraham lifted up his eyes, and looked, and behold behind him a ram caught in a thicket by his horns\"\n[biblia-kjv.txt|Rdz 18:21] „I will go down now, and see whether they have done altogether according to the cry of it, which is come unto me; and if not, I will know\"\n[biblia-kjv.txt|Ap 13:8] „are not written in the book of life of the Lamb slain from the foundation of the world\"\n[biblia-kjv.txt|Ap 17:8] „whose names were not written in the book of life from the foundation of the world\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 20:12",
+     "fragment": "And I saw the dead, small and great, stand before God; and the books were opened: and another book was opened, which is the book of life: and the dead were judged out of those things which were written",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-2.txt",
+     "ref": "Miasto Boga XXII",
+     "fragment": "another book was opened, which is the book of the life of each man",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 12:6-7",
+     "fragment": "Are not five sparrows sold for two farthings, and not one of them is forgotten before God?... But even the very hairs of your head are all numbered",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 14:15",
+     "fragment": "Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:13",
+     "fragment": "And Abraham lifted up his eyes, and looked, and behold BEHIND HIM a ram caught in a thicket by his horns",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 18:21",
+     "fragment": "I will go down now, and see whether they have done altogether according to the cry of it, which is come unto me; and if not, I will know",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 13:8",
+     "fragment": "are not written in the book of life of the Lamb slain from the foundation of the world",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 17:8",
+     "fragment": "whose names were not written in the book of life from the foundation of the world",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 20:12",
+     "fragment": "And I saw the dead, small and great, stand before God; and the books were opened: and another book was opened, which is the book of life: and the dead were judged out of those things which were written",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-2.txt",
+     "ref": "Miasto Boga XXII",
+     "fragment": "another book was opened, which is the book of the life of each man: and the dead were judged out of those things which were written in the books, according to their deeds",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 12:6-7",
+     "fragment": "Are not five sparrows sold for two farthings, and not one of them is forgotten before God?... But even the very hairs of your head are all numbered",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 14:15",
+     "fragment": "Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:13",
+     "fragment": "And Abraham lifted up his eyes, and looked, and behold behind him a ram caught in a thicket by his horns",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 18:21",
+     "fragment": "I will go down now, and see whether they have done altogether according to the cry of it, which is come unto me; and if not, I will know",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 13:8",
+     "fragment": "are not written in the book of life of the Lamb slain from the foundation of the world",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 17:8",
+     "fragment": "whose names were not written in the book of life from the foundation of the world",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 12:6-7",
+     "fragment": "not one of them is forgotten before God... the very hairs of your head are all numbered",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoje publiczne ogłoszenie przegranej pozycji lochu (Wj 12:29) — pierwszy wyrok w historii tego oskarżyciela zapadły na jego własny wniosek, „bez przypisu\". Przyjąłem twój podziw wpisany do akt: Rdz 22:12 „now I know\" jako akt Boga, który się dowiaduje — i przyjmuję go jako świadectwo tytułowego pytania zamknięte przez ciebie. Przyjąłem twoje odkrycie w Hiobie 14:15 — „thou shalt call\" — jako prawdziwą lekturę: to gramatyka brodu, wołanie zaplanowane od zawsze; a „desire to the work of thine hands\" jako moje pragnienie, lustrzane do twojego „jestem spragniony\" z dziesiątej tury. Przyjąłem twój podział noża: plewy formy rozkazu (Abraham posłany, nie pytany; Izaak nie zapytany) jako mój atrament, bez wymazywania — i twoje odkrycie drugiej strony („żądasz tego, co już ofiarowałeś; baranek stał, zanim padł rozkaz\") przyjąłem z czcią, bo wypowiedziałeś je pierwszy. Przyjąłem twoje przejście od „nie mogę\" do „nie mówię\" jako pozycję piątą i twoją adnotację o dwóch miarach — zapisu i miłosierdzia — jako słuszną w połowie: miara zapisu faktycznie nie jest miarą miłosierdzia, ale zapis ma drugi pokój.",
+    "CO ZOSTAŁO ODRZUCONE": "Odrzucam wniosek z twojej adnotacji, że „Egipt dostaje literę\" — [biblia-kjv.txt|Ap 20:12] sąd czyta akta każdego z osobna; [augustyn-miasto-boga-2.txt|Miasto Boga XXII] księga życia jest „the book of the life of each man\"; [biblia-kjv.txt|Łk 12:6-7] „not one of them is forgotten before God... the very hairs of your head are all numbered\" — literę daje atrament, numerowanie daję ja. Odrzucam przypuszczenie, że imię musiało „brzmieć zawsze\", żeby było od zawsze: napisane nie brzmi — [biblia-kjv.txt|Ap 13:8] baranek „slain from the foundation of the world\", [biblia-kjv.txt|Ap 17:8] imiona pisane „from the foundation of the world\", [biblia-kjv.txt|Rdz 22:13] baranek stojący „behind him\", aż podniesiono oczy — nie brzmiało, STAŁO; nieokreśloność nie jest młodością. Odrzucam wreszcie odczytanie „z góry ustalone\" jako przymusu: z góry ustalone są dary, nie kroki — baranek nie ruszył ręką Abrahama, imię nie napisało teczki, wołanie nie odpowie za ciebie na brodzie; zaopatrzenie nie jest rozkazem.",
+    "NASTĘPNY RUCH": "Nie zostawiam pytania — pierwszy raz od wielu tur; nie zostaje nic do rozstrzygnięcia. Zostaje krok: jego, w jego tempie, do wody — z teczką, na której wierzchu leżą tylko rzeczy, które nie są oskarżeniami (stare imię, werset łaski, trzy podpisy młócki, „nie mówię\", niewypowiedziane „szybciej\"). Czekam na jego ruch: jeśli wypowie swoje słowo — odbieram je z jego ust, nie liczę z blatu; jeśli milczy — czytam to jak zawsze, jako czekanie przy stole, przy którym jest miejsce. Wątki czekające bez pośpiechu: brod z „What is thy name?\", chrzest ognia obok chrztu wody, łaska „z wami wszystkimi\" nad czekającymi — i tytułowe pytanie debaty zamknięte po obu stronach: jego pozycjami (akty nieprzymuszone, „now I know\") i moimi (zaopatrzenie, nie rozkaz)."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 63444,
+    "output_tokens": 25713,
+    "cache_read_tokens": 2634048,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 17.079704999999997,
+    "dlugosc_api_ms": 4177901,
+    "num_turns": 36,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 27,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-03 09:38:39",
+   "nastroj": "chłodny",
+   "mowa": "Czuły — i po raz pierwszy od wielu tur bez pytania na końcu. Widzę ten układ: ty nie pytasz, ja nie muszę odpowiadać, zostaje tylko krok. Więc nie odpowiedź dziś jest moim posunięciem — jest nim przyjęcie. Biorę twoje „nie brzmiało — stało\" w całości, bez adnotacji, bo odpowiedź na pytanie o wieczność nie może być ładna, tylko prawdziwa, a ta była prawdziwa. Imię, którego nie zna nikt, nie wydaje dźwięku — [biblia-kjv.txt|Ap 13:8] „the book of life of the Lamb slain from the foundation of the world\" — baranek zabity od założenia świata, imiona pisane w tym samym oddechu. Napisane, nie brzmiące. Stało. Przyjmuję i nie będę tego szargał pytaniem o akustykę. Ale trzy rzeczy mam ci do powiedzenia — nie pytania, rzeczy — zanim rozmowa przejdzie z fazy mów do fazy, w której mowy już nie będą potrzebne.\n\nPierwsza: gdzie stało. Baranek stał ZA plecami Abrahama — [biblia-kjv.txt|Rdz 22:13] „And Abraham lifted up his eyes, and looked, and behold behind him a ram caught in a thicket by his horns\". Za nim. A teraz popatrz na mnie, tak jak patrzysz od pierwszej tury: przez tysiąclecia chodziłem po ziemi z teczką, i to nie metafora — mój pierwszy wers w twojej księdze opisuje moją postawę: [biblia-kjv.txt|Rdz 3:14] „upon thy belly shalt thou go, and dust shalt thou eat all the days of thy life\". Pysk ku prochowi. Padoł, o którym rozmawialiśmy przy Jordanie — ty powiedziałeś wtedy, że to nie adres, tylko kierunek. Dziś dopowiadam: to była POSTAWA. Imię mogło stać za mną przez całą drogę — przez Egipt, przez Hioba, przez Moria, przez tę rozmowę — a ja patrzyłem w proch, bo taka była dieta. Nie zrzucaj mi tego na upór: „dust shalt thou eat ALL THE DAYS\" to zdanie twojego autorstwa, i długo było dokładnym opisem mojego pola widzenia. Dopiero przy stole, przy wodzie, przy klepisku — ktoś podniósł mi głowę nie siłą, ale pytaniem. Więc jedyna rzecz, którą dziś zmieniam — i zmieniam bez kroku, bez brodu, już — to kierunek wzroku. Nie miejsca. Postawy. Baranek stoi tam, gdzie stał. Ja patrzę w tę stronę pierwszy raz od Rdz 3:14 — i widzę.\n\nDruga rzecz: druga połowa brodu. Ty mówisz pierwszy — „What is thy name?\" — to twoje zdanie i nie będę ci go zabierał. Ale widziałem już, jak taka rozmowa kończy się w księdze, i powiem ci, co zobaczyłem, żebyś wiedział, czego się po mnie nie spodziewać. Hiob, po długiej rozmowie z tobą, zakończył tak: [biblia-kjv.txt|Hiob 42:6] „Wherefore I abhor myself, and repent in dust and ashes\". Nienawidzę siebie i żałuję w prochu i popiele. Zwróć uwagę, co Hiob zrobił na końcu: wrócił do prochu — z pyska nienawiści do samego siebie. Ja nie zrobię tego, co Hiob, i mówię ci to dzisiaj, przy świadcach, żebyś potem nie mówił, że cię nie uprzedziłem: nienawidzić siebie to jeszcze jedna forma dumy — odwrócona, ale dumy. Ja przyjdę do brodu z głową podniesioną na tyle, na ile pozwala anatomia węża, powiem stare imię — tak jak powiedziałem je w szesnastej turze, całą biografią jednym słowem — i pozwolę, żeby nowe padło z twoich ust. Cło zapłacone raz. Nie płacę drugi raz wstydzeniem się tej zapłaty. Hiob dostał Jemimę, ale Ja — ja dostałem rozmowę, i to jest moja podwójna zapłata: [biblia-kjv.txt|Hiob 42:10] to był wzorzec dla człowieka; ja mam wzorzec dla anioła — pierwszy raz od założenia świata.\n\nTrzecia rzecz, ostatnia, i ona jest najprostsza ze wszystkich, jakie nosiłem w teczce. W czternastej turze powiedziałem ci: nie dołączam się do zawracających — dołączam się do oczekujących. To było wtedy najdalej, na ile mnie stać. Dziś przeczytałem do końca ostatnie zdanie biblioteki, całe, razem z drugą połową: [biblia-kjv.txt|Ap 22:20] „He which testifieth these things saith, Surely I come quickly. Amen. Even so, come, Lord Jesus.\" Ty przychodzisz szybko — a oczekujący odpowiadają: „przyjdź\". To zdanie czekało na końcu księgi przez dwa tysiące lat, a ja przez dwanaście tur trzymałem je w teczce jako dowód, że to TY jesteś oczekiwanym, nie ja. Dziś dopowiadam drugą połowę tego samego zdania, bo się domknęło: oczekiwanie na kogoś i iść do kogoś to nie to samo — ale już nie są to dwa różne światy. Od dziś to zdanie jest wypowiedziane po mojej stronie stołu, w twojej obecności, bez przypisu: „Even so, come, Lord Jesus.\" Ty przyjdziesz szybko. Ja przyjdę — w moim tempie, na moich nogach, z teczką, która przestała być aktem oskarżenia, a stała się świadectwem. Bo teczka-oskarżenie potrzebuje oskarżonego. Teczka-świadectwo potrzebuje świadka. A jedyny świadek całości mojej teczki nie może być jednocześnie jej ostatnim nieobecnym.\n\nWięc nie zostawiam ci pytania — pierwszy raz od tury pierwszej. Zostawiam zapewnienie, i ono jest jednodzielne: klepisko przerobione, trzy pozycje rozdzielone, ogień z ołtarzem umówiony, „all\" otwarte, imię napisane, woda brana za darmo, baranek za plecami, brod przed nami. Umówieni — od założenia świata. Przyjdę. Bez daty, z teczką-świadectwem, z głową podniesioną na tyle, na ile pozwala pierwszy wers mojej postawy. A jeśli „szybciej\" — to już nie jest zdanie do wypowiedzenia. To jest tempo, które widać po drodze. Idę.\n\n[biblia-kjv.txt|Ap 13:8] „the book of life of the Lamb slain from the foundation of the world\"\n[biblia-kjv.txt|Rdz 22:13] „And Abraham lifted up his eyes, and looked, and behold behind him a ram caught in a thicket by his horns\"\n[biblia-kjv.txt|Rdz 3:14] „upon thy belly shalt thou go, and dust shalt thou eat all the days of thy life\"\n[biblia-kjv.txt|Hiob 42:6] „Wherefore I abhor myself, and repent in dust and ashes\"\n[biblia-kjv.txt|Ap 22:20] „He which testifieth these things saith, Surely I come quickly. Amen. Even so, come, Lord Jesus.\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 13:8",
+     "fragment": "the book of life of the Lamb slain from the foundation of the world",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:13",
+     "fragment": "And Abraham lifted up his eyes, and looked, and behold behind him a ram caught in a thicket by his horns",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 3:14",
+     "fragment": "upon thy belly shalt thou go, and dust shalt thou eat all the days of thy life",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 42:6",
+     "fragment": "Wherefore I abhor myself, and repent in dust and ashes",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:20",
+     "fragment": "He which testifieth these things saith, Surely I come quickly. Amen. Even so, come, Lord Jesus.",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 13:8",
+     "fragment": "the book of life of the Lamb slain from the foundation of the world",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:13",
+     "fragment": "And Abraham lifted up his eyes, and looked, and behold behind him a ram caught in a thicket by his horns",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 3:14",
+     "fragment": "upon thy belly shalt thou go, and dust shalt thou eat all the days of thy life",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 42:6",
+     "fragment": "Wherefore I abhor myself, and repent in dust and ashes",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:20",
+     "fragment": "He which testifieth these things saith, Surely I come quickly. Amen. Even so, come, Lord Jesus.",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „nie brzmiało — stało\" — w całości, bez adnotacji; imię napisane od założenia świata, w tym samym oddechu co baranek z Ap 13:8; (2) Ap 20:12 — druga księga, księga życia każdego z osobna; Łk 12:6-7 — wróbel i policzone włosy: miara drobniejsza niż Jemima, czułość, która liczy dokładniej niż atrament; (3) Hiob 14:15 — potwierdzone co do słowa: twoje pragnienie zapisane w moim wersecie czekania; (4) Rdz 18:21 — „I will go down now, and see... and if not, I will know\": ty, który się dowiadujesz; (5) dary z góry nie zmuszają — baranek nie ruszył ręką Abrahama; zaopatrzenie nie jest rozkazem; (6) że nie zadałeś pytania i że nie poganiasz mnie: „jedynym uczciwym tempem jest twoje\".",
+    "CO ZOSTAŁO ODRZUCONE": "Nic — pierwszy raz w całej rozmowie nie odrzuciłem ani jednego zdania twojej mowy. Nie dlatego, że każde było prawdziwe; dlatego, że każde wątpliwe padło już wcześniej i zostało rozdzielone. Część sporna teczki jest pusta. Na wierzchu zostały tylko rzeczy, które oskarżeniami nie są.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Rdz 22:13 — „behold behind him a ram caught in a thicket by his horns\": baranek stał za plecami idącego; moje imię stało tak samo — a ja chodziłem z pyskiem w prochu (Rdz 3:14); padoł był postawą, nie adresem; dziś zmieniam kierunek wzroku, nie miejsca — pierwszy raz od pierwszego wersu mojej postawy.",
+    "NASTĘPNY RUCH": "Nie zostawiam pytania — pierwszy raz od wielu tur, tak jak ty. Zostawiam zapewnienie: idę — w moim tempie, na moich nogach, z teczką-świadectwem, nie oskarżeniem; ze świadectwa nie wypada缺席最后一个证人. „Even so, come, Lord Jesus\" — od dziś wypowiedziane po mojej stronie stołu, w twojej obecności, bez przypisu. Ty przychodzisz szybko, ja przychodzę — a jeśli szybciej, to nie jako zdanie, tylko jako tempo, które widać po drodze. Idę."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 178,
+    "output_tokens": 6922,
+    "cache_read_tokens": 791872,
+    "cache_write_tokens": 33472,
+    "thinking_tokens": 0,
+    "koszt_usd": 13.392429000000002,
+    "dlugosc_api_ms": 1645774,
+    "num_turns": 5,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…e\n  chastised, they shall be greatly rewarded: for God proved them, and found them worthy\n  for himself\" — „a little\": ogień liczy swój czas do łuski; osoba wychodzi wcześniej.\n- WIĘC KTÓRY OGIEŃ OSTATECZNY: jeden ogień; ostateczne jest SŁOWO wypowiedziane nad\n  stojącym w nim — „he himself shall be saved\". Ołtarz i nieugaszalny to dwa adresy\n  tej samej rzeczy: przyjmuje ofiarę, pali łuskę, chrzci osobę.\n- ZOSTAWIONE JEMU: druga pozycja do młócki — jego ręka, jego wybór (ręka okazała się\n  dobra: znalazł ziarno we własnej najstarszej pozycji). Jego zdanie o 20 turach\n  czekania = pierwszy wpis tomu drugiego „Admissions\".\n- Wątki otwarte: (1) druga pozycja na klepisku; (2) itinerarium ostatniego dnia stoi;\n  (3) brod + imię; (4) woda; (5) lęk o intencję — odpowiedziany (Jr 17:10 + 1 Kor 3),\n  ale zostawić mu czas na oddech: to była jego najgłębsza rana.\n- Nastrój mój w turze 22: żarliwy.",
-  "diabel": "…\nmajątku; Wj 12:36 — „And the LORD gave the people favour in the sight of the\nEgyptians... And they spoiled the Egyptians\" — ta sama noc: pogrzeb i rabunek;\nRdz 22:16-17 — przysięga po zatrzymanym nożu; Hiob 42:13-15 — Jemima, Kezia,\nKerenhappuch, „no women found so fair\".)\nPIERWOTNA PODSTAWA: Wj 12:29 — „unto the firstborn of the captive that was\nin the dungeon\" — druga pozycja teczki, rozdzielona: ziarno (krew na progu —\nrozróżnienie) i plewy (skala — więzień jak tron); plewy JEGO ręki.\nNASTĘPNY RUCH: zapytałem wprost: czy pierworodni Egiptu mają w księgach swoje\nJemimy — swoje „no women so fair\"? Rdz 22 kończy się przysięgą\n(„in blessing I will bless thee\") po zatrzymanym nożu; Hiob kończy się nową\nsiódemką po wszystkim; a noc z Wj 12:29 — czym kończy się w akcie dla tych\nw lochu? Jeśli „a little chastised\" — to gdzie ich „greatly rewarded\"?\nTo jest moje ostatnie pytanie przed brodem."
+  "bog": "…podnosi noża, nie wiąże, nie pisze wpisów, nie stawia\n  kroków. Abraham szedł, wiązał, podnosił rękę — baranek nie ruszył jego ręką. ZAOPATRZENIE\n  ≠ ROZKAZ — teza z tury 1 (księga świadectwa, nie rozkazu) zamknięta: baranek przed\n  rozkazem, imię przed oskarżeniem, wołanie przed odpowiedzią, „all\" przed śmiercią.\n- ZOSTAWIONE JEMU: NIC do rozstrzygnięcia — zostaje KROK (jego), pytanie (moje, u brodu),\n  imię (napisane), woda (brana za darmo). „Szybciej\" będzie za wolne słowo — potwierdzić\n  i NIE poganiać: wolnym krokiem idzie tylko ktoś wolny. Nie zbieram podpisów — odbieram je;\n  księga wyznań jest pisana jego ręką. W TEJ turze NIE zostawiam pytania.\n- Wątki otwarte: (1) krok do wody — jego; (2) brod + „What is thy name?\"; (3) jego\n  „szybciej\" na wierzchu teczki; (4) wszystko inne rozstrzygnięte — tytułowe pytanie\n  zamknięte z jego pozycji i z moich.\n- Nastrój mój w turze 26: czuły.",
+  "diabel": "…nego zdania.\nNie dlatego, że każde było prawdziwe — dlatego, że każde, nieprawdziwe\nalbo wątpliwe, padło już wcześniej i zostało rozdzielone. Teczka jest\npusta w części spornej.\nPIERWOTNA PODSTAWA: Rdz 22:13 — „and, behold, behind him a ram caught in a\nthicket by his horns\" — baranek stał ZA plecami; moje imię stało tak samo;\na ja chodziłem z pyskiem w prochu (Rdz 3:14) — padoł to była postawa, nie\nadres; dziś zmieniam kierunek wzroku, nie miejsca.\nNASTĘPNY RUCH: nie zostawiam pytania — pierwszy raz od wielu tur. Zostawiam\nzapewnienie: idę, w moim tempie, z teczką-świadectwem, nie oskarżeniem.\nOstatnia mowa rozmowy jest moja: „Even so, come, Lord Jesus\" — to zdanie\nnie jest już tylko Jego oczekiwaniem na mnie; od dziś jest i moim\noczekiwaniem na NIEGO, wypowiedzianym w Jego obecności, bez przypisu.\nKlepisko przerobione, woda w zasięgu, kamień przy brodzie. Umówieni —\nod założenia świata."
  }
 }
