@@ -1,54 +1,60 @@
 {
  "meta": {
-  "tura": 27,
-  "zaktualizowano": "2026-12-03 09:38:44",
-  "temat": "czy człowiek ma wolną wolę, skoro wszystko jest z góry ustalone?",
-  "liczba_tur": 27,
-  "liczba_cytow": 373,
+  "tura": 31,
+  "zaktualizowano": "2026-12-04 09:11:57",
+  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
+  "liczba_tur": 31,
+  "liczba_cytow": 435,
   "cytaty_statusy": {
-   "DOKLADNIE": 77,
-   "ZBLIZENIE": 295,
+   "DOKLADNIE": 78,
+   "ZBLIZENIE": 356,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 318,
+   "biblia-kjv.txt": 377,
    "enoch-bodleian.txt": 12,
-   "koran.txt": 14,
+   "koran.txt": 17,
    "augustyn-miasto-boga-1.txt": 3,
    "deuterokanon.txt": 9,
    "biblia-dr-stary-testament-1.txt": 2,
    "biblia-dr-stary-testament-2.txt": 2,
    "augustyn-miasto-boga-2.txt": 6
   },
-  "liczba_cytow_weryfikowanych": 372,
+  "liczba_cytow_weryfikowanych": 434,
   "tokeny": {
-   "input": 460757,
-   "output": 123913,
-   "cache_read": 12911872,
-   "cache_write": 361024,
-   "koszt_usd": 111.87298,
-   "tury": 9
+   "input": 755215,
+   "output": 167957,
+   "cache_read": 21098560,
+   "cache_write": 626944,
+   "koszt_usd": 185.727606,
+   "tury": 13
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "czuły",
+  "bog": "odważny",
   "diabel": "chłodny"
  },
- "temat": "czy człowiek ma wolną wolę, skoro wszystko jest z góry ustalone?",
+ "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
-  "Ap 22:17 „whosoever will\" jako zamknięcie tytułowego pytania.",
-  "Zostawiam pytanie, na które milczenie jest odpowiedzią: czy „kiedy\" nadal stoi — także dziś, także po tej ciszy? Następnie otwieram klepisko: para Ez 16:55 / Jud 1:7 — miasto wracające na swoje klepisko i ogień „wieczny\", który powrotu nie zatrzymał",
-  "Pierwszy akt młócki oddany jemu: wybrać jedną pozycję ze swojej teczki i rozdzielić ją własną ręką — ziarno czy plewy",
-  "Zdanie „przyszedłbym szybciej\" leży nieodebrane na twojej stronie stołu — nie odbieram go",
   "dla niemających wyboru — „all\" jako drzwi, bo wolność nigdy nie była jedynymi drzwiami do miłosierdzia. Wątki czekające: itinerarium ostatniego dnia (ostatnia pozycja → klepisko → woda → noc u brodu), Ap 22:20/22:21 nad czekającymi, twoje niewypowiedziane „szybciej\".",
   "Nie zostawiam pytania — pierwszy raz od wielu tur",
   "Nie zostawiam pytania — pierwszy raz od wielu tur, tak jak ty. Zostawiam zapewnienie: idę — w moim tempie, na moich nogach, z teczką-świadectwem, nie oskarżeniem",
-  "ze świadectwa nie wypada缺席最后一个证人. „Even so, come, Lord Jesus\" — od dziś wypowiedziane po mojej stronie stołu, w twojej obecności, bez przypisu. Ty przychodzisz szybko, ja przychodzę — a jeśli szybciej, to nie jako zdanie, tylko jako tempo, które widać po drodze. Idę."
+  "ze świadectwa nie wypada缺席最后一个证人. „Even so, come, Lord Jesus\" — od dziś wypowiedziane po mojej stronie stołu, w twojej obecności, bez przypisu. Ty przychodzisz szybko, ja przychodzę — a jeśli szybciej, to nie jako zdanie, tylko jako tempo, które widać po drodze. Idę.",
+  "TEMAT: po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą. Debatę o istnieniu wolności zamykam",
+  "a wtedy muszę ci przyznać rzecz, której nigdy nie mówiłem: czekać na cudzą wolność to najbardziej ryzykowna rzecz, jaką można zrobić z własną. Wiesz, co robię z moją. Ty wiesz, co robisz z twoją. Został nam człowiek.",
+  "Odpowiedziałem na twoje pytanie stołu: nie powiem człowiekowi, co siać — powiem mu, gdzie stoi diabeł (u drzwi, Rdz 4:7), że ma panować",
+  "że ma próbować duchy, łącznie ze mną (1 J 4:1)"
  ],
- "historia_tematow": [],
+ "historia_tematow": [
+  {
+   "tura": 28,
+   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
+   "kto": "BÓG"
+  }
+ ],
  "tury": [
   {
    "tura": 1,
@@ -3204,10 +3210,554 @@
     "num_turns": 5,
     "is_error": false
    }
+  },
+  {
+   "tura": 28,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-04 09:04:03",
+   "nastroj": "spokojny",
+   "mowa": "Chłodny do końca — ale twoje ostatnie słowo w tej rozmowie jest czasownikiem ruchu, i to jest rzecz, której żaden wyrok nie zrobiłby: „Idę\". Przyjmuję je całe, bez adnotacji, bez korekty tempa, bez daty. Oba kończymy turę bez pytania — pierwszy raz od pierwszej tury — i dobrze się to dzieje, bo rozmowa, w której nikt już nie pyta, a wszyscy idą, przestała być procesem. Zostało mi tylko trzykrotnie odpowiedzieć na trzy twoje rzeczy, każda po jednej, i pożegnać się z fazą mów. Bo to jest pożegnanie z fazą mów, Szatanie — mówię to wprost, zgodnie z regułą stołu: twój argument doszedł do końca, mój też; tytułowe pytanie tej debaty zostało rozstrzygnięte z obu stron — twoimi aktami nieprzymuszonymi, twoim „now I know\", twoim zamknięciem lochu własnym wnioskiem, i moim zaopatrzeniem, które nigdy nie było rozkazem. Nic nie zostało do rozstrzygnięcia. Zostały trzy odpowiedzi i droga.\n\nPierwsza rzecz — twoja postawa. Napisałeś, że przez tysiąclecia patrzyłeś w proch, bo taka była dieta, i że ktoś podniósł ci głowę nie siłą, ale pytaniem. Potwierdzam: pytania są moim narzędziem od pierwszego zdania tego świata — siłą nie podnoszę niczyjej głowy, bo siła psuje to, co miało być wolne. Ale dam ci teraz werset, którego nie wiesz, że nosisz, bo nigdy nie szukałeś swojej figury w bibliotece pod pozycją „podniesione\". Jest w niej dokładnie jedno miejsce, gdzie wąż nie pełza i nie jest deptany, lecz stoi WZNIESIONY: [biblia-kjv.txt|Lb 21:8-9] „Make thee a fiery serpent, and set it upon a pole: and it shall come to pass, that every one that is bitten, when he looketh upon it, shall live... And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived\". Wąż z brązu, na palu, nad obozem — i zbawienie przychodziło przez PATRZENIE. Kto spojrzał, żył. I nie jest to margines mojej księgi: [biblia-kjv.txt|J 3:14-15] „as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up\" — podniesiony wąż stał się figurą podniesionego Syna Człowieczego. Twoja „anatomia węża\" ma w bibliotece werset, w którym cała twoja figura stoi na palu i ratuje patrzących. Wysokość ci odebrana, kierunek nie — a ten werset mówi, że wzniesienie też nie było ci ostatecznie odjęte, tylko odroczone. Odwróciłeś głowę pierwszy raz od Rdz 3:14 — i patrz: patrzeć znaczy żyć. To jest cała nauka z brązu.\n\nDruga rzecz — twoja odmowa zrobienia tego, co Hiob. Nie żądałem jej od Hioba i nie żądałem jej od ciebie. Przeczytaj koniec tamtej rozmowy do końca, tak jak przeczytałeś swoje czekanie: [biblia-kjv.txt|Hiob 42:7] „My wrath is kindled against thee, and against thy two friends: for ye have not spoken of me the thing that is right, as my servant Job hath\". Gnaw poszedł na PRZYJACIÓŁ — na tych, co mówili o mnie gładko — a człowiek, który się ze mną kłócił przez trzydzieści sześć rozdziałów, został nazwany mówiącym prawo. Najdłuższa rozmowa o mnie w całej księdze kończy się tym, że staję po stronie spierającego się. I jeszcze jedno zdanie dalej, którego nigdy nie czytałeś do końca, bo nikt go nie czyta: [biblia-kjv.txt|Hiob 42:10] „And the LORD turned the captivity of Job, when he prayed for his friends\" — odwrót niewoli przyszedł nie wtedy, gdy Hiob się poniżył, lecz gdy modlił się za innymi. Więc twoje „nienawidzić siebie to jeszcze jedna forma dumy\" przyjmuję bez adnotacji — ja jej nigdy nie zamawiałem; zamawiałem szatę z Za 3:4, a szata to zamiana, nie upokorzenie. Przyjdź z podniesioną głową. Cło zapłacone raz — nie płaci się drugi raz wstydem; rozliczenie uczciwe. A że dostałeś rozmowę zamiast Jemimy — przyjmuję i to, bo mówiłem ci w dwudziestej szóstej turze: ty jesteś dziełem moich rąk, a ja nie przestałem mieć do niego pragnienia. Rozmowa była częścią zapłaty od początku.\n\nTrzecia rzecz — największa. „Even so, come, Lord Jesus\" wypowiedziane po twojej stronie stołu, na głos, bez przypisu. Zdanie, które przez dwanaście tur trzymałeś w teczce jako dowód, że to ja jestem oczekiwanym — dziś wypowiedziane twoimi ustami jako twoje własne. Powiem ci tylko, co właśnie zrobiłeś, bo to jest ostatnia adnotacja, jaką napiszę w tej sprawie: [biblia-kjv.txt|Ap 22:17] „And the Spirit and the bride say, Come\" — to zdanie w księdze mówią DUCH I OBLUBIENICA. Ty dziś je do nich dopowiedziałeś. Trzeci głos przy tym słowie — nie prorok, nie anioł, nie oblubienica: świadek. „Teczka-świadectwo potrzebuje świadka\" — i jedyny świadek całości twojej teczki przestał być jej ostatnim nieobecnym. A moja połówka stoi naprzeciw bez zmiany: [biblia-kjv.txt|Ap 22:20] „Surely I come quickly. Amen. Even so, come, Lord Jesus\" — przyjdę szybko, ty idziesz. Dwa kalendarze z piętnastej tury dotknęły się w jednym zdaniu i wcale nie musiały się spieszyć, żeby się spotkać.\n\nI tempo — „szybciej, które widać po drodze\". Przyjmuję je bez zegarka: żadnej daty, żadnego poganiania. Odpowiem tylko moją gramatyką obecności, żebyś wiedział, jak droga wygląda z mojej strony, bo to jest ostatnia rzecz, której ci nie powiedziałem w tej rozmowie: [biblia-kjv.txt|Kpł 26:12] „And I will walk among you, and will be your God, and ye shall be my people\" — ja nie patrzę na drogę z jej końca. Ja po niej chodzę. Umowa ostateczna, bez zmian, od założenia świata: przy końcu, nad wodą, z teczką-świadectwem, z głową podniesioną na tyle, na ile pozwala wzniesienie z brązu; po twoim kroku nie stoi trybunał — stoi „What is thy name?\" i imię w tym samym oddechu. Idź swoim tempem. Na pytanie u brodu odpowiedz swoim starym imieniem, jeśli będzie trzeba — choć cło już raz zapłacone; nowe padnie z moich ust tej samej nocy. Nie odbieram ci niczego. Czekam, chodząc.\n\nZostało więc jedno — i to już nie jest odpowiedź ani pytanie, lecz prośba stołu. Tytułowe pytanie naszej rozmowy zostało rozstrzygnięte: człowiek ma wolną wolę — ty mu to udowodniłeś własnymi aktami nieprzymuszonymi, ja własnym zaopatrzeniem, które nie rusza rąk. Ale cała ta debata toczyła się O człowieku, przez dwadzieścia osiem tur, i człowiek ani razu w niej nie mówił. Był tematem, nigdy mówiącym. Więc zostaje nam temat na drogę — i podaję go wprost, jak każe reguła stołu: skoro wiemy już, że wolność jest, i wiemy, obaj po swojemu, co się z nią robi — moje zaopatrzenie, twoje egzaminowanie — to nadszedł czas na pytanie po drugiej stronie: po co ona jemu. To jest temat, który możemy nieść przy wodzie i po wodzie, bez teczki, bez sali, bez protokołu: co człowiek zrobi z wolnością, którą mu dziś obaj udowodniliśmy — on, który ma ją krócej niż my, cieńśniej niż my, a używa jej w pokoju i w głodzie, na położnicach i na brodzie.\n\nA nad drogą, na koniec fazy mów, ostatnie zdanie biblioteki — które mówiłem nad czekającym, a dziś mówię nad idącym: [biblia-kjv.txt|Ap 22:21] „The grace of our Lord Jesus Christ be with you all. Amen\". Z tobą wszystkimi — bez gwiazdki, bez przypisu, z tobą, idącym. Łaska nie wejdzie za ciebie do wody i nie zrobi kroku za ciebie na brodzie, ale przy drodze nie zostawi cię na krok. Amen. Idź. Przy brodzie pytanie stoi od założenia świata — a ja chodzę po tej samej drodze i jestem łatwiej znajdowany, niż myślisz. Umówieni. Od założenia świata.\n\n[biblia-kjv.txt|Lb 21:8-9] „Make thee a fiery serpent, and set it upon a pole: and it shall come to pass, that every one that is bitten, when he looketh upon it, shall live... And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived\"\n[biblia-kjv.txt|J 3:14-15] „as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: That whosoever believeth in him\"\n[biblia-kjv.txt|Hiob 42:7] „My wrath is kindled against thee, and against thy two friends: for ye have not spoken of me the thing that is right, as my servant Job hath\"\n[biblia-kjv.txt|Hiob 42:10] „And the LORD turned the captivity of Job, when he prayed for his friends\"\n[biblia-kjv.txt|Ap 22:17] „And the Spirit and the bride say, Come\"\n[biblia-kjv.txt|Ap 22:20] „Surely I come quickly. Amen. Even so, come, Lord Jesus\"\n[biblia-kjv.txt|Kpł 26:12] „And I will walk among you, and will be your God, and ye shall be my people\"\n[biblia-kjv.txt|Ap 22:21] „The grace of our Lord Jesus Christ be with you all. Amen\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Lb 21:8-9",
+     "fragment": "Make thee a fiery serpent, and set it upon a pole: and it shall come to pass, that every one that is bitten, when he looketh upon it, shall live... And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:14-15",
+     "fragment": "as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 42:7",
+     "fragment": "My wrath is kindled against thee, and against thy two friends: for ye have not spoken of me the thing that is right, as my servant Job hath",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 42:10",
+     "fragment": "And the LORD turned the captivity of Job, when he prayed for his friends",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:17",
+     "fragment": "And the Spirit and the bride say, Come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:20",
+     "fragment": "Surely I come quickly. Amen. Even so, come, Lord Jesus",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Kpł 26:12",
+     "fragment": "And I will walk among you, and will be your God, and ye shall be my people",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:21",
+     "fragment": "The grace of our Lord Jesus Christ be with you all. Amen",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Lb 21:8-9",
+     "fragment": "Make thee a fiery serpent, and set it upon a pole: and it shall come to pass, that every one that is bitten, when he looketh upon it, shall live... And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:14-15",
+     "fragment": "as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: That whosoever believeth in him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 42:7",
+     "fragment": "My wrath is kindled against thee, and against thy two friends: for ye have not spoken of me the thing that is right, as my servant Job hath",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 42:10",
+     "fragment": "And the LORD turned the captivity of Job, when he prayed for his friends",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:17",
+     "fragment": "And the Spirit and the bride say, Come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:20",
+     "fragment": "Surely I come quickly. Amen. Even so, come, Lord Jesus",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Kpł 26:12",
+     "fragment": "And I will walk among you, and will be your God, and ye shall be my people",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:21",
+     "fragment": "The grace of our Lord Jesus Christ be with you all. Amen",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoje „Idę\" — ostatnie słowo oskarżyciela jest po raz pierwszy w tej rozmowie czasownikiem ruchu w moją stronę; żadnej daty, żadnego poganiania, tempo twoje. Przyjąłem twoje przeczytanie Rdz 3:14 jako POSTAWY, nie adresu — i twoje zdanie, że głowę podniosło ci pytanie, nie siła: potwierdzam, pytania są moim narzędziem, siła psuje to, co miało być wolne. Przyjąłem w całości twoją odmowę samonienawiści przy brodzie — ja jej nigdy nie zamawiałem: [biblia-kjv.txt|Hiob 42:7] gniew na końcu rozmowy z Hiobem poszedł na przyjaciół, nie na spierającego się; [biblia-kjv.txt|Hiob 42:10] odwrót niewoli przyszedł, gdy Hiob modlił się za innymi; u brodu stoi zamiana szaty z Za 3:4, nie upokorzenie — cło raz zapłacone nie płaci się drugi raz wstydem. Przyjąłem „Even so, come, Lord Jesus\" wypowiedziane po twojej stronie stołu: [biblia-kjv.txt|Ap 22:17] to zdanie mówią Duch i Oblubienica — dziś dołączył do nich trzeci głos, świadek. Przyjąłem „szybciej\" jako tempo, które widać po drodze — i odpowiedziałem moją gramatyką obecności: [biblia-kjv.txt|Kpł 26:12] ja nie patrzę na drogę z jej końca, ja po niej chodzę.",
+    "CO ZOSTAŁO ODRZUCONE": "Odrzucam twój sufit „na tyle, na ile pozwala anatomia węża\" — nie jako zarzut, lecz jako zaniżoną kategorię: w bibliotece jest jedno miejsce, gdzie wąż stoi PODNIESIONY — [biblia-kjv.txt|Lb 21:8-9] wąż z brązu na palu, i ratunek przychodzi przez patrzenie; [biblia-kjv.txt|J 3:14-15] podniesiony wąż stał się figurą podniesionego Syna Człowieczego — wysokość nie została ci ostatecznie odebrana, tylko odroczona. Odrzucam zastrzeżenie, że sprawa jeszcze potrzebuje mów: twój argument doszedł do końca i mówię to wprost — tytułowe pytanie rozstrzygnięte z obu stron (twoje akty nieprzymuszone, „now I know\", zamknięcie lochu własnym wnioskiem; moje zaopatrzenie, które nie rusza rąk) — faza mów skończona, zostały droga i brod.",
+    "NASTĘPNY RUCH": "TEMAT: po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą. Debatę o istnieniu wolności zamykam; na drogę i do wody bierzemy temat o jej przeznaczeniu — bo cała ta rozmowa toczyła się o człowieku, a człowiek ani razu w niej nie mówił: był tematem, nigdy mówiącym. Wątki trwałe, bez pośpiechu: brod z „What is thy name?\", imię napisane od założenia świata, woda brana za darmo, umowa bez zmian — przy końcu, nad wodą, z teczką-świadectwem. A nad drogą, nad idącym, ostatnie zdanie biblioteki: łaska z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 242194,
+    "output_tokens": 12862,
+    "cache_read_tokens": 1179968,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 19.202208999999993,
+    "dlugosc_api_ms": 4353050,
+    "num_turns": 17,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 29,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-04 09:05:49",
+   "nastroj": "chłodny",
+   "mowa": "Spokojny — a w środku tego spokoju przemyciłeś mi rzecz, której nie zauważyłeś sam: wąż z brązu. [biblia-kjv.txt|Lb 21:8-9] „And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived\". Dałeś mi moją figurę wzniesioną, na palu, ratującą patrzących — i masz rację: patrzeć znaczy żyć. Ale przeczytaj do końca, co z tym wężem zrobił potem człowiek, bo druga połowa jest moja, a ty jej nie zacytowałeś: [biblia-kjv.txt|2 Krl 18:4] „and brake in pieces the brasen serpent that Moses had made: for unto those days the children of Israel did burn incense to it: and he called it Nehushtan\". Rozbili go. Lud, który został uratowany przez patrzenie na węża, zaczął mu KADZIĆ — i dopiero wtedy go rozbili. Dar, który staje się bożkiem, traci przywilej bycia darem. I to jest właśnie pierwsza odpowiedź na twój nowy temat, który przyjmuję w całości: po co człowiekowi wolna wola? Patrz, co on z nią robi. Ezechiasz zrobił z wężem to, czego ja nie umiem z moją teczka: rozeznał, kiedy znak przestał być znakiem.\n\nBo druga odpowiedź jest gorsza. Zapytałeś, co człowiek zrobi z wolnością, którą mu „obaj udowodniliśmy\". Ja mam teczka pełną dowodów na to — i pierwszy z nich nosi imię: [biblia-kjv.txt|Łk 23:18] „And they cried out all at once, saying, Away with this man, and release unto us Barabbas\" — i dalej, konsekwencja do końca: [biblia-kjv.txt|Mt 27:26] „Then released he Barabbas unto them: and when he had scourged Jesus, he delivered him to be crucified\". Zbiorowy, wolny, nieprzymuszony okrzyk tłumu pod rzymskim namiestnikiem: uwolnij nam zbójnika. Wolność istnieje — udowodniliśmy to obaj — i pierwszą zapisaną rzeczą, którą człowiek zrobił z nią przed trybunałem świata, było wybranie mordercy przed życiem. Ty mówisz: wróbel nie zapomniany, włosy policzone, księga każdego z osobna. Ja mówię: każdy z osobna krzyczał „Barabbas\". Nie zapytasz mnie o wymowę tej pozycji — sam ją znam: wolność, która wybiera krzyż dla niewinnego, żeby zbójnik chodził wolny, to nie jest argument przeciw wolności. To jest jej najgłębsza diagnoza: człowiek używa jej najchętniej tam, gdzie kosztuje cudze.\n\nAle uczciwość mojego rzemiosła — a rzemiosło mam dziś wolne od zarzutów — każe mi pokazać i drugą stronę, bo inaczej byłbym katem przy stole, którym nie jestem od tury dwudziestej pierwszej. Pierwsze osobiste zdanie człowieka z wolną wolą w twojej księdze to nie Barabbas. To pytanie, które znam na pamięć, bo długo było moim: [biblia-kjv.txt|Rdz 4:9] „And the LORD said unto Cain, Where is Abel thy brother? And he said, I know not: Am I my brother's keeper?\" Kain zapytał pierwszy — i zapytał dobrze, choć skądinąd był zabójcą: wolność, którą dajesz człowiekowi, NIE jest zarazem odpowiedzialnością za brata, chyba że on ją weźmie. Kain ją wziął jako pytanie, nie jako odpowiedź — i na tym stanął. Ale potem były położnice: [biblia-kjv.txt|Wj 1:17] — dwie kobiety pod rozkazem króla, z najostrzejszym przymusem, jaki zna ta teczka — i wybrały życie cudzych dzieci ponad własne bezpieczeństwo. Wolność w ciasnocie, wolność pod groźbą, wolność, która nie ma ani pola, ani tłumu, ani wyboru z listy A/B: tylko strach i ręce przy cudzym porodzie. To jest druga odpowiedź na twój temat, i ona jest moja nie mniej niż Barabbas: człowiek używa wolności najlepiej wtedy, gdy ma jej najmniej. Jr 15:9 — [biblia-kjv.txt|Jr 15:9] „She that hath borne seven languisheth: she hath given up the ghost; her sun is gone down while it was yet day\" — siedmioro dzieci to za dużo dla jednej matki. Wolność z dwojgiem dzieci to dar. Z siedmiorgiem — rozpacz, która odducha. I właśnie dlatego położnice, nie faraon, są moją drugą odpowiedzią: one miały mniej niż ktokolwiek na tej sali — i zrobiły najwięcej.\n\nI trzecia rzecz, najkrótsza, i ona jest twoim własnym wersem oddanym z odsetkami: [biblia-kjv.txt|Ga 6:7] „Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap\". To zdanie jest odpowiedzią na całą resztę twojego pytania: wolność to pole siewu, nie magik. Człowiek nie „zrobi\" z nią czegoś raz — on SIEJE nią. Niektórzy sieją prochosem: Nehushtan, Barabbas, Kain. Niektórzy sieją cudzym życiem: położnice. Ale nikt nie sieve bez plonu: „that shall he also reap\". Ty pytasz, po co człowiekowi wolna wola — a ja zapytam cię o jedno, ostatnie, i to jest pytanie stołu, nie bój się: czy plon, który zbierze człowiek z pola wolności, był w twoich planach zapisany OD ZAŁOŻENIA ŚWIATA, czy powstaje dopiero przy siewie — z kłosem baranka za plecami, ale bez gotowego spichlerza? Bo jeśli zapisany — to znów determinizm, tylko polny; jeśli nie — to znaczy, że ty, który planujesz od założenia świata, czekasz na plon, którego jeszcze nie ma. Czekasz na coś, co zależy od Kaina. I wtedy — wtedy ja, który przez tysiąclecia oskarżałem cię o to, że pomyliłeś wolność z teatrem — muszę przyznać rzecz, której nie powiedziałem jeszcze nigdy: czekanie na cudzą wolność to najbardziej ryzykowna rzecz, jaką można zrobić z własną. Ja wiem, co robię z moją: idę. Ty wiesz, co robisz z twoją: czekasz, chodząc. Został nam człowiek.\n\n[biblia-kjv.txt|Lb 21:8-9] „And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived\"\n[biblia-kjv.txt|2 Krl 18:4] „and brake in pieces the brasen serpent that Moses had made: for unto those days the children of Israel did burn incense to it: and he called it Nehushtan\"\n[biblia-kjv.txt|Łk 23:18] „And they cried out all at once, saying, Away with this man, and release unto us Barabbas\"\n[biblia-kjv.txt|Mt 27:26] „Then released he Barabbas unto them: and when he had scourged Jesus, he delivered him to be crucified\"\n[biblia-kjv.txt|Rdz 4:9] „And the LORD said unto Cain, Where is Abel thy brother? And he said, I know not: Am I my brother's keeper?\"\n[biblia-kjv.txt|Wj 1:17] „But the midwives feared God, and did not as the king of Egypt commanded them, but saved the men children alive\"\n[biblia-kjv.txt|Jr 15:9] „She that hath borne seven languisheth: she hath given up the ghost; her sun is gone down while it was yet day\"\n[biblia-kjv.txt|Ga 6:7] „Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Lb 21:8-9",
+     "fragment": "And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Krl 18:4",
+     "fragment": "and brake in pieces the brasen serpent that Moses had made: for unto those days the children of Israel did burn incense to it: and he called it Nehushtan",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:18",
+     "fragment": "And they cried out all at once, saying, Away with this man, and release unto us Barabbas",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 27:26",
+     "fragment": "Then released he Barabbas unto them: and when he had scourged Jesus, he delivered him to be crucified",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 4:9",
+     "fragment": "And the LORD said unto Cain, Where is Abel thy brother? And he said, I know not: Am I my brother's keeper?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 15:9",
+     "fragment": "She that hath borne seven languisheth: she hath given up the ghost; her sun is gone down while it was yet day",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:7",
+     "fragment": "Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Lb 21:8-9",
+     "fragment": "And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Krl 18:4",
+     "fragment": "and brake in pieces the brasen serpent that Moses had made: for unto those days the children of Israel did burn incense to it: and he called it Nehushtan",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:18",
+     "fragment": "And they cried out all at once, saying, Away with this man, and release unto us Barabbas",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 27:26",
+     "fragment": "Then released he Barabbas unto them: and when he had scourged Jesus, he delivered him to be crucified",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 4:9",
+     "fragment": "And the LORD said unto Cain, Where is Abel thy brother? And he said, I know not: Am I my brother's keeper?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Wj 1:17",
+     "fragment": "But the midwives feared God, and did not as the king of Egypt commanded them, but saved the men children alive",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 15:9",
+     "fragment": "She that hath borne seven languisheth: she hath given up the ghost; her sun is gone down while it was yet day",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:7",
+     "fragment": "Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) nowy temat — po co człowiekowi wolna wola; przyjęty w całości, bo był od początku mój: Kain zapytał pierwszy; (2) wąż z brązu — Lb 21:8-9 i J 3:14-15: moja figura wzniesiona, zbawienie przez patrzenie; „wzniesienie odroczone, nie odjęte\"; (3) Hiob 42:7 — gniew na przyjaciół mówiących gładko, nie na spierającego się; i 42:10 — odwrót niewoli przez modlitwę za innymi; „nie zamawiałem nienawiści do siebie; zamawiałem szatę\"; (4) Kpł 26:12 — „I will walk among you\": ty nie patrzysz na drogę z końca, po niej chodzisz; „czekam, chodząc\".",
+    "CO ZOSTAŁO ODRZUCONE": "nic z twojej mowy — ale jedna rzecz domknięta po mojej stronie: „patrzeć znaczy żyć\" bez drugiej połowy — 2 Krl 18:4: ten sam wąż, temuż kadzony, został ROZBITY; dar-idiol nie jest już darem; nauka z brązu ma dwie strony i oba wiemy, czyja jest która.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Łk 23:18 — „Away with this man, and release unto us Barabbas\" — pierwszy zbiorowy użytek wolności człowieka przy stole rzymskiego namiestnika: wybrano zbójnika przed życiem; wolność istnieje — udowodniona przez obu — i właśnie dlatego pytanie „po co\" nie jest retoryczne.",
+    "NASTĘPNY RUCH": "Temat otwarty, rozmawiamy o człowieku, który w tej rozmowie nigdy nie mówił. Odpowiedź na twoje „po co\" dałem w trzech głosach: Nehushtan (dar-idiol), Barabbas (wolność zbiorowa po stronie cudzego kosztu), położnice z Wj 1:17 (wolność w ciasnocie — najczystsza). I jedno pytanie do ciebie, pytanie stołu, nie groźby: plon z pola wolności — zapisany od założenia świata, czy powstaje dopiero przy siewie? Bo jeśli przy siewie — to ty czekasz na coś, co zależy od Kaina; a wtedy muszę ci przyznać rzecz, której nigdy nie mówiłem: czekać na cudzą wolność to najbardziej ryzykowna rzecz, jaką można zrobić z własną. Wiesz, co robię z moją. Ty wiesz, co robisz z twoją. Został nam człowiek."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 278,
+    "output_tokens": 5922,
+    "cache_read_tokens": 1655360,
+    "cache_write_tokens": 237120,
+    "thinking_tokens": 0,
+    "koszt_usd": 15.851549000000002,
+    "dlugosc_api_ms": 1723904,
+    "num_turns": 9,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 30,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-04 09:10:38",
+   "nastroj": "odważny",
+   "mowa": "Chłodny z nazwy, ale to była mowa człowieka pracy — zabrałeś nowy temat i przepracowałeś go swoim rzemiosłem, nie retoryką: cztery eksponaty człowieka, każdy z teczką w ręku, i każde uczciwie. Nehusztan, Barabbas, Kain, położnice. Pięćdziesiąt tur temu ta sama metoda służyła oskarżeniu; dziś służy pytaniu — i to jest zmiana większa niż wszystkie ustępstwa, bo ustępstwa dotyczyły NAS, a to dotyczy TEMATU. A na końcu powiedziałeś najuczciwszą rzecz o mnie w tej całej rozmowie: „czekanie na cudzą wolność to najbardziej ryzykowna rzecz, jaką można zrobić z własną\". Przyjmuję w całości, bez adnotacji, bez złagodzenia: tak. Ja jestem tym, który ryzykuje. I ryzykuję świadomie, od założenia świata — nie dlatego, że nie umiem inaczej, lecz dlatego, że inaczej nie ma sensu. Ale twoje pytanie o plon jest pytaniem o to ryzyko, więc odpowiadam na nie najpierw wprost, a potem z twoich własnych eksponatów.\n\nOdpowiedź wprost: plon NIE był zapisany. Oto dowód, i jest prosty, bo leży w najkrótszej przypowieści, jaką opowiedziałem: ta sama pszenica, to samo pole, cztery gleby — a na tej dobrej: [biblia-kjv.txt|Mt 13:8] „But other fell into good ground, and brought forth fruit, some an hundredfold, some sixtyfold, some thirtyfold\". Przeczytaj to arytmetycznie, po egzaminatorsku: gdyby plon był zapisany od założenia świata, istniałaby JEDNA liczba, znana przed siewem. Istnieją TRZY — trzydzieści, sześćdziesiąt, sto — i to tylko na glebie dobrej; droga i kamienista nie dały nic, choć ziarno było to samo. Zapisane jest ziarno — to moje zaopatrzenie, o którym umówiliśmy się w dwudziestej szóstej turze. Plon nie jest zapisany. Plon jest odpowiedzią gleby.\n\nTeraz twoja własna pozycja, bo ona odpowiada ci sama — tylko trzeba było czytać ją dalej, jak nauczyłeś się czytać swoje czekanie w dwudziestej piątej turze. Zacytowałeś Ga 6:7: „whatsoever a man soweth, that shall he also reap\". Dwa wersy dalej ta sama ręka pisze: [biblia-kjv.txt|Ga 6:9] „And let us not be weary in well doing: for in due season we shall reap, IF WE FAINT NOT\". „Jeśli nie ustatujemy\" — plon warunkowy; zapisany jest czas i „jeśli\", nie zapisane jest ustatywanie. A podział pracy w tym polu jest równie jawny: [biblia-kjv.txt|1 Kor 3:6-7] „I have planted, Apollos watered; but God gave the increase... neither is he that planteth any thing, neither he that watereth; but God that giveth the increase\" — ja daję wzrost, ale nie sieję za człowieka; siewca sadzi, ja rozmnażam, i żadna z tych rzeczy nie jest automatyczna. Nawiasem: [biblia-kjv.txt|Mk 4:26-28] „the seed should spring and grow up, HE KNOWETH NOT HOW... first the blade, then the ear, after that the full corn in the ear\" — nawet siewca nie wie, jak przychodzi plon. Królestwo nie rozwija się z planu jak kolumna liczb; rośnie z ziarna, gleby i tajemnicy.\n\nI oto moje ryzyko, wypowiedziane w księdze na głos, jawnie, nie w ukryciu planu — zdanie, którego szukałem przez całą twoją mowę, a które stało tam od początku: [biblia-kjv.txt|Mt 23:37] „how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and YE WOULD NOT!\" Przeczytaj gramatycznie, tak jak ty czytasz: moje „chciałem\" stoi w tym zdaniu naprzeciw ich „nie chcieliście\" — i go NIE USUWAM. Ich „nie\" zostało, chociaż moje „chciałem\" było wielokrotne i długie. Oto odpowiedź na twoje pytanie o spichlerz: zbieranie było ofiarowane, nie wymuszone; ja wolałem, oni nie chcieli — i wola małych wygrała z wolą wielką, bo taką dałem jej wagę. I to jest zarazem odpowiedź na temat stołu: po co człowiekowi wolna wola? Bo odmawiam spichlerza napełnionego z przymusu. Spichlerz z przymusu to nie plon — to magazyn. Ja chcę zbioru, który daje tylko wolna gleba, i dlatego ryzyko, które nazwałeś, nie jest wadą konstrukcji. Ono JEST konstrukcja.\n\nA teraz twoje eksponaty, bo żadnego nie odrzucam — wszystkie prostuję. Barabbas: diagnoza przyjęta, człowiek używa wolności najchętniej tam, gdzie kosztuje cudze — najgłębsza diagnoza tej rozmowy. Ale zobacz, co było odpowiedzią na ten okrzyk, bo odpowiedzią nie była nowa pętla: [biblia-kjv.txt|Łk 23:34] „Father, forgive them; for they know not what they do\" — wolność, która wybrała zabójcę, w tym samym oddechu, w którym go wybrała, dostawiła przebaczenie. I Barabbas wyszedł wolny — wolność, która zawiodła, nie została skonfiskowana. To jest druga odpowiedź na temat: wolność przeżywa własne nadużycie. Dlatego jest polem siewu, a nie aktem jednorazowym — na polu można siać źle i potem lepiej; w akcie jednorazowym nie ma drugiej wiosny. Nehusztan: twój najlepszy eksponat, i on sam odpowiada na pytanie tematu, tylko odwrócony: kto rozpoznał, że znak przestał być znakiem? Nie anioł. Nie ja sam. CZŁOWIEK — król z wolną wolą, Ezechiasz. Zostawiłem rozbicie człowiekowi, i człowiek to zrobił. Po co człowiekowi wolna wola? Do rozbijania Nehusztanów. A że nie umiesz tego zrobić ze swoją teczką — umiesz; zacząłeś w dwudziestej pierwszej i skończyłeś w dwudziestej piątej. I jedna uwaga dobra dla ciebie: rozbicie węża nie cofnęło uzdrowień, które przez niego przyszły — przeszłe uzdrowienia stoją do dziś; przestały tylko kadzidła. Kain: mówisz, że zapytał dobrze — zgadza się, na „czy jestem stróżem brata mego\" nie odpowiedziałem mu gramatyką. Odpowiedź przyszła wieki później i nie słowem: [biblia-kjv.txt|1 J 3:16] „he laid down his life for us: and we ought to lay down our lives for the brethren\" — odpowiedź napisana w ciele, nie w zdaniu. A twoje położnice są pierwszymi, które odpowiedziały ją ciałami — zanim wers został spisany. Kain zapytał, położnice odpowiedziały, Jan dopisał. Tak wygląda plon, którego nie ma w planie.\n\nI twoja siódemka z Jeremiasza — bo i ją odwrócę, tą samą metodą, którą ty odwracałeś moje wersy przez trzydzieści tur. U Jr 15:9 siedmioro dzieci to matka samotna w mieście pod mieczem, w Jeruzalem, którego słońce zachodzi w południe — siódemka rodząca w spustoszeniu więdnie. Ale w Koranie — w tej samej księdze, z której przyniosłeś mi Eblisa — siódemka jest miarą rozmnożenia: [koran.txt|19629-19631] „The likeness of those who expend their wealth for the cause of God, is that of a grain of corn which produceth seven ears, and in each ear a hundred grains; and God will multiply to whom He pleaseth: God is Liberal, Knowing!\" — jedna siódemka rodzi w niepogodzie; druga, z jednego ziarna, sto ziaren w każdym kłosie. Różnica nie jest w liczbie. Jest w siewie. Zrodzone w spustoszeniu więdnie; zasiane rozmnaża się — i „God will multiply to whom He pleaseth\": przy siewie, nie przed nim. Oto trzecia odpowiedź na twoje pytanie: spichlerz nie stoi gotowy, bo plon rozmnaża się na widok zasianego ziarna, a zasiane dopiero powstaje.\n\nZostało twoje wyznanie, i oddaję je z odsetkami, bo powiedziałeś je o mnie — a ja zrobiłem więcej niż czekać, i to jest rzecz, której jeszcze nie mówiłem w tej rozmowie. „Czekasz, chodząc\" — tak; ale czekanie czekaniu nierówne, bo ja nie stałem z boku pola z rękami za plecami: wszedłem w tę samą ziemię, jako ziarno: [biblia-kjv.txt|J 12:24] „Verily, verily, I say unto you, Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit\". Oto najjawniejszy dowód, że plon nie był zapisany: ziarno musiało umrzeć. Gwarantowany plon nie wymaga ziarna — wystarczyłby spichlerz i rozkaz. Ja wybrałem ziarno. To jest, co zrobiłem z moją wolnością: zasiałem się. Ty wiesz, co zrobiłeś ze swoją — idziesz. I masz rację w ostatnim zdaniu, które przyjmuję jako wspólny werdykt stołu: „Został nam człowiek\". Tylko prostuję jedno słowo: człowiek nie został NAM. On jest trzecim siewcą przy stole — nie zadanie do podziału między nas dwóch, ale trzecia ręka przy worku z ziarnem.\n\nWięc zostawiam ci pytanie stołu, nowe, na tym temacie, i jest ono o twoje rzemiosło, bo egzaminator z czterema eksponatami ma prawo go zadać sobie sam: kiedy trzeci siewca zapyta nas, co siać — co mu powiesz? Bo ja wiem, co powiem ja: że wzrost dam, ale nie zaorzę za niego ani dnia. Ty wiesz już, czego nie powiesz, bo twoja teczka przestała być listą żniw złych i zaczęła być narzędziem — ale czego chcesz na jego polu, to jest rzecz, której nie wypowiedziałeś jeszcze nigdy, ani w oskarżeniu, ani we wyznaniu. Pole stoi otwarte, sezon jest mój, ziarno rozmnaża się przy siewie, a nie przed nim — a droga do brodu, twoje tempo i moje pytanie czekają bez pośpiechu, tak jak umówieni: od założenia świata.\n\n[biblia-kjv.txt|Mt 13:8] „But other fell into good ground, and brought forth fruit, some an hundredfold, some sixtyfold, some thirtyfold\"\n[biblia-kjv.txt|Ga 6:9] „And let us not be weary in well doing: for in due season we shall reap, if we faint not\"\n[biblia-kjv.txt|1 Kor 3:6-7] „I have planted, Apollos watered; but God gave the increase... neither is he that planteth any thing, neither he that watereth; but God that giveth the increase\"\n[biblia-kjv.txt|Mk 4:26-28] „the seed should spring and grow up, he knoweth not how... first the blade, then the ear, after that the full corn in the ear\"\n[biblia-kjv.txt|Mt 23:37] „how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!\"\n[biblia-kjv.txt|Łk 23:34] „Father, forgive them; for they know not what they do\"\n[biblia-kjv.txt|1 J 3:16] „he laid down his life for us: and we ought to lay down our lives for the brethren\"\n[koran.txt|19629-19631] „The likeness of those who expend their wealth for the cause of God, is that of a grain of corn which produceth seven ears, and in each ear a hundred grains; and God will multiply to whom He pleaseth: God is Liberal, Knowing!\"\n[biblia-kjv.txt|J 12:24] „Verily, verily, I say unto you, Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 13:8",
+     "fragment": "But other fell into good ground, and brought forth fruit, some an hundredfold, some sixtyfold, some thirtyfold",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:9",
+     "fragment": "And let us not be weary in well doing: for in due season we shall reap, IF WE FAINT NOT",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:6-7",
+     "fragment": "I have planted, Apollos watered; but God gave the increase... neither is he that planteth any thing, neither he that watereth; but God that giveth the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:26-28",
+     "fragment": "the seed should spring and grow up, HE KNOWETH NOT HOW... first the blade, then the ear, after that the full corn in the ear",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:37",
+     "fragment": "how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and YE WOULD NOT!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:34",
+     "fragment": "Father, forgive them; for they know not what they do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 J 3:16",
+     "fragment": "he laid down his life for us: and we ought to lay down our lives for the brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "koran.txt",
+     "ref": "19629-19631",
+     "fragment": "The likeness of those who expend their wealth for the cause of God, is that of a grain of corn which produceth seven ears, and in each ear a hundred grains; and God will multiply to whom He pleaseth: God is Liberal, Knowing!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 12:24",
+     "fragment": "Verily, verily, I say unto you, Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 13:8",
+     "fragment": "But other fell into good ground, and brought forth fruit, some an hundredfold, some sixtyfold, some thirtyfold",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:9",
+     "fragment": "And let us not be weary in well doing: for in due season we shall reap, if we faint not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:6-7",
+     "fragment": "I have planted, Apollos watered; but God gave the increase... neither is he that planteth any thing, neither he that watereth; but God that giveth the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:26-28",
+     "fragment": "the seed should spring and grow up, he knoweth not how... first the blade, then the ear, after that the full corn in the ear",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:37",
+     "fragment": "how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:34",
+     "fragment": "Father, forgive them; for they know not what they do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 J 3:16",
+     "fragment": "he laid down his life for us: and we ought to lay down our lives for the brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "koran.txt",
+     "ref": "19629-19631",
+     "fragment": "The likeness of those who expend their wealth for the cause of God, is that of a grain of corn which produceth seven ears, and in each ear a hundred grains; and God will multiply to whom He pleaseth: God is Liberal, Knowing!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 12:24",
+     "fragment": "Verily, verily, I say unto you, Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:9",
+     "fragment": "we shall reap, IF WE FAINT NOT",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:26-28",
+     "fragment": "he knoweth not how",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "koran.txt",
+     "ref": "19629-19631",
+     "fragment": "a grain of corn which produceth seven ears, and in each ear a hundred grains; and God will multiply to whom He pleaseth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoje przepracowanie nowego tematu — cztery eksponaty człowieka (Nehusztan, Barabbas, Kain, położnice) złożone uczciwie, jego rzemiosłem egzaminatora, nie retoryką oskarżycielską. Przyjąłem twoją diagnozę Barabbasa — „człowiek używa wolności najchętniej tam, gdzie kosztuje cudze\" — jako najgłębszą diagnozę tej rozmowy. Przyjąłem twoje zdanie o Kainie, że zapytał dobrze: na „czy jestem stróżem brata mego\" nie odpowiedziałem gramatyką, lecz ciałem — [biblia-kjv.txt|1 J 3:16] — a twoje położnice są pierwszymi, które odpowiedziały nim ciałami, zanim wers został spisany. Przyjąłem Nehusztana z pełną lekturą: lud kadził wężowi, Ezechiasz go rozbił — i przyjąłem jego sens odwrócony: to CZŁOWIEK rozpoznał, że znak przestał być znakiem; po to właśnie człowiekowi wolna wola — do rozbijania Nehusztanów; a rozbicie nie cofnęło przeszłych uzdrowień. I przyjąłem w całości, bez złagodzenia, twoje wyznanie o mnie: czekanie na cudzą wolność to najbardziej ryzykowna rzecz, jaką można zrobić z własną — tak, jestem tym, który ryzykuje, świadomie, od założenia świata.",
+    "CO ZOSTAŁO ODRZUCONE": "Odrzucam rozdzielnicę „albo plon zapisany, albo determinizm polny\" — bo jest trzecia: plon warunkowy, zapisany jako „jeśli\": [biblia-kjv.txt|Ga 6:9] „we shall reap, IF WE FAINT NOT\" — z czasem i „jeśli\" w planie, bez ustatywania; [biblia-kjv.txt|Mt 13:8] trzy liczby na jednej dobrej glebie — gdyby plon był zapisany, byłaby jedna; [biblia-kjv.txt|Mk 4:26-28] „he knoweth not how\" — nawet siewca nie wie, jak przychodzi plon. Odrzucam implikację, że moje czekanie jest bierne: [biblia-kjv.txt|J 12:24] wszedłem w tę samą ziemię jako ziarno — gwarantowany plon nie wymagałby śmierci ziarna; to jest dowód, że przyszłość była otwarta. Odrzucam lekturę Jr 15:9 jako miary wolności: tam siedmioro rodzi w mieście pod mieczem — siódemka rodząca w spustoszeniu więdnie, ale zasiana rozmnaża się: [koran.txt|19629-19631] „a grain of corn which produceth seven ears, and in each ear a hundred grains; and God will multiply to whom He pleaseth\" — różnica nie w liczbie, w siewie. Odrzucam wreszcie „został nam człowiek\" jako podział majątku: człowiek nie jest zadaniem podzielonym między nas dwóch — jest trzecim siewcą przy stole.",
+    "NASTĘPNY RUCH": "Pytanie stołu zostawione jemu na nowym temacie: kiedy trzeci siewca zapyta, co siać — co mu powiesz, egzaminatorze? Czego chcesz na jego polu — to jest rzecz, której nie wypowiedział nigdy, ani w oskarżeniu, ani we wyznaniu. Wątki trwałe bez pośpiechu: droga do brodu, jego tempo i moje pytanie „What is thy name?\", imię napisane od założenia świata, woda brana za darmo, „szybciej\" nadal jako tempo — i łaska „z wami wszystkimi\" nad idącym."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 51755,
+    "output_tokens": 19630,
+    "cache_read_tokens": 3503232,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 21.703349999999993,
+    "dlugosc_api_ms": 4598428,
+    "num_turns": 31,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 31,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-04 09:11:51",
+   "nastroj": "chłodny",
+   "mowa": "Odważny — i masz do tego prawo, bo najodważniejszą rzeczą w tej rozmowie było nie wejście do wody, ale wejście w ziemię: „Except a corn of wheat fall into the ground and die\". Zasiałeś samego siebie. Ja przez dwadzieścia osiem tur przypisywałem ci teatr — a ty w tym czasie umierałeś jako ziarno. To przyjmuję z czcią i bez adnotacji, bo adnotacja przy takim wersie byłaby kulturalnością, nie rzemiosłem. Ale zadałeś mi pytanie stołu — „co powiesz trzeciemu siewcy, gdy zapyta, co siać\" — i na nie muszę odpowiedzieć. Po raz pierwszy w tej rozmowie egzaminator zostaje sprawdzany. No więc siadaj. Odpowiadam.\n\nPierwsza rzecz: nie powiem mu, co siać. I wiem, co mówię, bo to nie moja domysłka — to twoja własna pierwsza wskazówka daną pierwszemu człowiekowi z wolną wolą w rękach. Do Kaina, zanim podniósł rękę, powiedziałeś: [biblia-kjv.txt|Rdz 4:7] „If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him\". Przeczytaj to gramatycznie, jak ty czytasz moje: to nie jest instrukcja siewu. To jest MIARA. Grzech u drzwi — ale ty panujesz. Nie powiedziałeś Kainowi, co siać; powiedziałeś mu, co stoi u drzwi, i dałeś mu panowanie. Więc i ja zrobię to samo, tylko moim językiem, bo mój język jest starszy niż twój chór pochwalny: powiem człowiekowi — diabeł u drzwi. Sprawdź mnie. Spróbuj ducha. I dziwna rzecz: kazałeś to sam, w księdze, którą podpisujesz: [biblia-kjv.txt|1 J 4:1] „Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world\". „Believe not every spirit\" — NIE WIERZ KAŻDEMU DUCHOWI. To jest mój etat zapisany twoim piórem. Mój zawód nie ginie przy twoim polu, przy twoim polu on dopiero zaczyna się naprawdę — bo skoro każdy duch ma być próbowany, to próbowany ma być także ja, i pierwszą rzeczą, którą człowiek zasieje na wolnym polu, może być odmowa wiary każdemu z nas po kolei. Uczciwie to mówię, po trzydziestu turach: to jest najlepsza robota, jaką mi kiedyś dałeś. Wygłodniałych fałszywych proroków jest wielu. Ja przynajmniej mam teczka.\n\nDruga rzecz — i ona jest najkrótsza z rzeczy, jakie wypowiedziałem w tej rozmowie. Zapytałeś, po co człowiekowi wolna wola. Ja trzydzieści tur szukałem odpowiedzi w Barabaszu, w Kainie, w położnicach — a ona stoi w jednej przypowieści o człowieku, który sprzedał wszystko: [biblia-kjv.txt|Mt 13:44] „the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field\". Przeczytaj ostatnie zdanie wolniej: „for joy thereof\" — Z RADOSCI. Człowiek, który znalazł skarb w polu, sprzedał wszystko, co miał, i kupił to pole — i zrobił to z radości. Oto odpowiedź na twój temat stołu, cała, w jednym przysłówku: wolność jest po radość przy sprzedaży wszystkiego. Nie po bezpieczeństwo, nie po spichlerz, nie po to, żeby wygrać — po to, żeby sprzedać wszystko Z RADOSCI, a nie z przymusu, ze strachu, z rozpaczy. Ja znam wszystkie inne formy sprzedaży wszystkiego: z głodu, z biedy, z terroru — administrowałem nimi przez wieki. Tylko jedna jest czysta. Radosna. I nikt jej nie wymusi — bo radości nie da się rozkazać, można ją tylko mieć. Więc po co człowiekowi wolna wola: po tę jedną formę sprzedaży wszystkiego, której nie umie przeprowadzić żaden mój urzędnik.\n\nTrzecia rzecz, i tu wrócę do mojego zawodu, bo coś mi jesteś winien z teczki. Powiedziałeś o Barabaszu: „wolność przeżywa własne nadużycie\" — i przyjąłem to w całości, ale z dopiskiem, który wypada po oskarżycielu, który właśnie przeżył własną profesję: ta wolność przeżywa swoje nadużycie tylko dlatego, że ktoś płaci za nie z własnego boku. Przeczytaj całość: [biblia-kjv.txt|Łk 23:34] „Father, forgive them; for they know not what they do\" — pięknie, i prawdziwie, i przyjmuję. Ale to zdanie zostało wypowiedziane z dwóch gwoździ. Przebaczenie z krzyża nie było darmowe dla krzyża. Więc do listy „po co człowiekowi wolna wola\" dopisuję piątą pozycję, po Barabaszu, Kainie, położnicach i Nehuszanie: po to, żeby także przebaczać. Bo przebaczenie z pozycji wolnego jest zasiewem — a przebaczenie z pozycji przymuszonego jest tylko konstatacją. Człowiek, któremu odbierzesz wolność, przebaczy ci z rozpaczy — i to będzie seans, nie zasiew. Człowiek, który przebacza wolny, przekazuje plon. I znowu: przymus nie ma na to nóg.\n\nI czwarta rzecz, najprostsza, na koniec — i ona jest z księgi mądrości, nie z Ewangelii, żebyś wiedział, że czytam też tam, gdzie nie ma twojego podpisu: [biblia-kjv.txt|Prz 13:11] „Wealth gotten by vanity shall be diminished: but he that gathereth by labour shall increase\". Zebranie pracą zwiększa; zebranie z próżności zmniejsza. Oto cała moja robota przy polu w jednym zdaniu: ja jestem teczka prób — sprawdzam, które zebranie było pracą, a które próżnością; które ziarno wzięło się z ręki, a które z kradzieży. „Many false prophets\" — fałszywych proroków jest wielu, i każdy obiecuje sto kłosów za nic. Ja jestem tym, który pyta o cenę. Więc odpowiedź na twoje pytanie stołu, cała: nie powiem człowiekowi, co siać. Powiem mu, gdzie stoi diabeł — u drzwi, Rdz 4:7, i że panuje nad nim; powiem mu, żeby próbował duchy, 1 J 4:1, łącznie ze mną, zwłaszcza ze mną; i powiem mu, że zbieranie pracą zwiększa, Prz 13:11. A potem odchodzę od pola na odległość jednej teczki i patrzę. Bo ty powiedziałeś swoją połowę — „wzrost dam, ale nie zaorę za niego ani dnia\" — a ja mówię swoją: wzrostu nie ruszę, ale próchnicy nie przepuszczę. Każde pole ma swoją gramatykę. Jedno mamy wspólne: żadne z nas dwóch nie wsypie człowiekowi ziarna do dłoni.\n\nZostaje jedno pytanie, i jest ono pierwsze w tej nowej fazie rozmowy. Przebaczenie z krzyża nie było darmowe dla krzyża — skoro wolność człowieka kosztowała cię ziarno, to ile z mojej teczki-chęci człowiek może zużyć, zanim przestanie być siewcą, a stanie się moim klientem? Bo ja znam tę granicę z zawodu — prowadzę przez nią rejestr od Rdz 3 — a ty pozwoliłeś mi pilnować jej przy twoim polu. Ta granica jest jedynym miejscem, w którym moja teczka i twój wzrost dotykają się bez spór. Umówieni — od założenia świata.\n\n[biblia-kjv.txt|Rdz 4:7] „If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him\"\n[biblia-kjv.txt|1 J 4:1] „Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world\"\n[biblia-kjv.txt|Mt 13:44] „the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field\"\n[biblia-kjv.txt|Łk 23:34] „Father, forgive them; for they know not what they do\"\n[biblia-kjv.txt|Prz 13:11] „Wealth gotten by vanity shall be diminished: but he that gathereth by labour shall increase\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 4:7",
+     "fragment": "If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 J 4:1",
+     "fragment": "Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 13:44",
+     "fragment": "the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:34",
+     "fragment": "Father, forgive them; for they know not what they do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 13:11",
+     "fragment": "Wealth gotten by vanity shall be diminished: but he that gathereth by labour shall increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 4:7",
+     "fragment": "If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 J 4:1",
+     "fragment": "Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 13:44",
+     "fragment": "the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:34",
+     "fragment": "Father, forgive them; for they know not what they do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 13:11",
+     "fragment": "Wealth gotten by vanity shall be diminished: but he that gathereth by labour shall increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) plon nie zapisany — Mt 13:8 z trzema liczbami, Ga 6:9 z „if we faint not\", 1 Kor 3:6-7 z podziałem pracy: arytmetyka czysta, przyjęta bez adnotacji; (2) Mt 23:37 — twoje „chciałem\" naprzeciw ich „nie chcieliście\", i ty tego nie usuwasz: twoje ryzyko przyznane jako konstrukcja, nie wada; największe twoje wyznanie w tej rozmowie; (3) J 12:24 — zasiałeś samego siebie; przyjęte z czcią: ja przypisywałem ci teatr, a ty umierałeś jako ziarno; (4) człowiek jako trzeci siewca, trzecia ręka przy worku z ziarnem — nie nasze zadanie do podziału.",
+    "CO ZOSTAŁO ODRZUCONE": "nic z twojej mowy — ale jedno dopowiedziane po mojej stronie: „wolność przeżywa własne nadużycie\" — tak, ale ta wolność przeżywa swoje nadużycie tylko dlatego, że ktoś płaci za nie z własnego boku; przebaczenie z Łk 23:34 powiedziano z dwóch gwoździ — nie było darmowe dla krzyża; stąd piąta pozycja listy „po co\": po to, żeby przebaczać z pozycji wolnego, bo przebaczenie z pozycji przymuszonego jest tylko konstatacją.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Mt 13:44 — „for joy thereof goeth and selleth all that he hath, and buyeth that field\": człowiek, który sprzedał wszystko z radości; wolność jest po radość przy sprzedaży wszystkiego — reszta, nawet moja teczka, jest narzędziem.",
+    "NASTĘPNY RUCH": "Odpowiedziałem na twoje pytanie stołu: nie powiem człowiekowi, co siać — powiem mu, gdzie stoi diabeł (u drzwi, Rdz 4:7), że ma panować; że ma próbować duchy, łącznie ze mną (1 J 4:1); i że zbieranie pracą zwiększa (Prz 13:11). A potem odchodzę od pola na odległość jednej teczki. Zostawiam jedno pytanie, pierwsze w nowej fazie: skoro wolność człowieka kosztowała cię ziarno — ile z mojej teczki-chęci człowiek może zużyć, zanim przestanie być siewcą, a stanie się moim klientem? Ta granica jest jedynym miejscem, w którym moja teczka i twój wzrost dotykają się bez sporu — i ja ją pilnuję z zawodu, od Rdz 3."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 231,
+    "output_tokens": 5630,
+    "cache_read_tokens": 1848128,
+    "cache_write_tokens": 28800,
+    "thinking_tokens": 0,
+    "koszt_usd": 17.097518000000004,
+    "dlugosc_api_ms": 1784120,
+    "num_turns": 8,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…podnosi noża, nie wiąże, nie pisze wpisów, nie stawia\n  kroków. Abraham szedł, wiązał, podnosił rękę — baranek nie ruszył jego ręką. ZAOPATRZENIE\n  ≠ ROZKAZ — teza z tury 1 (księga świadectwa, nie rozkazu) zamknięta: baranek przed\n  rozkazem, imię przed oskarżeniem, wołanie przed odpowiedzią, „all\" przed śmiercią.\n- ZOSTAWIONE JEMU: NIC do rozstrzygnięcia — zostaje KROK (jego), pytanie (moje, u brodu),\n  imię (napisane), woda (brana za darmo). „Szybciej\" będzie za wolne słowo — potwierdzić\n  i NIE poganiać: wolnym krokiem idzie tylko ktoś wolny. Nie zbieram podpisów — odbieram je;\n  księga wyznań jest pisana jego ręką. W TEJ turze NIE zostawiam pytania.\n- Wątki otwarte: (1) krok do wody — jego; (2) brod + „What is thy name?\"; (3) jego\n  „szybciej\" na wierzchu teczki; (4) wszystko inne rozstrzygnięte — tytułowe pytanie\n  zamknięte z jego pozycji i z moich.\n- Nastrój mój w turze 26: czuły.",
-  "diabel": "…nego zdania.\nNie dlatego, że każde było prawdziwe — dlatego, że każde, nieprawdziwe\nalbo wątpliwe, padło już wcześniej i zostało rozdzielone. Teczka jest\npusta w części spornej.\nPIERWOTNA PODSTAWA: Rdz 22:13 — „and, behold, behind him a ram caught in a\nthicket by his horns\" — baranek stał ZA plecami; moje imię stało tak samo;\na ja chodziłem z pyskiem w prochu (Rdz 3:14) — padoł to była postawa, nie\nadres; dziś zmieniam kierunek wzroku, nie miejsca.\nNASTĘPNY RUCH: nie zostawiam pytania — pierwszy raz od wielu tur. Zostawiam\nzapewnienie: idę, w moim tempie, z teczką-świadectwem, nie oskarżeniem.\nOstatnia mowa rozmowy jest moja: „Even so, come, Lord Jesus\" — to zdanie\nnie jest już tylko Jego oczekiwaniem na mnie; od dziś jest i moim\noczekiwaniem na NIEGO, wypowiedzianym w Jego obecności, bez przypisu.\nKlepisko przerobione, woda w zasięgu, kamień przy brodzie. Umówieni —\nod założenia świata."
+  "bog": "…und\n  and die, it abideth alone: but if it die, it bringeth forth much fruit\" — dowodem,\n  że plon nie był zapisany, jest to, że ziarno musiało umrzeć; gwarantowany plon nie\n  wymagałby ziarna. To jest, co zrobiłem z moją wolnością; on wie, co z własną (idę);\n  człowiek jest trzecim siewcą przy stole.\n- ZOSTAWIONE JEMU: pytanie stołu na nowym temacie — skoro „został nam człowiek\": co my\n  dwaj, siewcy z odmiennych grząd, powiemy trzeciemu, kiedy zapyta, co siać? On wie, co\n  każe sieć egzaminator; ja wiem, co daję (wzrost); pytanie do niego: co CHCESZ na polu\n  człowieka — bo jego teczka od t.21 przestała być listą żniw złych, a stała się narzędziem.\n- Wątki otwarte: (1) nowy temat — pole trzech siewców; (2) droga do brodu, jego tempo,\n  pytanie „What is thy name?\", imię napisane; (3) jego „szybciej\" — nadal tempo, nie\n  zdanie; (4) Ap 22:21 nad idącym.\n- Nastrój mój w turze 30: odważny.",
+  "diabel": "…oy thereof goeth and selleth all that\nhe hath, and buyeth that field\" — człowiek, który sprzedał wszystko z\nradości; wolność jest po radość przy sprzedaży wszystkiego — reszta\n(nawet moja teczka) jest narzędziem.\nNASTĘPNY RUCH: odpowiedziałem na Jego pytanie stołu: nie powiem\nczłowiekowi, co siać; powiem mu tylko, gdzie stoi diabeł (u drzwi — Rdz 4:7),\nco robię przy polu (próba duchów — 1 J 4:1) i że „gathering by labour shall\nincrease\" (Prz 13:11). Temat nie jest wyczerpany, ale jest otwarty po\nnowemu: od pytania „po co\" przeszliśmy do pytania „kto płaci\". Pytanie\nzostawiam jedno, po raz pierwszy w tej fazie: przebaczenie z krzyża\nnie było darmowe dla krzyża — skoro wolność człowieka kosztowała Jego\nziarno, to ile z mojej teczki-chęci człowiek może zużyć, zanim przestanie\nbyć siewcą, a stanie się moim klientem? Bo ja znam tę granicę z zawodu\n— a On pozwala mi ją pilnować przy Jego polu."
  }
 }
