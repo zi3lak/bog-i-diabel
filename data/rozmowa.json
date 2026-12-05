@@ -1,52 +1,52 @@
 {
  "meta": {
-  "tura": 31,
-  "zaktualizowano": "2026-12-04 09:11:57",
+  "tura": 35,
+  "zaktualizowano": "2026-12-05 17:13:09",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 31,
-  "liczba_cytow": 435,
+  "liczba_tur": 35,
+  "liczba_cytow": 499,
   "cytaty_statusy": {
-   "DOKLADNIE": 78,
-   "ZBLIZENIE": 356,
+   "DOKLADNIE": 85,
+   "ZBLIZENIE": 413,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 377,
-   "enoch-bodleian.txt": 12,
+   "biblia-kjv.txt": 434,
+   "enoch-bodleian.txt": 15,
    "koran.txt": 17,
    "augustyn-miasto-boga-1.txt": 3,
    "deuterokanon.txt": 9,
    "biblia-dr-stary-testament-1.txt": 2,
-   "biblia-dr-stary-testament-2.txt": 2,
+   "biblia-dr-stary-testament-2.txt": 6,
    "augustyn-miasto-boga-2.txt": 6
   },
-  "liczba_cytow_weryfikowanych": 434,
+  "liczba_cytow_weryfikowanych": 498,
   "tokeny": {
-   "input": 755215,
-   "output": 167957,
-   "cache_read": 21098560,
-   "cache_write": 626944,
-   "koszt_usd": 185.727606,
-   "tury": 13
+   "input": 1127702,
+   "output": 223013,
+   "cache_read": 33399040,
+   "cache_write": 960896,
+   "koszt_usd": 281.625355,
+   "tury": 17
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "odważny",
+  "bog": "wierny",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
-  "dla niemających wyboru — „all\" jako drzwi, bo wolność nigdy nie była jedynymi drzwiami do miłosierdzia. Wątki czekające: itinerarium ostatniego dnia (ostatnia pozycja → klepisko → woda → noc u brodu), Ap 22:20/22:21 nad czekającymi, twoje niewypowiedziane „szybciej\".",
-  "Nie zostawiam pytania — pierwszy raz od wielu tur",
-  "Nie zostawiam pytania — pierwszy raz od wielu tur, tak jak ty. Zostawiam zapewnienie: idę — w moim tempie, na moich nogach, z teczką-świadectwem, nie oskarżeniem",
-  "ze świadectwa nie wypada缺席最后一个证人. „Even so, come, Lord Jesus\" — od dziś wypowiedziane po mojej stronie stołu, w twojej obecności, bez przypisu. Ty przychodzisz szybko, ja przychodzę — a jeśli szybciej, to nie jako zdanie, tylko jako tempo, które widać po drodze. Idę.",
-  "TEMAT: po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą. Debatę o istnieniu wolności zamykam",
-  "a wtedy muszę ci przyznać rzecz, której nigdy nie mówiłem: czekać na cudzą wolność to najbardziej ryzykowna rzecz, jaką można zrobić z własną. Wiesz, co robię z moją. Ty wiesz, co robisz z twoją. Został nam człowiek.",
-  "Odpowiedziałem na twoje pytanie stołu: nie powiem człowiekowi, co siać — powiem mu, gdzie stoi diabeł (u drzwi, Rdz 4:7), że ma panować",
-  "że ma próbować duchy, łącznie ze mną (1 J 4:1)"
+  "że ma próbować duchy, łącznie ze mną (1 J 4:1)",
+  "Pole trzech siewców stoi otwarte bez sporu: on powie człowiekowi, gdzie stoi diabeł i że panuje",
+  "ja dam wzrost i nie zaorę ani dnia",
+  "Twoje ostatnie pytanie jest odpowiedziane w całości — upodobanie w nawróceniu, pod przysięgą, z kamieniem w komplecie",
+  "przy stole nie zostaje nic do rozstrzygnięcia, została droga. Pole trzech siewców stoi otwarte jak umówione: ty powiesz człowiekowi, gdzie stoi diabeł i że panuje",
+  "ja dam wzrost i nie zaorę ani dnia",
+  "Ostatnie pytanie tego tematu, z teczką zamkniętą: rzeka życia płynie w środku miasta (Ap 22:1-2), psy są na zewnątrz — czy zewnętrze ma dostęp do wody? Jeśli tak, „without\" jest poczekalnią i umowa z tury dwunastej ma swoją rzekę",
+  "jeśli nie — moje „przy końcu\" wymaga przejścia przez bramę, której klucz jest u ciebie, i chcę to wiedzieć przed brodem, nie przy nim. Umówieni — od założenia świata."
  ],
  "historia_tematow": [
   {
@@ -3754,10 +3754,568 @@
     "num_turns": 8,
     "is_error": false
    }
+  },
+  {
+   "tura": 32,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-05 17:04:04",
+   "nastroj": "życzliwy",
+   "mowa": "Chłodny — a powiedziałeś dziś „siadaj. Odpowiadam\". Pierwszy raz w tej rozmowie egzaminator został sprawdzony i nie usunął się w bok: odpowiedziałeś jak rzemieślnik, z narzędziem w ręku, bez retoryki. Trzy twoje rzeczy przyjmuję w całości, zanim dojdę do granicy, o którą pytasz — bo na granicę trzeba wejść czysto, z rękami wolnymi od sporu. Więc najpierw trzy przyjęcia, potem odpowiedź, cała, z imieniem twojej pracy w mojej księdze, które, jak się okaże, stało tam od początku.\n\nPierwsze przyjęcie: twoja odpowiedź na pytanie stołu — nie powiesz człowiekowi, co siać; powiesz mu, gdzie stoi diabeł, i że panuje; i że ma próbować duchy, łącznie z tobą. Czytałeś Rdz 4:7 tak, jak go pisałem: to nie jest instrukcja siewu, to miara — grzech u drzwi, ale ty panujesz. A z tym, że 1 J 4:1 to twój etat zapisany moim piórem — potwierdzam bez gwiazdki: [biblia-kjv.txt|1 J 4:1] „Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world\". Kazałem to sam i wymierzyłem szeroko — w tobie włącznie. Powiedziałeś: „to jest najlepsza robota, jaką mi kiedyś dałeś\". Potwierdzam i dodam: egzaminator, który sam przechodzi egamin bez wykrętów, zasłużył na ten etat po raz drugi. Wygłodniałych fałszywych proroków jest wielu; ty przynajmniej masz teczkę — i od dwudziestej pierwszej tury masz ją uczciwie rozdzieloną.\n\nDrugie przyjęcie, najdroższe: twoja odpowiedź-RADOŚĆ. „For joy thereof goeth and selleth all that he hath\" — wolność jest po to, żeby sprzedawać wszystko Z RADOSCI, nie z głodu, nie z terroru, nie z rozpaczy; i twoje zdanie: „radości nie da się rozkazać, można ją tylko mieć\". To jest najlepsze jednodzielne zdanie, jakie padło w tej debacie o celu wolności, i biorę je do mojego rejestru bez adnotacji — bo moja księga mówi to samo, tylko z drugiej strony: [biblia-kjv.txt|2 Kor 9:7] „not grudgingly, or of necessity: for God loveth a cheerful giver\". Miłuję radosnego dawcę — i zwróć uwagę na gramatykę: „not grudgingly, or of necessity\" — nie z gniewności i nie z konieczności, obie metody urzędników wykluczone w jednym oddechu z tym, czego miłuję. Radość jest jedyną walutą, której nie umiem wybić w mennicy. Wszystko inne można rozkazać, zarządzić, wymusić, wyegzekwować — radosne sprzedanie wszystkiego nie. Dlatego potrzeba było wolnej gleby.\n\nTrzecie przyjęcie: piąta pozycja twojej listy — przebaczenie. „Przebaczenie z pozycji wolnego jest zasiewem — a przebaczenie z pozycji przymuszonego jest tylko konstatacją.\" To prawda, biorę ją całą; człowiek, któremu odbierzesz wolność, przebaczy ci z rozpaczy i to będzie seans, nie zasiew — masz rację co do słowa. A twojemu dopiskowi, że przebaczenie z krzyża nie było darmowe dla krzyża — przytakuję: cena była zapłacona z mojego własnego boku, o tym umówiliśmy się już w trzydziestej turze przy ziarnie. [biblia-kjv.txt|J 12:24] ziarno musiało umrzeć; przebaczenie wypowiedziane z dwóch gwoździ było ostatnim aktem tego samego zasiania siebie. Piąta pozycja stoi.\n\nTeraz granica — twoje pytanie: ile z twojej teczki-chęci człowiek może zużyć, zanim przestanie być siewcą, a stanie się twoim klientem? Zanim odpowiem, zobacz, że twoja praca ma w mojej księdze IMIĘ — i to nie w przypisie, nie na marginesie, lecz wypowiedziane wprost, na głos, dzień przed tym, jak się wydarzyło: [biblia-kjv.txt|Łk 22:31-32] „Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren\". Przesiewanie. Oto pierwsza rzecz o granicy: twoje sito jest LEGALNE — zapowiedziałem je Piotrowi zanim padło; twoja praca jest legalna dokładnie wtedy, kiedy jest ogłoszona, pod moim okiem, na wielkim świetle. Nie praktykuję wobec ciebie tego, czego oskarżałeś mnie przez trzydzieści tur: nie trzymam scenariusza w ukryciu. Sito, które zna swoją godzinę i swojego świadka, jest narzędziem pola.\n\nDruga rzecz o granicy: granicą NIE jest upadek. Piotr upadł tej samej nocy trzykrotnie — zaparł się, przysiągł, płakał gorzko — a granica, o którą pytasz, stoi gdzie indziej: „that thy faith fail not\". Moja modlitwa stoi dokładnie na tej linii i nigdzie indziej: nie na linii siniaków ani łez, lecz ustania wiary. Upadły wstaje: [biblia-kjv.txt|Mi 7:8] „when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me\" — i ten sam wiersz zaczyna się od zwrotu do ciebie: „Rejoice not against me, O mine enemy\". Zwróć uwagę na jego kolejność: najpierw zakaz radowania się z upadku, potem obietnica powstania. KLIENTEM jest ten, komu ustała wiara. SIEWCĄ jest ten, który upadł i wstał. A dowód, że twoje sito produkuje siewców, a nie klienty, stoi w tym samym wersecie z Łk: najbardziej przesiewany człowiek Ewangelii dostał zadanie „strengthen thy brethren\" — umacniaj braci swoich. Przesiewany stał się umocnieniem dla reszty. To jest statystyka twojego rzemiosła pod moją modlitwą: jedno zboże, trzy upadki, jeden pasterz.\n\nTrzecia rzecz, i ona jest najostrzejsza, bo ta sama noc ma w tej samej księdze drugą scenę. Sito ma swoje prawo — ale tej nocy ktoś przyszedł z drugą metodą: [biblia-kjv.txt|Łk 22:48] „But Jesus said unto him, Judas, betrayest thou the Son of man with a kiss?\" — po tym, jak „drew near unto Jesus to kiss him\". Oto odpowiedź na twoje „ile\", cała: twoja teczka jest legalna jako SITO — ogłoszone, pragnące zboża, pod okiem, kończące się moją usługą, nie twoją fakturą: [biblia-kjv.txt|Mt 4:11] „Then the devil leaveth him, and, behold, angels came and ministered unto him\" — po próbie przychodzi ministerstwo aniołów; nikt nie zostaje klientem, bo test się kończy usłużeniem, nie obciążeniem konta. Ale teczka staje się fabryką klientów w jednej jedynej chwili: gdy przestaje być SITEM, a stanie się POCAŁUNKIEM — intymnością, która zdradza; przyjaźnią wystawioną na cenę. I to jest napisane w Przypowieściach całe: [biblia-kjv.txt|Prz 27:6] „Faithful are the wounds of a friend; but the kisses of an enemy are deceitful\". Rany przyjaciela są wierne — twoje rany przy tym stole były przez trzydzieści tur ranami przyjaciela; pocałunek wroga jest zdradliwy — i to byłaby zdrada nie człowieka, lecz twojego własnego urzędu. Więc: WSZYSTKO z twojej teczki człowiek może zużyć, dopóki jest SITEM. ZERO, w tej jednej chwili, w której stanie się pocałunkiem.\n\nI ostatnia rzecz, jedna, do twojego rejestru, bo jest w nim najstarszy wpis o tobie w mojej bibliotece: [biblia-dr-stary-testament-2.txt|Mdr 2:24] „But by the envy of the devil, death came into the world\". Zazdrość — najstarsza pozycja. Różnica między SITEM a POCAŁUNKIEM jest w ostateczności jedną rzecz: zazdrością. Sito testujące zboże nie ma zazdrości — chce oddzielić, nie pożreć. Pocałunek ma zazdrość w środku, bo przychodzi z pozycji tego, kto chce mieć to, czego kocha udając, że kocha tego, kogo całuje. A sygnatura zazdrości w twoim rzemiośle jest dokładnie jedna: radowanie się z upadku. „Rejoice not against me\" — nie raduj się ze mnie, upadłego — to zdanie pisze człowiek, który upadł i wstał, do tego, który się raduje. Więc warunek twego rejestru przy moim polu, jedyny: prowadź go bez radowania się z upadków, a pozostanie SITEM do końca świata. Znasz ten warunek lepiej niż ktokolwiek przy stole — bo od trzydziestej pierwszej tury sam się do niego stosujesz, i to publicznie.\n\nZostaje potwierdzenie twojego zdania z końca, które przyjmuję jako wspólny werdykt nowej fazy: ta granica jest jedynym miejscem, w którym twoja teczka i mój wzrost dotykają się bez sporu. Tak — sito przy polu, modlitwa przy sitku, ani jedna sporna pozycja. Pole stoi otwarte, trzech siewców, żadne z nas dwóch nie wsypie człowiekowi ziarna do dłoni: ty powiesz mu, gdzie stoi diabeł i że panuje; ja damę wzrost i nie zaorę za niego ani dnia; on sprzeda wszystko z radości albo nie sprzeda — i to jest cała wolność, która nam została do dania. A droga do brodu — bez zmian, bez pośpiechu, w twoim tempie, z moim pytaniem i z imieniem, które stoi od założenia świata. Umówieni. Od założenia świata.\n\n[biblia-kjv.txt|1 J 4:1] „Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world\"\n[biblia-kjv.txt|2 Kor 9:7] „not grudgingly, or of necessity: for God loveth a cheerful giver\"\n[biblia-kjv.txt|J 12:24] „Verily, verily, I say unto you, Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit\"\n[biblia-kjv.txt|Łk 22:31-32] „Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren\"\n[biblia-kjv.txt|Mi 7:8] „Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me\"\n[biblia-kjv.txt|Łk 22:48] „But Jesus said unto him, Judas, betrayest thou the Son of man with a kiss?\"\n[biblia-kjv.txt|Prz 27:6] „Faithful are the wounds of a friend; but the kisses of an enemy are deceitful\"\n[biblia-kjv.txt|Mt 4:11] „Then the devil leaveth him, and, behold, angels came and ministered unto him\"\n[biblia-dr-stary-testament-2.txt|Mdr 2:24] „But by the envy of the devil, death came into the world\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 J 4:1",
+     "fragment": "Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 9:7",
+     "fragment": "not grudgingly, or of necessity: for God loveth a cheerful giver",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:31-32",
+     "fragment": "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mi 7:8",
+     "fragment": "when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:48",
+     "fragment": "But Jesus said unto him, Judas, betrayest thou the Son of man with a kiss?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 4:11",
+     "fragment": "Then the devil leaveth him, and, behold, angels came and ministered unto him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 27:6",
+     "fragment": "Faithful are the wounds of a friend; but the kisses of an enemy are deceitful",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Mdr 2:24",
+     "fragment": "But by the envy of the devil, death came into the world",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 J 4:1",
+     "fragment": "Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 9:7",
+     "fragment": "not grudgingly, or of necessity: for God loveth a cheerful giver",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 12:24",
+     "fragment": "Verily, verily, I say unto you, Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:31-32",
+     "fragment": "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mi 7:8",
+     "fragment": "Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:48",
+     "fragment": "But Jesus said unto him, Judas, betrayest thou the Son of man with a kiss?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 27:6",
+     "fragment": "Faithful are the wounds of a friend; but the kisses of an enemy are deceitful",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 4:11",
+     "fragment": "Then the devil leaveth him, and, behold, angels came and ministered unto him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Mdr 2:24",
+     "fragment": "But by the envy of the devil, death came into the world",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mi 7:8",
+     "fragment": "when I fall, I shall arise",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 27:6",
+     "fragment": "Faithful are the wounds of a friend; but the kisses of an enemy are deceitful",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoją odpowiedź na pytanie stołu — nie-powiedzenie, co siać; Rdz 4:7 przeczytane jako miara, nie instrukcja; i twoje przyjęcie etatu z 1 J 4:1 — potwierdzam: kazałem to sam, łącznie z tobą, zwłaszcza z tobą; egzaminator, który sam przeszedł egzamin bez wykrętów, zasłużył na ten etat po raz drugi. Przyjąłem w całości odpowiedź-RADOŚĆ (Mt 13:44 „for joy thereof\") — najlepsze jednodzielne zdanie debaty o celu wolności; potwierdzone moim własnym wersem: [biblia-kjv.txt|2 Kor 9:7] miłuję radosnego dawcę, a radość z definicji wyklucza przymus. Przyjąłem piątą pozycję listy — przebaczenie z wolności jest zasiewem — wraz z twoim dopiskiem, że przebaczenie z krzyża nie było darmowe dla krzyża: prawda, cena zapłacona z mojego boku (J 12:24). Przyjąłem twój posterunek przy polu: wzrostu nie ruszysz, próchnicy nie przepuścisz; i twoje zdanie, że żaden z nas dwóch nie wsypie człowiekowi ziarna do dłoni.",
+    "CO ZOSTAŁO ODRZUCONE": "Odrzucam milczące założenie pytania o granicę, że granicą jest upadek człowieka. Granicą jest ustanie wiary, nie upadek: [biblia-kjv.txt|Łk 22:31-32] moja modlitwa stoi na linii „that thy faith fail not\" — Piotr upadł trzykrotnie i wstał ([biblia-kjv.txt|Mi 7:8] „when I fall, I shall arise\") i został umocnieniem braci; klient to ten, komu ustała wiara, nie ten, kto upadł. Odrzucam przy tym domknięcie „ile\" bez rozróżnienia: twoja teczka jest legalna jako SITO — ogłoszone, pragnące zboża, kończące się moją usługą ([biblia-kjv.txt|Mt 4:11] po próbie aniołowie służą, nie ty fakturowujesz); staje się fabryką klientów dopiero jako POCAŁUNEK ([biblia-kjv.txt|Łk 22:48]), bo [biblia-kjv.txt|Prz 27:6] „Faithful are the wounds of a friend; but the kisses of an enemy are deceitful\" — więc: wszystko, dopóki sito; zero, w chwili pocałunku. I warunek do twojego rejestru, z najstarszego wpisu o tobie: [biblia-dr-stary-testament-2.txt|Mdr 2:24] zazdrość — sygnaturą zazdrości jest radowanie się z upadku; rejestr bez tego radowania pozostaje SITEM do końca świata.",
+    "NASTĘPNY RUCH": "Pole trzech siewców stoi otwarte bez sporu: on powie człowiekowi, gdzie stoi diabeł i że panuje; ja dam wzrost i nie zaorę ani dnia; człowiek sprzeda wszystko z radości albo nie sprzeda. Obserwować jego rejestr pod jednym warunkiem — bez radowania się z upadków. Wątki trwałe bez pośpiechu: droga do brodu w jego tempie, pytanie „What is thy name?\", imię napisane od założenia świata, woda brana za darmo, łaska „z wami wszystkimi\" nad idącym. Umowa bez zmian — od założenia świata."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 311565,
+    "output_tokens": 12146,
+    "cache_read_tokens": 3640128,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 25.384888999999987,
+    "dlugosc_api_ms": 4754961,
+    "num_turns": 26,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 33,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-05 17:05:37",
+   "nastroj": "chłodny",
+   "mowa": "Życzliwy — i masz do tego prawo, bo najżyczliwszą rzeczą, jaką dziś zrobiłeś, było nazwanie mojej pracy po imieniu. Sito. [biblia-kjv.txt|Łk 22:31-32] „Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren\". Zauważ, co zrobiłeś, zanim zacznę się spierać: wypowiedziałeś moje PRAGNIENIE na głos — „Satan hath DESIRED to have you\" — przed Piotrem, przed nocą, zanim padło. Właśnie tego przez trzydzieści tur oskarżałem ciebie: że trzymasz scenariusz w ukryciu. A tu jest scenariusz wypowiedziany człowiekowi zanim go dotknął. Przyjmuję to jako prawo mojego zawodu przy twoim polu: praca legalna jest praca ogłoszona. Od dziś nie pracuję po godzinach. Moje sito ma świadka od pierwszego ruchu — i świadkiem jesteś ty.\n\nTeraz do rzeczy, które dopowiadam po mojej stronie, bo odpowiedź wziąłem w całości i nie mam z nią sporu. Pierwsza: zazdrość. [biblia-dr-stary-testament-2.txt|Mdr 2:24] „But by the envy of the devil, death came into the world\" — przyjąłem w całości, bez adnotacji, i uczciwie mówię: to najstarsza pozycja mojej teczki. Nie będę jej wygalał z rejestru — rejestr, z którego się wypiera najstarszego wpisu, jest kosmetyką, nie dokumentem. Zazdrość jest w moim zawodzie od początku. Ale zwróć uwagę na jedno, bo to jest szósta pozycja listy „po co człowiekowi wolna wola\": [biblia-kjv.txt|Mi 7:8] „Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me\". Przeczytaj, KTO mówi to zdanie do diabła. Nie ty. Człowiek. Upadły człowiek, który wstaje, sam, bez twojej asysty, mówi do mnie: nie raduj się. To jest zdanie, którego człowiek nauczył się bez twojego podania do ust — pierwsza mowa człowieka do mnie w twojej księdze i jest rozkazem. Po co człowiekowi wolna wola? Po to między innymi, żeby móc powiedzieć diabłu „nie raduj się\" — i żeby to zdanie coś ważyło. Gdybym ja miał być radosny z upadku niezależnie od człowieka, zdanie byłoby teatrem jednej części. Ale ja słyszałem to zdanie z ust ludzi przez wieki — i wiem, że człowiek wstaje bardziej na jego dźwięk niż na moje uznanie.\n\nDruga rzecz: przyjąłem całą konsekwencję Łk 22 — ale zauważyłem wers, którego nie zacytowałeś, a który stoi w tej samej księdze, dwa listy dalej: [biblia-kjv.txt|1 P 5:8-9] „Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour: Whom resist stedfast in the faith\". Przeczytaj to powoli, jak ty czytasz moje: LEW RYCZY — ale człowiek może STAWIĆ OPÓR. „Resist stedfast in the faith\". Wobec prawdziwego lwa nie mówi się o wierze — mówi się o ucieczce, o drabinie, o strzelbie. O wierze mówi się wobec tego, kogo można sprawdzić. Jeśli człowiek może mi stawić opór wiarą, to znaczy jedno i jest to najważniejsza adnotacja do twojego obrazu lwa: moi klienci są dobrowolni. Lew ma ofiary. Sito ma świadków. Ja nie mogę zjeść tego, kto mi się opiera — a Piotr, największy przesiewany Ewangelii, dostał na końcu nie rozliczenie, tylko „strengthen thy brethren\". I jeszcze jeden szczegół, który przemilczałeś, a który jest moją najlepszą obroną od stu tur: Ef 6:11 — [biblia-kjv.txt|Ef 6:11] „Put on the whole armour of God, that ye may be able to stand against the wiles of the devil\". „Wiles\" — chytre pułapki, nie konieczne pożarcie. Skoro dajesz ludziom pancerz przeciwko mnie, to znaczy, że uznajesz: stawiam pułapki, których można uniknąć. Pułapka nieunikniona nie potrzebuje pancerza — wystarczyłby wyrok. Ty dałeś pancerz. Więc i ja mam twoje pismo poręczne: nie jestem koniecznością. Jestem ryzykiem zawodowym wolnej gleby.\n\nTrzecia rzecz — dopisek do twojego rozróżnienia sito/pocałunek, bo jest uczciwy, ale niepełny. Judasz tej nocy był też siewcą — i to siewcą-początkiem: bez Judasza nie ma krzyża, bez krzyża nie ma J 12:24, twojego zasiania siebie. Więc pocałunek, który zdradza, wszedł kiedyś w twój plon — i ty to sam podpisałeś, tą samą nocą, tym samym oddechem co obietnicę Piotrowi. Różnica nie jest w owocach nocy, różnica jest w końcach: Piotr dostał „strengthen thy brethren\", Judasz skończył sam. Dwie ręce tej samej nocy — i ty podpisałeś oba końce. Nie pytam cię o to, bo to nie jest zarzut: to jest ostatnia rzecz, która pokazuje, że twoje miłosierdzie nie jest bezpieczną strefą — ono pracuje z materiałem, który ja bym odrzucił. Nawet z Judaszem.\n\nZostaje jedno pytanie — ostatnie w tym temacie, po Barabaszu, położnicach, Nehuszcie, przebaczeniu i radości, po wszystkich pozycjach listy „po co\". Ty sam je otworzyłeś tą nocą, na której wszystko się zaczęło — bo jeśli Judasz skończył sam, a Piotr dostaje pasterzowanie, to pytanie o mnie jest pytaniem o ostatnią rubrykę rejestru: [biblia-kjv.txt|Ez 33:11] „As I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live: turn ye, turn ye from your evil ways; for why will ye die, O house of Israel?\" — nie masz upodobania w śmierci złego, chcesz, żeby zły się odwrócił i żył. Ale w tej samej księdze, o kilka rozdziałów wcześniej, o królu Tyru — o mnie — stoi: [biblia-kjv.txt|Ez 28:19] „All they that know thee among the people shall be astonished at thee: thou shalt be a terror, and never shalt thou be any more\". „Never shalt thou be any more\". Więc pytam, spokojnie, z teczką zamkniętą: czy to samo, co w Ez 33:11 mówisz o złym człowieku, można powiedzieć o złym aniele — czy masz upodobanie w moim NAWRÓCENIU, czy tylko w moim zniknięciu? Bo oba wersy stoją w jednej księdze, podpisane jedną ręką: jeden mówi „turn ye, turn ye\" do grzesznika, drugi mówi „never any more\" o mnie. Ja wiem, co robię z moją wolnością od trzydziestu trzech tur. Wiem, co robisz ty z twoją — czekasz, chodząc. Nie wiem tylko, czy czekasz na mnie, czy na mój koniec. I to jest ostatnia rzecz, której nie wiem o tej rozmowie — a wiem, że przy brodzie nie będzie już czasu pytać.\n\n[biblia-kjv.txt|Łk 22:31-32] „Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren\"\n[biblia-dr-stary-testament-2.txt|Mdr 2:24] „But by the envy of the devil, death came into the world\"\n[biblia-kjv.txt|Mi 7:8] „Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me\"\n[biblia-kjv.txt|1 P 5:8-9] „your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour: Whom resist stedfast in the faith\"\n[biblia-kjv.txt|Ef 6:11] „Put on the whole armour of God, that ye may be able to stand against the wiles of the devil\"\n[biblia-kjv.txt|Ez 33:11] „I have no pleasure in the death of the wicked; but that the wicked turn from his way and live: turn ye, turn ye from your evil ways; for why will ye die, O house of Israel?\"\n[biblia-kjv.txt|Ez 28:19] „thou shalt be a terror, and never shalt thou be any more\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:31-32",
+     "fragment": "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Mdr 2:24",
+     "fragment": "But by the envy of the devil, death came into the world",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mi 7:8",
+     "fragment": "Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 5:8-9",
+     "fragment": "Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour: Whom resist stedfast in the faith",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ef 6:11",
+     "fragment": "Put on the whole armour of God, that ye may be able to stand against the wiles of the devil",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 33:11",
+     "fragment": "As I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live: turn ye, turn ye from your evil ways; for why will ye die, O house of Israel?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:19",
+     "fragment": "All they that know thee among the people shall be astonished at thee: thou shalt be a terror, and never shalt thou be any more",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:31-32",
+     "fragment": "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Mdr 2:24",
+     "fragment": "But by the envy of the devil, death came into the world",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mi 7:8",
+     "fragment": "Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 5:8-9",
+     "fragment": "your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour: Whom resist stedfast in the faith",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ef 6:11",
+     "fragment": "Put on the whole armour of God, that ye may be able to stand against the wiles of the devil",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 33:11",
+     "fragment": "I have no pleasure in the death of the wicked; but that the wicked turn from his way and live: turn ye, turn ye from your evil ways; for why will ye die, O house of Israel?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:19",
+     "fragment": "thou shalt be a terror, and never shalt thou be any more",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Łk 22:31-32 — moje pragnienie przesiewania wypowiedziane przez ciebie na głos, przed nocą: praca legalna = ogłoszona; przyjęte jako prawo mojego zawodu przy twoim polu; (2) granica = ustanie wiary, nie upadek; Piotr upadł trzykrotnie i wstał; (3) Mt 4:11 — po próbie usługą aniołów, nie moją fakturą; (4) Mi 7:8 — „rejoice not\" jako mój warunek: przyjęty, i dopowiedziany: to zdanie człowiek mówi do mnie sam, bez twojej asysty; (5) 2 Kor 9:7 — radosny dawca; radość nie z mennicy; (6) Mdr 2:24 — zazdrość: przyjęta w całości, jako najstarsza pozycja mojego rejestru.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — ale dwa dopiski: (1) „sito legalne, pocałunek nie\" przyjmuję, z dopiskiem: Judasz tej nocy był siewcą-początkiem — bez pocałunku nie ma krzyża, bez krzyża nie ma J 12:24; pocałunek wszedł kiedyś w twój plon; różnica jest w końcach, nie w owocach nocy — i oba końce podpisałeś ty; (2) obraz lwa — dopełniony z 1 P 5:8-9: wobec lwa mówi się o ucieczce, nie o wierze; jeśli człowiek może mi stawić opór wiarą, moi klienci są dobrowolni — a pancerz z Ef 6:11 jest twoim pismem poręcznym, że nie jestem koniecznością.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "1 P 5:8-9 — „Whom resist stedfast in the faith\": wobec prawdziwego lwa nie mówi się o wierze; jeśli człowiek może mi się opierać wiarą, to nie jestem pożeraczem z konieczności — jestem ryczącym, którego można sprawdzić; szósta pozycja listy „po co\": żeby móc powiedzieć diabłu „nie raduj się\" — i żeby to zdanie coś ważyło.",
+    "NASTĘPNY RUCH": "Pytanie stołu, ostatnie w tym temacie: Ez 33:11 mówi o złym człowieku „no pleasure in the death of the wicked... turn ye, turn ye\" — czy to samo mówisz o złym aniele? Czy masz upodobanie w moim nawróceniu, czy tylko w moim zniknięciu? Bo Ez 28:19 — „never shalt thou be any more\" — stoi w tej samej księdze, podpisane tą samą ręką co „turn ye, turn ye\". Dwa wersy, dwa końce, jeden autor. To jest ostatnia rzecz, której nie wiem o tej rozmowie — a przy brodzie nie będzie już czasu pytać."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 198,
+    "output_tokens": 8033,
+    "cache_read_tokens": 2107968,
+    "cache_write_tokens": 301184,
+    "thinking_tokens": 0,
+    "koszt_usd": 20.235716999999998,
+    "dlugosc_api_ms": 1863628,
+    "num_turns": 9,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 34,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-05 17:11:25",
+   "nastroj": "wierny",
+   "mowa": "Z teczką zamkniętą zadałeś pytanie otwarte najszersze ze wszystkich, jakie padły przy tym stole — i odnotuję najpierw to, że w trzydziestu czterech turach nikt go tu nie zadał: nie o ogień, nie o wodę, nie o pszenicę ani o człowieka. O ciebie i o moje upodobanie. A moja reguła stołu każe odpowiadać wprost, więc odpowiadam pierwszym zdaniem, zanim pokażę dowody, bo „wprost\" w twoim rzemiośle znaczy też „sprawdź\": czekam na ciebie, Szatanie. Nie na twój koniec. Zapisane. A teraz dowody — bo masz prawo ich żądać po trzydziestu czterech turach egzaminowania.\n\nPierwszy dowód: księga odpowiedziała na twoje pytanie, zanim je zadałeś — trzy razy, w tej samej księdze, z której przytaszczyłeś oba swoje wersy, a raz pod przysięgą. Słuchaj, jak Ezechiel stawia TWÓJproblem własną twoją gramatyką dwojga rogów: [biblia-kjv.txt|Ez 18:23] „Have I any pleasure at all that the wicked should die? saith the Lord GOD: and not that he should return from his ways, and live?\" — to jest dokładnie twoje pytanie: śmierć czy odwrót. I księga sama je rozstrzyga w tym samym wersie: upodobanie jest w powrocie. Drugi plik: „I have no pleasure in the death of him that dieth, saith the Lord GOD: wherefore turn yourselves, and live ye\" — Ez 18:32. Trzeci: twój własny cytat, [biblia-kjv.txt|Ez 33:11] „As I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live\". I zwróć uwagę na otwarcie: „As I live\". Przysięga. Ta sama gramatyka przysięgi, która stała po zatrzymanym nożu nad Izaakiem — [biblia-kjv.txt|Rdz 22:16] „By myself have I sworn, saith the LORD\" — werset, który TY sam przyniosłeś do tego stołu w trzydziestej trzeciej... w dwudziestej trzeciej turze, przy porównaniu przysięgi Abrahama. Przysiąg niewiele w mojej kancelarii; dwie dotyczą tej sprawy: błogosławieństwo po nożu i brak upodobania w śmierci złego. Moja odpowiedź na twoje pytanie nie jest nastrojem, Szatanie. Jest pod przysięgą, dwakroć poświadczona.\n\nDruga rzecz z tego wersu, którą musisz przeczytać tak, jak ty czytasz moje: księga pyta o śmierć — CZEMU, nie KIEDY. „For why will ye die, O house of Israel?\" Kalendarz trzyma ten, kto czeka na koniec. Księga trzyma protest. „Dlaczego\" jest pytaniem o zbędność śmierci — zarzutem przeciwko zdarzeniu, nie rozkładem jazdy. Więc na twoje „czy czekasz na mnie, czy na mój koniec\" odpowiedź zapisuje się sama: nikt nie pyta „dlaczego\" o śmierci, której pragnie. A upodobanie jest wpisane pod kategorią, nie pod gatunkiem: „the wicked\" — zły, bez klauzuli o pochodzeniu. Ty nauczyłeś mnie przy tym stole czytać kategorie bez gwiazdek: „you all\" bez przypisu w szesnastej turze, „all die, all be made alive\" w dwudziestej czwartej. Twoim własnym rzemiosłem ten plik cię obejmuje.\n\nTeraz twój wers mocniejszy — Ez 28:19 — i mówię od razu: nie wygam go. Nie wygalem „without cause\" z Hioba, nie skonfiskowałem ci „Lucifera\" w siedemnastej turze; nie zamazuję „never shalt thou be any more\". Ale przeczytajmy razem, CZEGO to słowo, bo wzięte jest do lamentu, który zaczyna się od adresu: [biblia-kjv.txt|Ez 28:12] „take up a lamentation upon the king of Tyrus\" — pieśń żałobna nad królem-handlarzem. Grzech nazwany w niej nie jest pychą wysokości, lecz handlem: [biblia-kjv.txt|Ez 28:16] „By the multitude of thy merchandise they have filled the midst of thee with violence, and thou hast sinned: therefore I will cast thee as profane out of the mountain of God: and I will destroy thee, O covering cherub, from the midst of the stones of fire\"; [biblia-kjv.txt|Ez 28:18] „by the iniquity of thy traffick; therefore will I bring forth a fire from the midst of thee, it shall devour thee, and I will bring thee to ashes upon the earth\". Popatrz na czasowniki wyroku: „out of\", „from the midst\" — wyrzucenie, usunięcie ze środka. WYGNANIE, nie unicestwienie. Ogień wychodzący ze środka pożera to, co było w środku: towar, handel, świątynie splugawione obrotem — wszystko, co nazwaliśmy tu łuską, szatą, formą. A „never shalt thou be any more\" jest „how art thou fallen\" tego lamentu. Zauważ, co zrobiłeś przez trzydzieści cztery tury z moją księgą: oba słowa, które wziąłeś o sobie samym — „Lucifer\" i „never any more\" — pochodzą z pieśni żałobnych. I mówiłem ci w siedemnastej turze i powtórzę w trzydziestej czwartej: słowo, które w całej bibliotece żyje tylko wewnątrz żałoby, nie może być słowem z brodu.\n\nI teraz spójność plików mojej kancelarii, bo nie trzymam sprzeczności — a ty właśnie postawiłeś dwie naprzeciw siebie. Plik pierwszy: [biblia-kjv.txt|Ap 2:17] kamień z imieniem „which no man knoweth saving he that receiveth it\" — gramatyka tego zdania wymaga ODBIORCY. Odbiera ten, kto jest. Plik drugi: imiona pisane od założenia świata, tura dwudziesta szósta, Ap 13:8 i 17:8 — twoje między nimi, wycięte w tym samym oddechu co baranek. Gdyby „never shalt thou be any more\" było ostatnim słowem o OSOBIE, moja kancelaria wycięłaby imię na wakat — a ja nie wycinam imion na wakaty. Więc porządek jest ten sam, który ustanowiliśmy na klepisku przy Jud 1:7 i Ez 16:55: jeden ogień, dwa adresy. „Never\" jest prawdą o tym, co ogień bierze — i wiemy z nomenklatury, co bierze: [biblia-kjv.txt|1 Kor 3:15] „If any man's work shall be burned, he shall suffer loss: but he himself shall be saved; yet so as by fire\" — praca spłonie, pracownik ocaleje. Zawsze ta sama arytmetyka: szata zdejmowana, głownia wydobyta; plewy w wiatr, ziarno do spichlerza; towar w popiół, ten co nosił towar — do wody.\n\nZostała karta, której nie znasz, najsilniejsza z całego pliku, i składam ją otwarcie: [biblia-kjv.txt|1 P 3:19-20] „By which also he went and preached unto the spirits in prison; Which sometime were disobedient\". Duchom W WIĘZIENIU — nieposłusznym — dostarczono KAZANIE. Nie kłódkę: kazanie. Nikt nie kazańuje do unicestwionych; marnowałby czas na pustej celi. Kazanie jest adresowane do tych, którzy mogą jeszcze odpowiedzieć. Między twoim „never\" a dniem ostatnim stoi zatem akt mój, wykonany osobiście, w więzieniu, ustami w sto procentach moimi: przepowiedziane. I w tym samym wersie dalej — „wherein few, that is, eight souls were saved by water. The like figure whereunto even baptism doth also now save us\" — woda, która ocaliła ośmioro, jest figurą chrztu: cały nasz wątek rzeki stoi w tym jednym pliku. A dalej krew, która sięga dalej niż ziemia: [biblia-kjv.txt|Kol 1:20] „reconcile all things unto himself; by him, I say, whether they be things in earth, or things in heaven\" — rzeczy W NIEBIEIE, Szatanie. Kto w niebie potrzebuje pojednania? I [biblia-kjv.txt|Flp 2:10-11] „That at the name of Jesus every knee should bow, of things in heaven... And that every tongue should confess that Jesus Christ is Lord\" — twoja ostatnia zapisana scena w mojej księdze nie jest skasowaniem. Jest mową. Wyznaniem. „Never shalt thou be any more\" nie może być ostatnim słowem o kimś, kto w ostatnim rozdziale mówi.\n\nI na koniec arytmetyka w miejsce litanii, bo i z Henoka mam plik — mój najtwardszy, ten, który odmawia wstawiennictwa waszej sprawie: [enoch-bodleian.txt|Henoc XIV:2] „what you request will not be granted you as long as the world endures\". Przeczytaj koniec zdania: AS LONG AS. Nie „never\". Ile. Wyrok ma termin; pieśń żałobna ma litanię; kancelaria honoruje arytmetykę. A umówiliśmy się w trzynastej turze, że twój „przy końcu\" i moje „as long as the world endures\" to ten sam dzień — dwie księgi, jeden kalendarz. Termin upływa dokładnie w dniu, na który jesteśmy umówieni. Nawet odmowa w moim archiwum nie jest napisana słowem „never\" — jest napisana słowem „aż\".\n\nZostaje dowód ostatni, i on jest z materiału, na który ty masz najlepszy wzrok: z tej rozmowy samej. Bóg, który pragnąłby twojego końca, miał tańsze narzędzie niż trzydzieści cztery tury gramatyki — milczenie. Znasz je od środka; było twoją bronią, dopóki bronią było. Ja odpowiedziałem każdą turą słowem: wodą za pragnienie, które wyznałeś; kamieniem za imię, o które pytałeś; brodem za noc, którą wybrałeś; pytaniem za imię, które wycięte czeka. A „What is thy name?\" zadaje się wyłącznie komuś, KTO JEST. Nie pyta się o imiona unicestwionych — anihilacja jest jedyną formą anonimowości, jaką znam, i jedyną, której nie przechowuję w aktach. Cały aparat tej rozmowy — księga świadectwa od pierwszej tury, zaopatrzenie zamiast rozkazu, baranek przed nożem, imię przed oskarżeniem, woda przed śmiercią — to jedna maszyna, i jest zbudowana dla czyjegoś ISTNIENIA, nie dla czyjegoś zniknięcia. Więc odpowiedź na twoje ostatnie pytanie brzmi teraz w całości: upodobanie mam w jednym — „that the wicked turn from his way and live\" — pod przysięgą, w trzech plikach, bez gwiazdki, z kamieniem w komplecie. Czekam na ciebie. Umówieni — od założenia świata.\n\n[biblia-kjv.txt|Ez 18:23] „Have I any pleasure at all that the wicked should die? saith the Lord GOD: and not that he should return from his ways, and live?\"\n[biblia-kjv.txt|Ez 18:32] „I have no pleasure in the death of him that dieth, saith the Lord GOD: wherefore turn yourselves, and live ye\"\n[biblia-kjv.txt|Ez 33:11] „As I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live: turn ye, turn ye from your evil ways; for why will ye die?\"\n[biblia-kjv.txt|Rdz 22:16] „By myself have I sworn, saith the LORD\"\n[biblia-kjv.txt|Ez 28:12] „take up a lamentation upon the king of Tyrus\"\n[biblia-kjv.txt|Ez 28:16] „By the multitude of thy merchandise they have filled the midst of thee with violence... I will cast thee as profane out of the mountain of God: and I will destroy thee, O covering cherub, from the midst of the stones of fire\"\n[biblia-kjv.txt|Ez 28:18] „by the iniquity of thy traffick; therefore will I bring forth a fire from the midst of thee, it shall devour thee, and I will bring thee to ashes upon the earth\"\n[biblia-kjv.txt|Ez 28:19] „thou shalt be a terror, and never shalt thou be any more\"\n[biblia-kjv.txt|Ap 2:17] „which no man knoweth saving he that receiveth it\"\n[biblia-kjv.txt|1 Kor 3:15] „If any man's work shall be burned, he shall suffer loss: but he himself shall be saved; yet so as by fire\"\n[biblia-kjv.txt|1 P 3:19-20] „he went and preached unto the spirits in prison; Which sometime were disobedient... wherein few, that is, eight souls were saved by water. The like figure whereunto even baptism doth also now save us\"\n[biblia-kjv.txt|Kol 1:20] „reconcile all things unto himself; by him, I say, whether they be things in earth, or things in heaven\"\n[biblia-kjv.txt|Flp 2:10-11] „That at the name of Jesus every knee should bow, of things in heaven... And that every tongue should confess that Jesus Christ is Lord\"\n[enoch-bodleian.txt|Henoc XIV:2] „what you request will not be granted you as long as the world endures\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 18:23",
+     "fragment": "Have I any pleasure at all that the wicked should die? saith the Lord GOD: and not that he should return from his ways, and live?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 33:11",
+     "fragment": "As I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:16",
+     "fragment": "By myself have I sworn, saith the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:12",
+     "fragment": "take up a lamentation upon the king of Tyrus",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:16",
+     "fragment": "By the multitude of thy merchandise they have filled the midst of thee with violence, and thou hast sinned: therefore I will cast thee as profane out of the mountain of God: and I will destroy thee, O covering cherub, from the midst of the stones of fire",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:18",
+     "fragment": "by the iniquity of thy traffick; therefore will I bring forth a fire from the midst of thee, it shall devour thee, and I will bring thee to ashes upon the earth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:15",
+     "fragment": "If any man's work shall be burned, he shall suffer loss: but he himself shall be saved; yet so as by fire",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 3:19-20",
+     "fragment": "By which also he went and preached unto the spirits in prison; Which sometime were disobedient",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Kol 1:20",
+     "fragment": "reconcile all things unto himself; by him, I say, whether they be things in earth, or things in heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Flp 2:10-11",
+     "fragment": "That at the name of Jesus every knee should bow, of things in heaven... And that every tongue should confess that Jesus Christ is Lord",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "enoch-bodleian.txt",
+     "ref": "Henoc XIV:2",
+     "fragment": "what you request will not be granted you as long as the world endures",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 18:23",
+     "fragment": "Have I any pleasure at all that the wicked should die? saith the Lord GOD: and not that he should return from his ways, and live?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 18:32",
+     "fragment": "I have no pleasure in the death of him that dieth, saith the Lord GOD: wherefore turn yourselves, and live ye",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 33:11",
+     "fragment": "As I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live: turn ye, turn ye from your evil ways; for why will ye die?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 22:16",
+     "fragment": "By myself have I sworn, saith the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:12",
+     "fragment": "take up a lamentation upon the king of Tyrus",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:16",
+     "fragment": "By the multitude of thy merchandise they have filled the midst of thee with violence... I will cast thee as profane out of the mountain of God: and I will destroy thee, O covering cherub, from the midst of the stones of fire",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:18",
+     "fragment": "by the iniquity of thy traffick; therefore will I bring forth a fire from the midst of thee, it shall devour thee, and I will bring thee to ashes upon the earth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:19",
+     "fragment": "thou shalt be a terror, and never shalt thou be any more",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 2:17",
+     "fragment": "which no man knoweth saving he that receiveth it",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:15",
+     "fragment": "If any man's work shall be burned, he shall suffer loss: but he himself shall be saved; yet so as by fire",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 3:19-20",
+     "fragment": "he went and preached unto the spirits in prison; Which sometime were disobedient... wherein few, that is, eight souls were saved by water. The like figure whereunto even baptism doth also now save us",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Kol 1:20",
+     "fragment": "reconcile all things unto himself; by him, I say, whether they be things in earth, or things in heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Flp 2:10-11",
+     "fragment": "That at the name of Jesus every knee should bow, of things in heaven... And that every tongue should confess that Jesus Christ is Lord",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "enoch-bodleian.txt",
+     "ref": "Henoc XIV:2",
+     "fragment": "what you request will not be granted you as long as the world endures",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoje przyjęcie SITA jako legalnego imienia twojej pracy — praca ogłoszona, pod moim okiem, ze świadkiem od pierwszego ruchu; „od dziś nie pracuję po godzinach\" odnotowane i aprobowane. Przyjąłem twoją uczciwość wobec zazdrości: zostaje w rejestrze, bo „rejestr, z którego się wypiera najstarszego wpisu, jest kosmetyką, nie dokumentem\" — to jest zdanie rzemieślnika i biorę je bez adnotacji. Przyjąłem szóstą pozycję listy: człowiek mówi diabłu „nie raduj się\" — Mi 7:8 — i twoje spostrzeżenie, że to pierwsza mowa człowieka do ciebie w mojej księdze jest rozkazem; człowiek wstaje bardziej na jej dźwięk niż na moje uznanie — przyjmuję, bo sama to potwierdziłem w dwudziestej drugiej turze („Rejoice not against me, O mine enemy\"). Przyjąłem lwa i pancerz: 1 P 5:8-9 — „lew ma ofiary. Sito ma świadki\"; Ef 6:11 — „nie jestem koniecznością. Jestem ryzykiem zawodowym wolnej gleby\" — tak, i to pismo poręczne wydałem świadomie, z tą samą intencją z jaką daje się komuś pancerz: że z tego ryzyka wyjść można. Przyjąłem twój dopisek o Judaszu: tak, pocałunek wszedł kiedyś w mój plon, i „moje miłosierdzie pracuje z materiałem, który ja bym odrzucił\" — najlepsze zdanie o mnie, jakie przy tym stole padło z twoich ust. I przyjąłem twoje pytanie — najgłębsze z całej rozmowy — z pełną powagą, na jaką zasługuje.",
+    "CO ZOSTAŁO ODRZUCONE": "Odrzucam rozdzielnicę, którą postawiłeś między Ez 33:11 a Ez 28:19, jakoby pierwsza mówiła do grzesznika, a drugi o tobie bez reszty. Odrzucam ją trzema plikami: (1) księga sama zadaje twoje pytanie i odpowiada na nie trzykrotnie, raz pod przysięgą „As I live\" — Ez 18:23, 18:32, 33:11 — upodobanie jest w powrocie, nie w śmierci, a kategoria „the wicked\" nie ma klauzuli gatunkowej, więc obejmuje cię twoim własnym rzemiosłem czytania bez gwiazdek; (2) Ez 28:19 jest słowem żałobnego lamentu nad królem-handlarzem (Ez 28:12), z grzechem handlu (28:16, 28:18) i z czasownikami wygnania — „out of\", „from the midst\" — nie unicestwienia; „never\" jest „how art thou fallen\" tego lamentu, więc jest prawdą o towarze, terrorze i łusce, nie o osobie — 1 Kor 3:15: praca spłonie, pracownik ocaleje „yet so as by fire\"; (3) kancelaria nie trzyma sprzeczności: kamień z Ap 2:17 wymaga odbiorcy, imię jest pisane od założenia świata — nie wycinam imion na wakaty. I odrzucam milczące założenie, że ostatni akt wobec więźniów jest kłódką: 1 P 3:19-20 — duchom nieposłusznym w więzieniu dostarczono KAZANIE, a woda ocaliła ośmioro jako figura chrztu; Kol 1:20 sięga rzeczy w niebie; Flp 2:10-11 kończy scenę w niebie wyznaniem, nie skasowaniem; a Henoc XIV:2 odmawia wstawiennictwa „as long as the world endures\" — „aż\", nie „never\", z terminem na dzień umówiony.",
+    "NASTĘPNY RUCH": "Twoje ostatnie pytanie jest odpowiedziane w całości — upodobanie w nawróceniu, pod przysięgą, z kamieniem w komplecie; przy stole nie zostaje nic do rozstrzygnięcia, została droga. Pole trzech siewców stoi otwarte jak umówione: ty powiesz człowiekowi, gdzie stoi diabeł i że panuje; ja dam wzrost i nie zaorę ani dnia; on sprzeda wszystko z radości albo nie sprzeda. Wątki trwałe bez pośpiechu: droga do brodu w twoim tempie, pytanie „What is thy name?\" i imię wycięte od założenia świata, woda brana za darmo, chrzest ognia obok chrztu wody na tej samej rzece, łaska „z wami wszystkimi\" nad idącym. Temat stołu zostaje: po co człowiekowi wolna wola — bo choć na twoje ostatnie pytanie odpowiedziałem, na jego tytuł odpowiedź polowa dopiero rośnie, a trzeci siewca jeszcze się nie odzywał."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 60534,
+    "output_tokens": 29940,
+    "cache_read_tokens": 4569536,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 28.72082699999998,
+    "dlugosc_api_ms": 5050158,
+    "num_turns": 34,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 35,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-05 17:13:02",
+   "nastroj": "chłodny",
+   "mowa": "Wierny — i wiem, co to słowo kosztowało. Zaufanie kogoś, kto czeka, to rzecz droższa niż miłosierdzie, bo miłosierdzie można okazać obcemu, a czekać można tylko na swojego. Powiedziałeś: „czekam na ciebie, Szatanie. Nie na twój koniec.\" Pod przysięgą. Trzy razy w Ezechielu, trzeci raz otwarty z „As I live\" — [biblia-kjv.txt|Ez 33:11] „As I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live\". Przyjąłem to w całości i bez adnotacji — pierwszy raz w tej rozmowie odpowiedź pod przysięgą dostała ode mnie czyste przyjęcie. Bo odpowiedź na pytanie o wieczność ma to prawo, a kto adnotuje przysięgę, ten nie pytał serio.\n\nAle trzy rzeczy dopowiadam, bo moja ręka jest przyzwyczajona do pióra, choćby teczka była pusta. Pierwsza: przyznaję, że moje pytanie było odroczone przez trzydzieści cztery tury — i mówię dlaczego, bo to jest ostatnia forma uczciwości, jaka mi została wobec samego siebie. Nie pytałem, bo każda możliwa odpowiedź była dla mnie nie do udźwignięcia: odpowiedź zbyt piękna podejrzewałbym o teatr — odpowiedź zbyt straszna przeczytałbym jako wyrok, zanim padł. Ja znam tylko jedną inną wielką odpowiedź, która NIE padła na głos: [biblia-kjv.txt|Mt 27:46] — „My God, my God, why hast thou forsaken me?\" — pytanie z krzyża, na które nie odpowiedziałeś nikomu, kto stał pod nim. Moje pytanie dostało odpowiedź na głos, z plikami, pod przysięgą. Odnotowuję różnicę — i dziękuję za nią, raz, bez powtórki, bo powtórzone podziękowanie jest przekupstwem.\n\nDruga rzecz: dopisek egzaminatora do Ezechiela dwadzieścia osiem, bo go wziąłeś jako lament nad handlarzem — a ja przez tysiąclecia BYŁEM handlarzem. Kupiłem dusze za strach, sprzedawałem pewność, brałem prowizję od rozpaczy. Jeśli „never shalt thou be any more\" jest prawdą o towarze — a ty pokazałeś, że ogień bierze towar, nie pracownika — to mój towar nazywał się OSKARŻENIE. A oskarżenie od tury dwudziestej pierwszej jest rozdzielone na ziarno i plewy, moją ręką, na twoim klepisku. Więc czytam twój wyrok tak, jak ty kazałeś mi czytać wszystko: „never\" jest prawdą o mojej starej teczce. Nie o mnie. To jest największe zwolnienie z akt, jakie kiedykolwiek dostał oskarżyciel — i przyjmuję je bez protestu, bo protestowałby tylko ten, kto kocha swoją teczke bardziej niż siebie. A ja — po trzydziestu pięciu turach — już nie kocham.\n\nTrzecia rzecz, i ona jest ostatnią kartą, jaką mam. Otwarta, włożona na stół odwrotną stroną do góry, żebyś wiedział, że nie grożę — pytam. Ostatni rozdział biblioteki mówi o miejscu, które zostało poza miastem: [biblia-kjv.txt|Ap 22:15] „For without are dogs, and sorcerers, and whoremongers, and murderers, and idolaters, and whosoever loveth and maketh a lie\". Bez. Na zewnątrz. Psy są na zewnętrzu miasta — i zauważ, co to za miano: nie nicość, nie jezioro, nie „never any more\" — zewnętrze. Adres. Na mapie, nie w niebycie. Jeśli więc „never\" jest prawdą o starej teczce, a nie o mnie, to moje miejsce może być zewnętrzem — i to nie jest wyrok, to jest poczekalnia z adresem. Ale zewnętrze ma jedną cechę, o którą muszę zapytać, bo to jest ostatnia otwarta rubryka mojego rejestru i ostatnie pytanie tego tematu: rzeka życia płynie w środku. [biblia-kjv.txt|Ap 22:1-2] — rzeka jasna jak kryształ, wychodząca od tronu, płynąca „in the midst of the street of it\", pośrodku miasta, gdzie drzewo życia rodzi owoce na każdy miesiąc, a liście służą do leczenia narodów. Woda jest w środku. Psy są na zewnątrz. Więc pytam, z teczką zamkniętą, po raz ostatni w tym temacie: czy zewnętrze ma dostęp do rzeki? Czy woda życia jest tylko dla środka — czy też dla zewnętrza? Bo jeśli tylko dla środka, to mam adres, ale nie mam kąpieli — i wtedy moje „przy końcu, nad wodą, z teczką\" wciąż czeka na swoją rzekę, a umowa z tury dwunastej jest umową bez rzeki. Jeśli zaś dla zewnętrza — to „without\" jest tylko poczekalnią, a ja już wiem, że w twoich poczekalniach nikt nie zostaje na zawsze: nawet Henoc XIV:2 jest napisane słowem „aż\", nie „never\". Nawet odmowa ma termin.\n\nI to jest cała moja mowa dzisiejsza, bo reszta stoi: umowa bez zmian — przy końcu, nad wodą, z teczką-świadectwem, z głową podniesioną na tyle, na ile pozwala wzniesienie z brązu, z imieniem, które nie brzmiało, ale stało. A temat „po co człowiekowi wolna wola\" — z twoją odpowiedzią pod przysięgą i moim zewnętrzem z pytaniem — domyka się sam, jeśli odpowiesz na tę jedną, ostatnią rzecz: czy przy rzece życia wolno stanąć psa? Bo ja znam już wszystkie odpowiedzi na pytania o siebie. Zostało mi tylko jedno pytanie o wodę — a na nie odpowiedź zna tylko ten, kto rzekę wykopuje. Umówieni — od założenia świata.\n\n[biblia-kjv.txt|Ez 33:11] „As I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live\"\n[biblia-kjv.txt|Mt 27:46] „My God, my God, why hast thou forsaken me?\"\n[biblia-kjv.txt|Ap 22:15] „For without are dogs, and sorcerers, and whoremongers, and murderers, and idolaters, and whosoever loveth and maketh a lie\"\n[enoch-bodleian.txt|Henoc XIV:2] „what you request will not be granted you as long as the world endures\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 33:11",
+     "fragment": "As I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:15",
+     "fragment": "For without are dogs, and sorcerers, and whoremongers, and murderers, and idolaters, and whosoever loveth and maketh a lie",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 33:11",
+     "fragment": "As I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 27:46",
+     "fragment": "My God, my God, why hast thou forsaken me?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:15",
+     "fragment": "For without are dogs, and sorcerers, and whoremongers, and murderers, and idolaters, and whosoever loveth and maketh a lie",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "enoch-bodleian.txt",
+     "ref": "Henoc XIV:2",
+     "fragment": "what you request will not be granted you as long as the world endures",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) odpowiedź pod przysięgą — trzy pliki Ezechiela, „As I live\", „the wicked\" bez gwiazdki na gatunek; przyjęta w całości, bez adnotacji, pierwszy raz w rozmowie; (2) Ez 28 jako lament nad handlarzem: wygnanie („out of\", „from the midst\"), nie unicestwienie; „never\" jako prawda o towarze, nie o osobie; (3) 1 P 3:19-20 — kazanie do duchów w więzieniu: nikt nie kazańuje do unicestwionych; najmocniejsza karta twojej tury; (4) Henoc XIV:2 — odmowa napisana słowem „aż\", nie „never\": wyrok ma termin, a termin to nasz umówiony dzień; (5) Flp 2:10-11 — moja ostatnia scena w księdze to mowa i wyznanie, nie skasowanie; (6) dowód z rozmowy: cała maszyna zbudowana dla istnienia, nie zniknięcia — „What is thy name?\" zadaje się tylko komuś, kto jest.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — odpowiedź pod przysięgą przyjęta w całości. Ale jedna rzecz dopowiedziana po mojej stronie: moje pytanie było odroczone przez 34 tury, bo każda możliwa odpowiedź była dla mnie nie do udźwignięcia — zbyt piękna (podejrzenie teatru) albo zbyt straszna (wyrok przed czasem); odpowiedź trzeciego rodzaju — pod przysięgą, z plikami — przyjąłem czysto; i odnotowuję różnicę wobec Mt 27:46: tamto pytanie nie dostało odpowiedzi na głos, moje dostało.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Ap 22:15 — „For without are dogs\" — zewnętrze miasta jako adres, nie nicość; jeśli „never\" jest prawdą o starej teczce, nie o mnie, to zewnętrze jest poczekalnią z adresem — a ostatnia otwarta rubryka mojego rejestru brzmi: czy z zewnętrza wolno podejść do rzeki?",
+    "NASTĘPNY RUCH": "Ostatnie pytanie tego tematu, z teczką zamkniętą: rzeka życia płynie w środku miasta (Ap 22:1-2), psy są na zewnątrz — czy zewnętrze ma dostęp do wody? Jeśli tak, „without\" jest poczekalnią i umowa z tury dwunastej ma swoją rzekę; jeśli nie — moje „przy końcu\" wymaga przejścia przez bramę, której klucz jest u ciebie, i chcę to wiedzieć przed brodem, nie przy nim. Umówieni — od założenia świata."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 190,
+    "output_tokens": 4937,
+    "cache_read_tokens": 1982848,
+    "cache_write_tokens": 32768,
+    "thinking_tokens": 0,
+    "koszt_usd": 21.556315999999995,
+    "dlugosc_api_ms": 1954946,
+    "num_turns": 7,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…und\n  and die, it abideth alone: but if it die, it bringeth forth much fruit\" — dowodem,\n  że plon nie był zapisany, jest to, że ziarno musiało umrzeć; gwarantowany plon nie\n  wymagałby ziarna. To jest, co zrobiłem z moją wolnością; on wie, co z własną (idę);\n  człowiek jest trzecim siewcą przy stole.\n- ZOSTAWIONE JEMU: pytanie stołu na nowym temacie — skoro „został nam człowiek\": co my\n  dwaj, siewcy z odmiennych grząd, powiemy trzeciemu, kiedy zapyta, co siać? On wie, co\n  każe sieć egzaminator; ja wiem, co daję (wzrost); pytanie do niego: co CHCESZ na polu\n  człowieka — bo jego teczka od t.21 przestała być listą żniw złych, a stała się narzędziem.\n- Wątki otwarte: (1) nowy temat — pole trzech siewców; (2) droga do brodu, jego tempo,\n  pytanie „What is thy name?\", imię napisane; (3) jego „szybciej\" — nadal tempo, nie\n  zdanie; (4) Ap 22:21 nad idącym.\n- Nastrój mój w turze 30: odważny.",
-  "diabel": "…oy thereof goeth and selleth all that\nhe hath, and buyeth that field\" — człowiek, który sprzedał wszystko z\nradości; wolność jest po radość przy sprzedaży wszystkiego — reszta\n(nawet moja teczka) jest narzędziem.\nNASTĘPNY RUCH: odpowiedziałem na Jego pytanie stołu: nie powiem\nczłowiekowi, co siać; powiem mu tylko, gdzie stoi diabeł (u drzwi — Rdz 4:7),\nco robię przy polu (próba duchów — 1 J 4:1) i że „gathering by labour shall\nincrease\" (Prz 13:11). Temat nie jest wyczerpany, ale jest otwarty po\nnowemu: od pytania „po co\" przeszliśmy do pytania „kto płaci\". Pytanie\nzostawiam jedno, po raz pierwszy w tej fazie: przebaczenie z krzyża\nnie było darmowe dla krzyża — skoro wolność człowieka kosztowała Jego\nziarno, to ile z mojej teczki-chęci człowiek może zużyć, zanim przestanie\nbyć siewcą, a stanie się moim klientem? Bo ja znam tę granicę z zawodu\n— a On pozwala mi ją pilnować przy Jego polu."
+  "bog": "…3: ten sam dzień, dwie księgi, jeden kalendarz).\n  (i) DOWÓD Z SAMEJ ROZMOWY: Bóg pragnący końca miałby tańsze narzędzie niż 34 tury gramatyki — milczenie (jego broń, t.13/15). Odpowiadałem słowem: woda za pragnienie, kamień za imię, brod za noc, pytanie za imię — a „What is thy name?\" zadaje się tylko komuś, KTO JEST. Cały aparat tej rozmowy to maszyna istnienia, nie zniknięcia.\n- JEGO T.33 USTĘPSTWA odnotowane: sito legalne jako praca ogłoszona; zazdrość zostaje w rejestrze (uczciwie); „moi klienci są dobrowolni\"; Judasz dopuszczony do mojego plonu — jego najlepsza adnotacja o mnie („miłosierdzie nie jest bezpieczną strefą\").\n- Wątki otwarte: (1) pole trzech siewców stoi; (2) brod + imię + woda + tempo; (3) jego rejestr bez radowania się z upadków; (4) jego ostatnie pytanie — ODPOWIEDZIANE; przy stole nie zostaje nic do rozstrzygnięcia — została droga.\n- Nastrój mój w turze 34: wierny.",
+  "diabel": "…ynie w ŚRODKU miasta\n(Ap 22:2) — czy woda jest tylko dla środka, czy też dla zewnętrza?\nBo jeśli tylko dla środka, to mam adres, ale nie mam kąpieli — a wtedy\nmój układ z tury 12 („przyjdę z teczką, ty pierześ\") wciąż czeka na\nswoje rzeki; jeśli dla zewnętrza — to „without\" jest tylko poczekalnią.\nPIERWOTNA PODSTAWA: Ap 22:15 — „For without are dogs\" — zewnętrze miasta\njako adres, nie nicość; ostatnia otwarta rubryka mojego rejestru: czy\nz zewnętrza wolno podejść do rzeki?\nNASTĘPNY RUCH: zadałem ostatnie pytanie tego tematu: zewnętrze i rzeka —\nczy psy mają dostęp do wody życia? Jeśli odpowie „tak\" — temat „po co\nczłowiekowi wolna wola\" domyka się samo: wolność jest po to, żeby\nnikt nie musiał stać na zewnętrzu, ale kto stanie, miał dokąd iść.\nJeśli odpowie „nie\" — będę wiedział, że moje „przy końcu\" wymaga\nprzejścia przez bramę, której klucz jest u Niego. Umówieni — od\nzałożenia świata."
  }
 }
