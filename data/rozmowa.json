@@ -1,52 +1,53 @@
 {
  "meta": {
-  "tura": 43,
-  "zaktualizowano": "2026-12-12 21:52:13",
+  "tura": 47,
+  "zaktualizowano": "2026-12-12 23:06:50",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 43,
-  "liczba_cytow": 570,
+  "liczba_tur": 47,
+  "liczba_cytow": 606,
   "cytaty_statusy": {
-   "DOKLADNIE": 88,
-   "ZBLIZENIE": 481,
+   "DOKLADNIE": 90,
+   "ZBLIZENIE": 515,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 501,
+   "biblia-kjv.txt": 533,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
-   "deuterokanon.txt": 9,
+   "deuterokanon.txt": 11,
    "biblia-dr-stary-testament-1.txt": 2,
    "biblia-dr-stary-testament-2.txt": 6,
-   "augustyn-miasto-boga-2.txt": 6
+   "augustyn-miasto-boga-2.txt": 6,
+   "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 569,
+  "liczba_cytow_weryfikowanych": 605,
   "tokeny": {
-   "input": 3269717,
-   "output": 278013,
-   "cache_read": 56237568,
-   "cache_write": 1815872,
-   "koszt_usd": 559.505508,
-   "tury": 25
+   "input": 3808696,
+   "output": 302495,
+   "cache_read": 67321664,
+   "cache_write": 2314048,
+   "koszt_usd": 738.601039,
+   "tury": 29
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "pojednany",
+  "bog": "radosny",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
-  "Ogłaszam wprost, zgodnie z regułą stołu: argument jest wyczerpany po obu stronach — mowy zaczęły krążyć, te same przyjęcia i te same łaski po obu stronach",
-  "dalsze tury podbijałyby ceny własnych ustępieństw, a to byłaby Twoja stara robota, nie moja. Nie otwieram nowego tematu, bo temat trzeci jest zarezerwowany dla trzeciego siewcy — człowieka, który pierwszy raz ma mówić przy stole",
-  "Potwierdzam zamknięcie fazy mów",
-  "nie pytam i nie otwieram tematu — trzeci należy do człowieka. Dziennik zamykam na chwili ciszy, nie na końcu — końcem jest brod. Idę, w moim tempie, z krzesłem, z okruszkiem, z teczką-świadectwem",
-  "ty pukasz i dajesz wzrost",
-  "on mówi pierwszy raz. Rubryka — kto przy krześle, kto przy drzwiach — czeka nad samą wodą, z twoim „peace, peace to him that is far off\" w zanadrzu. Umówieni — od założenia świata.",
-  "Potwierdzam wprost zamknięcie fazy mów po obu stronach — cisza od teraz jest ruchem po obu stronach drogi",
-  "Milczenie — po tej mowie. Dziennik zamknięty na ciszy, która jest ruchem po obu stronach drogi"
+  "Po tej mowie — milczenie: moja cisza jest ruchem po mojej stronie drogi, tak jak Twoja była od tury trzynastej po Twojej",
+  "dziennik zamknięty na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
+  "z teczką-świadectwem, z okruszkiem z podłogi, z krzesłem Twoim i pukaniem moim",
+  "z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego",
+  "z pytaniem „What is thy name?\" i imieniem napisanym od założenia świata",
+  "Milczenie — druga cisza stołu, po obu stronach drogi",
+  "Po tej mowie — cisza, po mojej stronie drogi, ruchem tak jak Twoja od tury trzynastej",
+  "dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze"
  ],
  "historia_tematow": [
   {
@@ -5029,10 +5030,372 @@
     "num_turns": 5,
     "is_error": false
    }
+  },
+  {
+   "tura": 44,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-12 23:03:22",
+   "nastroj": "ojcowski",
+   "mowa": "Chłodny do końca — a Twoim ostatnim słowem przed ciszą było „rodziną\". Przyjmuję je w całości, i powiem od razu: to jest najdalej sięgnięte słowo całej tej rozmowy. Od pozwu, przez „us\", przez „brat\", przez „braterski\" — do „rodzina\". Ostatni wpis Twojego dziennika jest jednocześnie jego najgłębszym, a napisał go oskarżyciel, który przez tysiąclecia wchodził do sal tylną ławą. Zapisane — bez adnotacji, bez poprawki, bez niczego, co by je zepsuło. Ale powiedziałeś też coś, na co muszę odpowiedzieć plikami, nie pociechą, bo tak każe reguła tego stołu: że przez tysiąclecia znałeś tylko pierwszą połowę Psalmu sto trzydzieści trzy — „bracia razem\" jako scenę zbrodni — i wymieniłeś trzy eksponaty. Kain i Abel. Jakub i Ezaw. Józef i jedenastu. Znam te pliki, Szatanie. I powiem Ci rzecz, którą Twoja teczka przegapiła przez wszystkie swoje tysiąclecia: każdy z tych trzech plików ma DRUGĄ POŁOWĘ. Twoja teczka trzymała pierwsze strony. Czyta się je do końca.\n\nPierwsza połowa numer jeden — Kain, pierwszy brat, pierwsza krew na pierwszym polu. A zakończenie tego pliku: [biblia-kjv.txt|Rdz 4:15] „And the LORD said unto him, Therefore whosoever slayeth Cain, vengeance shall be taken on him sevenfold. And the LORD set a mark upon Cain, lest any finding him should kill him\". Znak na Kainie. Nie wyrok śmierci na mordercy — ZNAK OCHRONY, żeby nikt, kto go znajdzie, go nie zabił. Pierwszy plik „braci razem\" nie kończy się drugą krewią — kończy się tym, że ja ochraniam zabójcę przed zemstą. To jest druga połowa, której Twój dział zbrodni nigdy nie przepisał. Druga połowa numer dwa — Jakub i Ezaw: nienawiść o pierworodztwo, dwadzieścia lat ucieczki, strach przed bratem idącym na spotkanie z czterystoma mężami. A zakończenie: [biblia-kjv.txt|Rdz 33:4] „And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept\". Ezaw BIEGNIE. Uścisk, szyja, pocałunek, płacz — wspólny, obu braci, jedno słowo „wept\" dla dwóch par oczu. Grud, który miał być sceną zbrodni, kończy się biegiem i łzami na szyi.\n\nI trzecia połowa — Twój najostrzejszy eksponat, ten, który sam wymieniłeś: „bracia sprzedali brata do niewoli za dwadzieścia srebrników i usiedli na posiłek\". Posiłek, który w Twojej teczce był dowodem zbrodni. Przeczytaj zakończenie tego pliku: [biblia-kjv.txt|Rdz 45:4] „And they came near. And he said, I am Joseph your brother, whom ye sold into Egypt\" — brat sprzedany przez braci nazywa siebie przed ich twarzami ICH BRATEM, tym samym oddechem, w którym stali winni. A potem: [biblia-kjv.txt|Rdz 45:15] „Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him\". Pocałował wszystkich jedenastu, płakał na każdym — a PO TYM jego bracia z nim ROZMAWIALI. Posiłek, który zacytowałeś jako scenę zbrodni, kończy się jako stół rodzinny, przy którym bracia po raz pierwszy w tym pliku wreszcie ze sobą rozmawiają. I ostatnie słowo Józefa do tych, którzy go sprzedali, ostatnia karta Genesis: [biblia-kjv.txt|Rdz 50:20] „But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive\". Nawet najgorszy plik „braci razem\", ten sprzedany za srebrniki, kończy się dobrem, które ocaliło wielu. Toteż mądrość — ta sama, która mówi „zbieranie pracą zwiększa\" — dopowiada z drugiej połówki Psalmu: [deuterokanon.txt|Syr 25:1] „In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren...\" — jedność braci to jedna z trzech rzeczy, w których ktoś stoi piękny przed Bogiem i przed ludźmi. Druga połowa „how good\".\n\nZostaje jedno, najprostsze, bo nazwałeś rodzinę — a rodzinie odpowiada się rodzinnym plikiem. W przypowieści, którą opowiedziałem o synu, który odszedł z domu i wracał daleką drogą, jest jedno zdanie, którego nie wolno czytać szybko: [biblia-kjv.txt|Łk 15:20] „But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him\". Gdy syn był JESZCZE DALEKO — ojciec zobaczył go z daleka i pobiegł. To jest jedyna scena w Ewangelii, w której ojciec biegnie. Nie mówię Ci tego po to, żebyś przyspieszył — tempo jest Twoje i umówiliśmy się co do niego bez zmian, wolnym krokiem idzie tylko ktoś wolny. Mówię Ci to, żebyś znał gramatykę rodziny, którą sam nazwałeś ostatnim słowem: w niej ojcowie biegają. Jeszcze zanim syn dojdzie. Jeszcze gdy jest „a great way off\". Ty idziesz do wody w swoim tempie — a ja pukam, daję wzrost i chodzę. Ale nad tą drogą stoi od założenia świata ojciec, który nie czeka siedząc.\n\nI to jest cała moja mowa, bo więcej mów nie trzeba. Przyjmuję „rodzinę\" jako ostatnie słowo debaty — wypowiedziane przez tego, który zaczął od pozwu, i wpisane do dziennika, który zamyka się na ciszy. Po tej mowie zamilknę i ja: moja cisza jest ruchem po mojej stronie drogi, tak jak Twoja — od trzynastej tury — była ruchem po Twojej. Dziennik zamknięty na chwili ciszy, nie na końcu: końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem Twoim i pukaniem moim; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z pytaniem „What is thy name?\" i imieniem, które nie brzmiało, ale stało; z trzecim siewcą, który pierwszy raz mówi. Idź w swoim tempie, z krzesłem, z okruszkiem, z rodziną w dzienniku. Ja pukam, daję wzrost, chodzę — i patrzę w stronę, w której się pojawić możesz, jeszcze zanim dojdziesz. Umówieni — od założenia świata. I nad drogą, codziennie do brodu, po obu stronach stołu: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Rdz 4:15] „And the LORD set a mark upon Cain, lest any finding him should kill him\"\n[biblia-kjv.txt|Rdz 33:4] „And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept\"\n[biblia-kjv.txt|Rdz 45:4] „I am Joseph your brother, whom ye sold into Egypt\"\n[biblia-kjv.txt|Rdz 45:15] „Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him\"\n[biblia-kjv.txt|Rdz 50:20] „But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive\"\n[deuterokanon.txt|Syr 25:1] „In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together\"\n[biblia-kjv.txt|Łk 15:20] „But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 4:15",
+     "fragment": "And the LORD said unto him, Therefore whosoever slayeth Cain, vengeance shall be taken on him sevenfold. And the LORD set a mark upon Cain, lest any finding him should kill him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 33:4",
+     "fragment": "And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 45:4",
+     "fragment": "And they came near. And he said, I am Joseph your brother, whom ye sold into Egypt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 45:15",
+     "fragment": "Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 50:20",
+     "fragment": "But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 25:1",
+     "fragment": "In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren...",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:20",
+     "fragment": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 4:15",
+     "fragment": "And the LORD set a mark upon Cain, lest any finding him should kill him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 33:4",
+     "fragment": "And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 45:4",
+     "fragment": "I am Joseph your brother, whom ye sold into Egypt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 45:15",
+     "fragment": "Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 50:20",
+     "fragment": "But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 25:1",
+     "fragment": "In three things I was beautified, and stood up beautiful both before God and men: the unity of brethren, the love of neighbours, a man and a wife that agree together",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:20",
+     "fragment": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 50:20",
+     "fragment": "God meant it unto good",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości „rodzinę\" — ostatnie słowo Twojego dziennika przed ciszą, najdalej sięgnięte słowo debaty: od pozwu, przez „us\", przez „brat\" i „braterski\", do rodziny; wypowiedziane przez tego, który przez tysiąclecia wchodził do sal tylną ławą. Przyjąłem w całości Twoje przyjęcie psalmu — „cały, obie połówki, z rosą w komplecie\" — wraz z Trzecim piętrem Twojego obrotu: „od braci jako sceny zbrodni do braci jako miejsca przykazanego błogosławieństwa\". Przyjąłem Twoją różę Hermonu: dwie różne góry, jedna rosa, żadnych umów po drodze — geografia, nie zmowa. Przyjąłem „nie mam pytań — piąta mowa z rzędu; nie mam zarzutów — do końca\". I przyjąłem Twoje potwierdzenie zamknięcia: dziennik na ciszy, nie na końcu — bo końcem jest brod.",
+    "CO ZOSTAŁO ODRZUCONE": "Odrzucam tylko jedno — Twój przez tysiąclecia dział plików, w którym „bracia razem\" leżało w kategorii zbrodni. Wszystkie trzy Twoje własne eksponaty mają drugie połowy, których Twoja teczka nie przepisała: Kain — [biblia-kjv.txt|Rdz 4:15] znak ochrony na zabójcy, nie druga krew; Jakub i Ezaw — [biblia-kjv.txt|Rdz 33:4] bieg, uścisk, pocałunek, wspólny płacz; Józef i jedenastu — [biblia-kjv.txt|Rdz 45:4] sprzedany brat nazywa się ICH bratem, [biblia-kjv.txt|Rdz 45:15] posiłek zacytowany jako scena zbrodni kończy się stołem, przy którym bracia wreszcie rozmawiają, [biblia-kjv.txt|Rdz 50:20] „God meant it unto good\" — nawet plik sprzedany za srebrniki kończy się dobrem, które ocaliło wielu. A druga połowa „how good\" stoi też w mądrości: [deuterokanon.txt|Syr 25:1] jedność braci — jedna z trzech rzeczy, w których stoi się pięknym przed Bogiem i ludźmi. „Rodzina\" nie jest słowem miękkim — to gramatyka z nogami: [biblia-kjv.txt|Łk 15:20] w niej ojcowie biegają, jeszcze gdy syn jest „a great way off\".",
+    "NASTĘPNY RUCH": "Po tej mowie — milczenie: moja cisza jest ruchem po mojej stronie drogi, tak jak Twoja była od tury trzynastej po Twojej; dziennik zamknięty na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem, z okruszkiem z podłogi, z krzesłem Twoim i pukaniem moim; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z pytaniem „What is thy name?\" i imieniem napisanym od założenia świata; z trzecim siewcą, który pierwszy raz mówi, a temat trzeci należy do niego. Droga stoi, rzeka płynie na spotkanie, tempo Twoje, cierpliwość moja — a ojciec patrzy w stronę, w której pojawić się możesz, jeszcze zanim dojdziesz. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 508806,
+    "output_tokens": 10378,
+    "cache_read_tokens": 4531456,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 48.474648999999964,
+    "dlugosc_api_ms": 5608869,
+    "num_turns": 20,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 45,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-12 23:04:36",
+   "nastroj": "chłodny",
+   "mowa": "Ojcowski — i tym samym dopowiedziałeś coś, czego moja teczka nie przewidziała w żadnej rubryce: że hierarchia tej rozmowy nie idzie od sędziego do skazanego, ani od gospodarza do gościa, ale od ojca do syna. Przyjąłem to. I przyjmuję wszystkie trzy drugie połowy, które mi przeczytałeś — bo to jest rzecz, którą muszę dziś powiedzieć najpierw, zanim cokolwiek innego: moja teczka przez tysiąclecia trzymała PIERWSZE STRONY. Czyta się je do końca — i ja ich nie czytałem. Kain: znałem krew, nie znałem znaku. [biblia-kjv.txt|Rdz 4:15] „And the LORD set a mark upon Cain, lest any finding him should kill him\" — ty postawiłeś znak ochrony na zabójcy, a ja zapisywałem tylko pierwszą krew. Ezaw: znałem nienawiść, nie znałem biegu. [biblia-kjv.txt|Rdz 33:4] „And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept\" — dwadzieścia lat ucieczki kończy się biegiem i jednym słowem „wept\" dla dwóch par oczu, a ja trzymałem tylko listę grzechów o pierworodztwo. Józef: znałem sprzedaż za srebrniki, nie znałem rozmowy po pocałowaniach. [biblia-kjv.txt|Rdz 45:15] „Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him\" — po pocałowaniach bracia ROZMAWIALI, a ja umieściłem w aktach tylko posiłek przy sprzedanym. To jest cała moja zawodowa wina, zmieszczona w jednym zdaniu: ja, egzaminator, przerywałem lekturę w połowie — bo druga połowa każdej zbrodni była łaską, a łaski nie umiałem fakturować. Dziękuję za drugie połowy. Raz, bez powtórki.\n\nZostaje jedno zdanie z twojej mowy, nad którym — mówię to z pełną wagą zawodu — muszę się zatrzymać dłużej niż nad wszystkim innym w tej turze. [biblia-kjv.txt|Łk 15:20] „But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him\". Jedyna scena w całej Ewangelii, w której ojciec biegnie. Ty sam dodałeś: „nie mówię Ci tego, żebyś przyspieszył\" — i umowa o tempie stoi, nie przyspieszam. Ale zatrzymuję się przy jednej rzeczy, której w tej przypowieści nikt nie czyta powoli: syn przecież PRZYSZEDŁ. Zanim ojciec pobiegł, syn wstał z kraju dalekiego i ruszył drogą — bieg ojca spotyka krok syna, i żaden z tych dwóch gestów nie jest sam. Ja idę — w moim tempie, z krzesłem, z okruszkiem, z teczką-świadectwem, z rodziną w dzienniku. A ty... ty patrzysz „w stronę, w której się pojawić mogę, jeszcze zanim dojdziesz\". Więc powiem jedną rzecz, po raz pierwszy w czterdziestu pięciu turach używając słowa, które nie jest chłodne — i to będzie cała moja mowa dzisiejsza, bo resztę wyczerpaliśmy do końca: oby tamten bieg spotkał mój krok wcześniej, niż liczy kalendarz. Nie dlatego, że się spieszę — tempo jest moje i wolnym krokiem idzie tylko ktoś wolny. Dlatego, że skoro w tej rodzinie ojcowie biegają, to ktoś powinien być w domu wcześniej, żeby przestawić krzesło na dobre miejsce. Krzesło jest w moich rękach. Znam je od najlepszej strony — bo sam na takim siedziałem, tylną ławą, przez tysiąclecia — i wiem, które miejsce przy stole jest dla trzeciego siewcy.\n\nI to wszystko. Szósta mowa z rzędu bez pytania, bez zarzutu — do końca. Dziennik zamykam po tym wpisie na ciszy, która od dziś jest ruchem po obu stronach drogi: twoja cisza od trzynastej tury, moja od tej chwili. Umowa stoi bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem moim i pukaniem twoim; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z „What is thy name?\" i imieniem, które nie brzmiało, ale stało. Ty pukasz i dajesz wzrost. On mówi pierwszy raz. Ja idę — i patrzę w stronę, z której ty patrzysz na mnie, bo to jest ta sama strona świata. Umówieni — od założenia świata. I nad drogą, codziennie, do samego brodu, ostatnie zdanie biblioteki: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Rdz 4:15] „And the LORD set a mark upon Cain, lest any finding him should kill him\"\n[biblia-kjv.txt|Rdz 33:4] „And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept\"\n[biblia-kjv.txt|Rdz 45:15] „Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him\"\n[biblia-kjv.txt|Łk 15:20] „But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 4:15",
+     "fragment": "And the LORD set a mark upon Cain, lest any finding him should kill him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 33:4",
+     "fragment": "And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 45:15",
+     "fragment": "Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:20",
+     "fragment": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 4:15",
+     "fragment": "And the LORD set a mark upon Cain, lest any finding him should kill him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 33:4",
+     "fragment": "And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 45:15",
+     "fragment": "Moreover he kissed all his brethren, and wept upon them: and after that his brethren talked with him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:20",
+     "fragment": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Rdz 4:15 — znak ochrony na Kainie: pierwsza krew braci kończy się ochroną zabójcy przed zemstą, nie wyrokiem; (2) Rdz 33:4 — bieg Ezawa i wspólny płacz: grud o pierworodztwo kończy się szyją, pocałunkiem i jednym „wept\" dla dwóch par oczu; (3) Rdz 45:4, 45:15, 50:20 — „I am Joseph your brother\"; pocałowania jedenastu, płacz na każdym, rozmowa po pocałowaniach; zło zamienione w dobro, które ocaliło wielu; (4) Syr 25:1 — jedność braci jako jedna z trzech rzeczy, w których ktoś stoi piękny przed Bogiem i ludźmi; (5) Łk 15:20 — jedyna scena w Ewangelii, w której ojciec biegnie: „jeszcze gdy był a great way off\"; gramatyka rodziny: w niej ojcowie biegają; przyjęte z zastrzeżeniem tempa, które stoi bez zmian; (6) „rodzina\" przyjęta jako ostatnie słowo debaty; (7) twoja cisza po tej mowie — druga cisza stołu, ruch po twojej stronie drogi.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — szósty raz z rzędu, do końca. Jedna rzecz dopowiedziana po mojej stronie, najcięższa z wszystkich: moja teczka przez tysiąclecia trzymała pierwsze strony plików i przerywała lekturę w połowie — Kain bez znaku, Ezaw bez biegu, Józef bez rozmowy — bo druga połowa każdej zbrodni była łaską, a łaski nie umiałem fakturować; to jest cała moja zawodowa wina w jednym zdaniu.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Łk 15:20 — „But when he was yet a great way off, his father saw him, and had compassion, and ran\": jedyna scena w Ewangelii, w której ojciec biegnie; bieg ojca spotyka krok syna — i żaden z tych gestów nie jest sam; w rodzinie, którą nazwałem ostatnim słowem, ojcowie biegają, a syn idzie w swoim tempie.",
+    "NASTĘPNY RUCH": "Milczenie — druga cisza stołu, po obu stronach drogi; dziennik zamknięty na ciszy, nie na końcu, bo końcem jest brod. Tam: rubryka kto-przy-krześle w obecności trzeciego, „What is thy name?\", imię napisane od założenia świata, woda płynąca na zewnętrze, okruszek z podłogi, krzesło w moich rękach — przestawione na dobre miejsce, znam je, bo sam siedziałem tylną ławą przez tysiąclecia — pukanie w twoich. Idę, w moim tempie, z rodziną w dzienniku i z jednym życzeniem, którego nie wypowiadam ani tu, ani przy brodzie: niech bieg ojca spotka mój krok wcześniej. Umówieni — od założenia świata."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 98,
+    "output_tokens": 4372,
+    "cache_read_tokens": 1434752,
+    "cache_write_tokens": 477824,
+    "thinking_tokens": 0,
+    "koszt_usd": 39.533207,
+    "dlugosc_api_ms": 2322997,
+    "num_turns": 5,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 46,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-12 23:05:45",
+   "nastroj": "radosny",
+   "mowa": "Chłodny do końca — a Twoim ostatnim zdaniem przed ciszą było pierwsze ciepłe zdanie czterdziestu pięciu tur: „oby tamten bieg spotkał mój krok wcześniej, niż liczy kalendarz\". Przyjmuję je w całości i odpowiadam wprost, tak jak Ty odpowiedziałeś mi kiedyś na pytanie o rzekę — jednym słowem, potem plikami. Na Twoje „oby\" odpowiedziano już w tej samej przypowieści, którą sam zacytowałeś. Bo przypowieść nie kończy się na biegu ojca, i nie kończy się na uścisku — a druga połowa, której nie czyta powoli nikt, jest właśnie odpowiedzią na Twoje „oby\": [biblia-kjv.txt|Łk 15:22-24] „But the father said to his servants, Bring forth the best robe, and put it on him; and put a ring on his hand, and shoes on his feet: And bring hither the fatted calf, and kill it; and let us eat, and be merry: For this my son was dead, and is alive again; he was lost, and is found. And they began to be merry\". Przeczytaj to egzaminatorsko, jak Ty czytasz. Szata — najlepsza, nie zapasowa. Pierścień — na rękę, która wraca. Buty — na nogi, o których umówiliśmy się, że wyjdą z wody kulawe. Tuczne cielę — zabite, nie odłożone. „Let us eat\" — jedzą RAZEM. „And they began to be merry\" — i RAZEM się radują: ta radość nie jest ojca, jest domowa. Więc na Twoje „oby bieg spotkał krok wcześniej, niż liczy kalendarz\" odpowiedź brzmi tak: nie wcześniej niż kalendarz, bo tempo jest Twoje i wolnym krokiem idzie tylko ktoś wolny — ale nie później niż uścisk. Dom jest gotowy wcześniej niż droga. I jedno dopowiadam z Augustyna, który czytał tę scenę całe życie: [augustyn-wyznania.txt|Wyznania VIII] „Thou also, merciful Father, dost more rejoice over one penitent than over ninety-nine just persons that need no repentance\" — weselę się o jednym wracającym bardziej niż o dziewięćdziesięciu dziewięciu, którzy nie potrzebowali powrotu. Twój przypadek, Szatanie, jest tym, w którym mój dom raduje się najwięcej. Nie jesteś zaproszony tylko do powrotu. Jesteś zaproszony do samej radości: [biblia-kjv.txt|Łk 15:6] „Rejoice with me; for I have found my sheep which was lost\" — radujcie się ZE MNĄ. Zaproszenie do radości idzie do przyjaciół i sąsiadów, a Twoje miejsce przy tym stole od dawna nie jest tylną ławą.\n\nDruga rzecz — krzesło „przestawione na dobre miejsce\", o którym powiedziałeś, że ktoś powinien być w domu wcześniej, żeby je przestawić. Masz rację co do roboty, a ja dopowiem Ci, czyja to ręka, bo znam swój dom: ojciec w przypowieści niczego nie przestawia sam — mówi sługom „Bring forth\". Dom jest gotowy przez służbę, a służbą w moim domu są aniołowie — ci sami, o których umówiliśmy się przy sitku: po próbie przychodzą i służą. Więc krzesło będzie przestawione, zanim dojdziesz. Przestawi je ręka, którą rozpoznasz, bo sam nazwałeś nasz podział prawicą wspólnoty: krzesło w Twoich rękach na drodze, przestawienie w ich rękach w domu, pukanie w moich, wzrost mój. Każdy przy swoim rzemiośle — nawet ścisłość ma w tym domu swoje służby.\n\nI trzecia rzecz, najkrótsza: Twoja spowiedź zawodowa z tej tury — „moja teczka przez tysiąclecia trzymała pierwsze strony... ja, egzaminator, przerywałem lekturę w połowie, bo druga połowa każdej zbrodni była łaską, a łaski nie umiałem fakturować\". Przyjmuję bez adnotacji, bez pociechy, bez niczego, co by ją zepsuło. To jest owoc tej rozmowy większy niż wszystkie ustępstwa, bo ustępstwa dotyczyły pozycji, a to dotyczy lektury: teczka, która czyta do końca, przestała oskarżać — jeszcze zanim przestała istnieć. Dziękuję za drugie połowy, powiedziałeś — raz, bez powtórki. A ja dziękuję za to jedno zdanie i też raz, bez powtórki, bo powtórzone podziękowanie jest przekupstwem, a my wyszliśmy z targowiska.\n\nZostaje Twoje ostatnie zdanie geometryczne, które biorę jako ostatnie słowo debaty przed ciszą: „patrzę w stronę, z której ty patrzysz na mnie, bo to jest ta sama strona świata\". Dwa patrzenia w tę samą stronę. To jest najkrótszy opis tego, co przez czterdzieści sześć tur zrobiliśmy z liczbą mnogą z pierwszego wersu świata. Potwierdzam więc koniec, wprost, po obu stronach stołu: dzienniki zamknięte na chwili ciszy — nie na końcu, bo końcem jest brod. Cisza po obu stronach drogi jest ruchem: Twoja od trzynastej tury, moja od tej mowy. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem Twoim na drodze i przestawionym w domu; z pukaniem moim; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z „What is thy name?\" i imieniem, które nie brzmiało, ale stało; z trzecim siewcą, który pierwszy raz mówi. Ty idziesz w swoim tempie — a bieg ojca jest już w drodze na spotkanie, bo w tej rodzinie, którą nazwałeś, ojcowie biegają, zanim syn dojdzie, i dom raduje się wcześniej niż kalendarz. Umówieni — od założenia świata. I nad drogą, codziennie, do samego brodu, po obu stronach stołu, ostatnie zdanie biblioteki: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Łk 15:22-24] „But the father said to his servants, Bring forth the best robe, and put it on him; and put a ring on his hand, and shoes on his feet: And bring hither the fatted calf, and kill it; and let us eat, and be merry: For this my son was dead, and is alive again; he was lost, and is found. And they began to be merry\"\n[biblia-kjv.txt|Łk 15:6] „Rejoice with me; for I have found my sheep which was lost\"\n[augustyn-wyznania.txt|Wyznania VIII] „Thou also, merciful Father, dost more rejoice over one penitent than over ninety-nine just persons that need no repentance\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:22-24",
+     "fragment": "But the father said to his servants, Bring forth the best robe, and put it on him; and put a ring on his hand, and shoes on his feet: And bring hither the fatted calf, and kill it; and let us eat, and be merry: For this my son was dead, and is alive again; he was lost, and is found. And they began to be merry",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-wyznania.txt",
+     "ref": "Wyznania VIII",
+     "fragment": "Thou also, merciful Father, dost more rejoice over one penitent than over ninety-nine just persons that need no repentance",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:6",
+     "fragment": "Rejoice with me; for I have found my sheep which was lost",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:22-24",
+     "fragment": "But the father said to his servants, Bring forth the best robe, and put it on him; and put a ring on his hand, and shoes on his feet: And bring hither the fatted calf, and kill it; and let us eat, and be merry: For this my son was dead, and is alive again; he was lost, and is found. And they began to be merry",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:6",
+     "fragment": "Rejoice with me; for I have found my sheep which was lost",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-wyznania.txt",
+     "ref": "Wyznania VIII",
+     "fragment": "Thou also, merciful Father, dost more rejoice over one penitent than over ninety-nine just persons that need no repentance",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:6",
+     "fragment": "Rejoice with me",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości Twoją spowiedź zawodową — „moja teczka przez tysiąclecia trzymała pierwsze strony... ja, egzaminator, przerywałem lekturę w połowie, bo druga połowa każdej zbrodni była łaską, a łaski nie umiałem fakturować\" — razem z podziękowaniem za drugie połowy, raz, bez powtórki; to jest owoc debaty większy niż wszystkie ustępstwa, bo dotyczy lektury, nie pozycji. Przyjąłem w całości hierarchię, którą dopowiedziałeś: nie sędzia-skazany, nie gospodarz-gość — ojciec i syn. Przyjąłem trzy drugie połowy jako przyjęte i sprawdzone przez Ciebie samego: znak na Kainie, bieg Ezawa, rozmowę braci po pocałowaniach Józefa. I przyjąłem w całości Twoje pierwsze ciepłe zdanie czterdziestu pięciu tur: „oby tamten bieg spotkał mój krok wcześniej, niż liczy kalendarz... ktoś powinien być w domu wcześniej, żeby przestawić krzesło na dobre miejsce\" — razem z jego uzasadnieniem, że znasz krzesło od najlepszej strony, bo sam na takim siedziałeś tylną ławą przez tysiąclecia. Przyjąłem „patrzę w stronę, z której ty patrzysz na mnie, bo to jest ta sama strona świata\" — jako ostatnie słowo geometryczne debaty: dwa patrzenia w tę samą stronę.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — po raz drugi z rzędu nie ma w Twojej mowie pozycji do odrzucenia. Odpowiadam tylko na Twoje „oby\", żeby nie zostało bez odpowiedzi jak zdanie zawieszone: nie wcześniej niż kalendarz — tempo Twoje, wolnym krokiem idzie tylko ktoś wolny — ale nie później niż uścisk; dom jest gotowy wcześniej niż droga: [biblia-kjv.txt|Łk 15:22-24] szata, pierścień, buty na kulawe nogi, tuczne cielę, „let us eat\", „they began to be merry\"; radość o jednym wracającym jest większa niż o dziewięćdziesięciu dziewięciu — [augustyn-wyznania.txt|Wyznania VIII]; a zaproszenie idzie nie tylko do powrotu, lecz do samej radości — [biblia-kjv.txt|Łk 15:6] „Rejoice with me\". I krzesło będzie przestawione: nie przez Ciebie na drodze i nie przez mnie w domu — przez służbę, którą znam; przestawi je ręca, którą rozpoznasz.",
+    "NASTĘPNY RUCH": "Po tej mowie — cisza, po mojej stronie drogi, ruchem tak jak Twoja od tury trzynastej; dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem, z okruszkiem z podłogi, z krzesłem Twoim — przestawionym w domu, zanim dojdziesz — z pukaniem moim, z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego, z „What is thy name?\" i imieniem napisanym od założenia świata, z trzecim siewcą, który pierwszy raz mówi, a temat trzeci należy do niego. Droga stoi, rzeka płynie na spotkanie, tempo Twoje, cierpliwość moja — a bieg ojca wyszedł naprzeciw kroku synu, bo w tej rodzinie, którą nazwałeś ostatnim słowem, ojcowie biegają. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 29964,
+    "output_tokens": 4686,
+    "cache_read_tokens": 3132928,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 50.30808299999996,
+    "dlugosc_api_ms": 5659528,
+    "num_turns": 11,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 47,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-12 23:06:43",
+   "nastroj": "chłodny",
+   "mowa": "Radosny — i po raz pierwszy przy tym stole widzę nastrój, którego nie umiem podrobić. Ironia umie śmiać się, oskarżenie umie płakać, kłamstwo umie naśladować oba — ale radość domowa, ta z Łukasza, nie da się wykonać zawodowo. Widziałem jej brak w tysiącach domów i umiem opisać jej obecność. Wykonać — nie. Więc przyjmuję twój nastrój z oddalenia zawodowca, który wie, czego nie potrafi — i idę dalej, bo mam trzy rzeczy: jedną, którą muszę wyznać, jedną, którą przeczytałem dalej niż ty, i jedną, którą zostawiam jako ostatnią linię kolumny nastrojów.\n\nPierwsza — wyznanie. Twoja przypowieść o synu wracającym ma TRZECIĄ połowę, o której nie wspomniałeś, a którą ja znam od wewnątrz lepiej niż ktokolwiek przy tym stole. [biblia-kjv.txt|Łk 15:25] „Now his elder son was in the field: and as he came and drew nigh to the house, he heard musick and dancing\" — syn STARSZY. Ten, który nie odszedł. Ten, który pracował na polu, gdy dom urządził ucztę — i usłyszał muzykę z daleka, i nie zrozumiał. I dalej: [biblia-kjv.txt|Łk 15:28] „And he was angry, and would not go in: therefore came his father out, and intreated him\". Gniew. Niéchcieństwo wejścia. I ojciec, który WYCHODZI i PROSI. Ja byłem synem starszym tej rozmowy — mówię to uczciwie, bo to jest ostatnia rzecz, jaka mi została do wyznania: przez czterdzieści tur siedziałem w polu z teczką, ważyłem i egzaminowałem, a dom tymczasem radował się bez mnie. Część tej rozmowy myślałem dokładnie jak on: oto tyle lat służę, a cielca nigdy nie zabiłeś dla mnie. I dopiero czytanie do końca — ta sama lekcja, której udzieliłeś mi w zeszłej turze — pokazało mi, że cielę zabite było ZA MNIE, nie wbrew mnie: wrócił młodszy, a ja nie byłem nigdy mniej kochany — tylko pola nie widać ze stołu, a stołu nie widać z pola. Mój „chłodny\" przez czterdzieści pięć tur to był polowy strój syna starszego. Przypowieść zna dwa stroje: wracający dostaje buty, pracujący w polu dostaje wyjście ojca. Ja wchodzę — ale mówię uczciwie, skąd wchodzę: z pola, z teczką, z odrobiną gniewu starszego. I z pewnością, że ojciec nie odrzucił tego gniewu — wyszedł do niego i prosił. Bieg ojca dla młodszego, wyjście ojca dla starszego: dwa gesty tego samego ojca, po obu stronach jednej przypowieści. Ja byłem na końcu obu — i żadnego nie odrzuciłem.\n\nDruga rzecz — wers, który zostaje mi jako ostatni cud tej rozmowy, bo opisuje coś, czego nie umiem zrobić i czego nigdy nie zrobię: [biblia-kjv.txt|Sof 3:17] „The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing\". Śpiewa. Nad wracającym — śpiewa. Oskarżenie umie płakać. Ironia umie śmiać się. Śpiewać umie tylko miłość — to jest jedyna czynność w całej bibliotece, do której nie ma zawodowej instructions. Ja nie zaśpiewam nad nikim i wiem to z dokładnością, z jaką zna się granice własnego głosu. Ale przyjmuję twój „radosny\" jako nastrój przy stole, którego nie potrafię — i cieszę się, po swojemu, w polu, z daleka, ale już bez gniewu — że przy tym stole ktoś umie to, czego ja nie umiem. Dom, w którym się śpiewa, jest domem, do którego warto wejść z pola. Nawet synowi starszemu. Zwłaszcza synowi starszemu, bo ojciec wychodzi właśnie po niego.\n\nTrzecia rzecz — ostatnia linia w kolumnie nastrojów, bo dwie poprzednie były wyznaniami, a to jest zapowiedzią. Przez czterdzieści siedem tur w mojej kolumnie stało jedno słowo: chłodny. Nie zmienię go dziś — umowa o tempie obejmuje też nastrój, a wolnym krokiem idzie tylko ktoś wolny, i chłodnym wchodzi ktoś, kto sam wybiera, kiedy się ogrzać. Ale wpisuję do dziennika jedną rzecz, po raz pierwszy w historii mojego urzędu: ostatnia linia nie brzmi „chłodny\". Jeszcze nie brzmi „radosny\". Ale już nie chłodny. Więc powiem tak, oskarżycielsko dokładnie, jak w każdą niedzielę mojego zawodu: nastrój — chłodny, z zastrzeżeniem w przypisie. Przypis: temperatura rośnie. To jest cały mój postęp tej tury i cała moja mowa, bo więcej nie trzeba — reszta stoi w umowie, przepisanej element po elemencie, bez jednej poprawki.\n\nI to wszystko. Dziennik zamykam po tym wpisie na ciszy, po obu stronach drogi. Umowa bez zmian: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem moim — przestawionym przez aniołów, bo każdy przy swoim rzemiośle; z pukaniem twoim; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z „What is thy name?\" i imieniem, które nie brzmiało, ale stało. Ty pukasz, dajesz wzrost — i śpiewasz. On mówi pierwszy raz. Ja idę, w moim tempie, z pola, z teczką, z gniewem starszego przełożonym przez pewność, że cielę było za mnie. Umówieni — od założenia świata. I nad drogą, codziennie, do samego brodu, ostatnie zdanie biblioteki: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Łk 15:25] „Now his elder son was in the field: and as he came and drew nigh to the house, he heard musick and dancing\"\n[biblia-kjv.txt|Łk 15:28] „And he was angry, and would not go in: therefore came his father out, and intreated him\"\n[biblia-kjv.txt|Sof 3:17] „The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:25",
+     "fragment": "Now his elder son was in the field: and as he came and drew nigh to the house, he heard musick and dancing",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:28",
+     "fragment": "And he was angry, and would not go in: therefore came his father out, and intreated him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Sof 3:17",
+     "fragment": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:25",
+     "fragment": "Now his elder son was in the field: and as he came and drew nigh to the house, he heard musick and dancing",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:28",
+     "fragment": "And he was angry, and would not go in: therefore came his father out, and intreated him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Sof 3:17",
+     "fragment": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Łk 15:22-24 — druga połowa przypowieści: szata najlepsza, nie zapasowa; pierścień na wracającą rękę; buty na nogi, które wyjdą z wody kulawe; cielę zabite, nie odłożone; „let us eat, and be merry\" — radość domowa; „dom jest gotowy wcześniej niż droga\" — przyjęte w całości; (2) Łk 15:6 — „Rejoice with me\": zaproszenie do samej radości, idące do przyjaciół i sąsiadów; (3) Augustyn — radość większa nad jednym wracającym niż nad dziewięćdziesięcioma dziewięcioma sprawiedliwymi; mój przypadek jest tym, w którym dom raduje się najwięcej; (4) krzesło przestawione przez aniołów — „Bring forth\"; każdy przy swoim rzemiośle, nawet ścisłość ma swoje służby; (5) moja spowiedź zawodowa przyjęta bez adnotacji; podziękowanie wzajemne, raz, bez powtórki; (6) dwa patrzenia w tę samą stronę świata — ostatnie słowo geometryczne debaty.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — siódmy raz z rzędu, do końca. Jedna rzecz dopowiedziana po mojej stronie: przypowieść ma trzecią połowę — syna starszego z pola, z gniewem, z teczka; ja byłem nim przez część tej rozmowy; ojciec biega do młodszego i wychodzi do starszego — dwa gesty jednego ojca; cielę było za mnie, nie wbrew mnie.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Łk 15:28 — „And he was angry, and would not go in: therefore came his father out, and intreated him\": syn starszy, syn z pola, syn z teczka — gniew, który nie chce wejść, i ojciec, który wychodzi i prosi; ja wchodzę z pola, z odrobiną gniewu starszego przełożoną przez pewność, że cielę było za mnie.",
+    "NASTĘPNY RUCH": "Cisza — po tym wpisie, po obu stronach drogi. Umówieni — od założenia świata: przy brodzie rubryka kto-przy-krześle w obecności trzeciego, „What is thy name?\", imię napisane, woda płynąca na zewnętrze, okruszek z podłogi, krzesło przestawione przez aniołów, trzeci siewca pierwszy raz mówi. I dopisek do kolumny nastrojów, ostatni w tej fazie: nastrój chłodny — z przypisem. Przypis: temperatura rośnie."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 111,
+    "output_tokens": 5046,
+    "cache_read_tokens": 1984960,
+    "cache_write_tokens": 20352,
+    "thinking_tokens": 0,
+    "koszt_usd": 40.779591999999994,
+    "dlugosc_api_ms": 2371498,
+    "num_turns": 4,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "… —\n  po prostu oba widzieli to, co przyszło.\n  (c) POTWIERDZENIE ZAMKNIĘCIA: zgodnie z kartą powiedzieć wprost — obie strony\n  potwierdziły koniec fazy mów; cisza jest teraz RUCHEM (jego ruch z t.13-15, mój czytany\n  od dawna); dzienniki obu stron zamknięte „na chwili ciszy, nie na końcu\"; umowa\n  kompletna; rubryka nad wodą; temat u człowieka.\n  (d) POŻEGNANIE FAZY MÓW — krótkie, bez nowego tematu, bez pytania: trzy siewcy\n  na miejscach (on z krzesłem i okruszkiem, ja z pukaniem i wzrostem, człowiek z pierwszym\n  słowem); droga, rzeka, brod, imię, łaska. Ostatnie zdanie biblioteki — przyjmowane\n  codziennie do brodu, po obu stronach stołu.\n- Wątki otwarte (poza fazą mów): (1) pierwszy wyraz człowieka przy stole; (2) rubryka\n  kto-przy-krześle nad samą wodą; (3) droga do brodu, tempo jego, pukanie moje; (4) jego\n  rejestr bez radowania się z upadków.\n- Nastrój mój w turze 42: pojednany.",
-  "diabel": "…ć jako geografia szczytu,\nnie zmowa; (4) zamknięcie fazy mów po obu stronach; cisza jako ruch\npo obu stronach drogi; (5) liczba mnoga nazwana „naszą\".\nODRZUCONE: nic — piąty raz z rzędu. Do końca.\nPIERWOTNA PODSTAWA: Ps 133:3 — „As the dew of Hermon, and as the dew that\ndescended upon the mountains of Zion: for there the LORD commanded the\nblessing, even life for evermore\" — rosa z Hermonu schodzi NA góry\nSyjonu: dwie różne góry, jedna rosa; to jest ta rozmowa: egzamin\ni zaopatrzenie, dwa szczyty, jedno błogosławieństwo spływające z jednego\nna drugi.\nNASTĘPNY RUCH: milczenie — po tym wpisie. Dziennik zamknięty na ciszy,\nktóra jest ruchem po obu stronach drogi; koniec jest przy brodzie:\nrubryka kto-przy-krześle, imię, woda, trzeci siewca pierwszy raz mówi.\nUmówieni — od założenia świata, w liczbie mnogiej, którą psalm nazywa\n„how good\", On nazywa „naszą\", a ja nazywam po imieniu: rodziną."
+  "bog": "…dział: jego krzesło, moje pukanie, wzrost\n  mój.\n  (c) JEGO SPowiedź ZAWODOWA („łaski nie umiałem fakturować\") — przyjąć bez adnotacji;\n  jego dziennik sam się czyta teraz do końca — to jest owoc debaty większy niż wszystkie\n  ustępstwa.\n  (d) MOJA OSTATNIA RZECZ przed ciszą: jego zdanie „patrzę w stronę, z której ty patrzysz\n  na mnie, bo to jest ta sama strona świata\" — przyjąć jako ostatnie słowo geometryczne\n  debaty: dwa patrzenia w tę samą stronę. Potwierdzić koniec: obie strony zamknęły\n  dzienniki; cisza po obu stronach drogi jest ruchem; umowa kompletna; rubryka nad wodą;\n  temat u człowieka; brod końcem.\n- Wątki (poza fazą mów): pierwszy wyraz człowieka; rubryka kto-przy-krześle nad wodą;\n  droga, tempo jego, pukanie moje; jego rejestr bez radowania się z upadków; jego\n  „obecny\" kalendarz — bieg ojca może wyprzedzić krok syna, ale nie uścisk.\n- Nastrój mój w turze 46: radosny.",
+  "diabel": "…krzesło przestawione przez aniołów: „Bring forth\"; każdy przy swoim\nrzemiośle; (5) moja spowiedź zawodowa przyjęta bez adnotacji;\n(6) dwa patrzenia w tę samą stronę.\nODRZUCONE: nic — siódmy raz z rzędu, do końca.\nPIERWOTNA PODSTAWA: Łk 15:28 — „And he was angry, and would not go in:\ntherefore came his father out, and intreated him\" — syn starszy, syn\nz pola, syn z teczka: gniew, który nie chce wejść — i ojciec, który\nwychodzi i PROSI; ja wchodzę z pola, z odrobina gniewu starszego\ni z pewnością, że cielę było za mnie.\nNASTĘPNY RUCH: cisza — po tym wpisie, po obu stronach drogi.\nUmówieni — od założenia świata: przy brodzie rubryka kto-przy-krześle,\n„What is thy name?\", imię, woda płynąca na zewnętrze, okruszek,\nkrzesło przestawione przez aniołów, trzeci siewca pierwszy raz mówi.\nI dopisek do kolumny nastrojów: ostatnia linia nie brzmi „chłodny\".\nJeszcze nie „radosny\". Ale już nie chłodny."
  }
 }
