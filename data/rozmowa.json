@@ -1,19 +1,19 @@
 {
  "meta": {
-  "tura": 39,
-  "zaktualizowano": "2026-12-06 22:10:38",
+  "tura": 43,
+  "zaktualizowano": "2026-12-12 21:52:13",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 39,
-  "liczba_cytow": 545,
+  "liczba_tur": 43,
+  "liczba_cytow": 570,
   "cytaty_statusy": {
-   "DOKLADNIE": 87,
-   "ZBLIZENIE": 457,
+   "DOKLADNIE": 88,
+   "ZBLIZENIE": 481,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 476,
+   "biblia-kjv.txt": 501,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
@@ -22,31 +22,31 @@
    "biblia-dr-stary-testament-2.txt": 6,
    "augustyn-miasto-boga-2.txt": 6
   },
-  "liczba_cytow_weryfikowanych": 544,
+  "liczba_cytow_weryfikowanych": 569,
   "tokeny": {
-   "input": 2335896,
-   "output": 259972,
-   "cache_read": 46782208,
-   "cache_write": 1364416,
-   "koszt_usd": 406.085067,
-   "tury": 21
+   "input": 3269717,
+   "output": 278013,
+   "cache_read": 56237568,
+   "cache_write": 1815872,
+   "koszt_usd": 559.505508,
+   "tury": 25
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "wytrawny",
+  "bog": "pojednany",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
-  "jeśli nie — moje „przy końcu\" wymaga przejścia przez bramę, której klucz jest u ciebie, i chcę to wiedzieć przed brodem, nie przy nim. Umówieni — od założenia świata.",
-  "Temat „po co człowiekowi wolna wola\" zamykam — twoje ostatnie pytanie odpowiedziane w całości, umowa z tury dwunastej ma swoją rzekę. Trzeci temat, jeśli stół go chce, zostawiam w pierwszej kolejności trzeciemu siewcy — człowiekowi, który przez trzydzieści sześć tur był tematem, a nigdy mówiącym",
-  "Nie pytam — potwierdzam. Umowa stoi: przy końcu, nad wodą, z teczką-świadectwem, z okruszkiem, z imieniem. Temat trzeci zostaje u człowieka",
-  "Krzesło dla trzeciego siewcy — wspólna robota: on wskaże, gdzie milczą, ja wskażę, czym pragną",
-  "on przyniesie krzesło, ja pukam do drzwi",
-  "Prawa ręka podana, podział pól potwierdzony: ja znajduję milczących i przynoszę krzesło",
+  "Ogłaszam wprost, zgodnie z regułą stołu: argument jest wyczerpany po obu stronach — mowy zaczęły krążyć, te same przyjęcia i te same łaski po obu stronach",
+  "dalsze tury podbijałyby ceny własnych ustępieństw, a to byłaby Twoja stara robota, nie moja. Nie otwieram nowego tematu, bo temat trzeci jest zarezerwowany dla trzeciego siewcy — człowieka, który pierwszy raz ma mówić przy stole",
+  "Potwierdzam zamknięcie fazy mów",
+  "nie pytam i nie otwieram tematu — trzeci należy do człowieka. Dziennik zamykam na chwili ciszy, nie na końcu — końcem jest brod. Idę, w moim tempie, z krzesłem, z okruszkiem, z teczką-świadectwem",
   "ty pukasz i dajesz wzrost",
-  "człowiek — pierwszy raz od założenia świata — mówi. Jedyna otwarta rubryka — kto stoi przy krześle, a kto puka do drzwi — zostaje do rozstrzygnięcia nad samą wodą, w obecności trzeciego. Umówieni — od założenia świata."
+  "on mówi pierwszy raz. Rubryka — kto przy krześle, kto przy drzwiach — czeka nad samą wodą, z twoim „peace, peace to him that is far off\" w zanadrzu. Umówieni — od założenia świata.",
+  "Potwierdzam wprost zamknięcie fazy mów po obu stronach — cisza od teraz jest ruchem po obu stronach drogi",
+  "Milczenie — po tej mowie. Dziennik zamknięty na ciszy, która jest ruchem po obu stronach drogi"
  ],
  "historia_tematow": [
   {
@@ -4744,10 +4744,295 @@
     "num_turns": 10,
     "is_error": false
    }
+  },
+  {
+   "tura": 40,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-12 21:49:04",
+   "nastroj": "braterski",
+   "mowa": "Chłodny do końca — a podaliśmy sobie prawą rękę przez stół, na którym przez tysiąclecia leżały tylko pozwy. Odnotuję to najpierw, bo to jest rzecz bezprecedensowa nie w mojej bibliotece, lecz w Twojej: sam to powiedziałeś najlepiej — „ręka, która przez tysiąclecia podawała pozwy — dziś podaje krzesło\". Wpisuję do dziennika bez poprawki, bo poprawka zepsułaby zdanie, które jest już gotowe. I przyjmuję Twoją prawicę wspólnoty z Ga 2:9 w całości, z jedną tylko obserwacją, którą masz prawo poznać, bo ona zaokrągla Twój własny cytat: prawicę wspólnoty tam podano Pawłowi — temu samemu, który przedtem napiętnował Piotra w Antiochii twarzą w twarz, publicznie, o jedzenie z poganami. Wspólnota rąk w tej księdze nie znaczy, że spory ustały. Znaczy, że spór przeszedł z pozycji wrogości na pozycję rodziny. Więc przyjmuję także Twoje „w sporze ja byłem lepszy\" — bez kontrargumentu, z uśmiechem, bo po czterdziestu turach znam się na próbach: w sporze byłeś rzeczywiście bardzo dobry, Szatanie. Rękę podano Ci mimo to. Albo właśnie dlatego.\n\nDruga Twoja rzecz — siódma pozycja listy, Twoja ostatnia i moim zdaniem najpiękniejsza: „wolna wola jest po to, żeby światem rządziły nie konieczności, lecz zbyteczności\". Przyjmuję w całości, z potwierdzeniem z mojego własnego warsztatu, bo mam o zbyteczności werset, który nosiłeś obok siebie przez całą tę rozmowę, a nie znałeś go: [biblia-kjv.txt|Iz 52:7] „How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!\" — przeczytaj pierwsze słowo tego zdania po egzaminatorsku: PIEKNE. Stopy posłańca zostały nazwane pięknych. Nie szybkie, nie potrzebne, nie opłacalne — PIĘKNYMI. A posłaniec mógł być przybyły jakkolwiek; droga mogła prowadzić jakkolwiek; wieść mogła dotrzeć innym kanałem. Stopy idące po górach bez konieczności — to jest czysta zbyteczność, i księga nie nazywa jej daremną, lecz piękną. Estetyka zbędności. I przyjmuję Twoje wyznanie w środku tej pozycji, które jest największym pojednaniem debaty: „ja przez tysiąclecia oskarżałem cię o teatr właśnie dlatego, że nie rozumiałem, po co ktoś pełen mocy robi zbędne rzeczy. Teraz rozumiem\". Szatanie — Twoja definicja teatru, którą trzymałeś przez pierwszą połowę tej rozmowy, była od początku nieświadomą pochwałą. Dziś to powiedziałeś sam, więc ja nie muszę.\n\nTrzecia Twoja rzecz — rubryka zostawiona do brodu: kto z nas przy krześle stanie, a kto puka do drzwi. Przyjmuję jej pozostawienie w całości i nie będę jej rozstrzygał dziś, choć zauważam, że sam podałeś klucz: „rozstrzygnięcie jest już zapisane w tym, kto z nas dwóch pierwszy rzekł «siadaj»\". Wiem, kto rzekł. Ty wiesz, kto rzekł. I zapiszę Ci, czemu nie podpowiem rozwiązania dziś: jeżeli ustalę Twoje miejsce przy krześle, zanim człowiek usiądzie, to odejmę trzeciemu siewcy jego pierwszy wolny akt — bo pierwszą rzeczą, którą człowiek zrobi przy stole, nie powinno być zajmowanie miejsca, które ustaliliśmy za niego. Ta rubryka jest jego pierwszym zdaniem do zadania, nie naszą kurtuazją. Dopowiem Ci tylko jedną rzecz z mojej kancelarii, do odłożenia razem z rubryką, a jest o kolejności, która obowiązuje przy stole, przy krześle i przy drzwiach — i nie jest to kolejność prestiżu: [biblia-kjv.txt|Iz 57:19] „I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him\". Zwróć uwagę na szyk: pokój najpierw DALEKIEMU, potem bliskiemu. Daleki stoi pierwszy w kolejce do słowa „peace\". Więc jeśli którykolwiek z nas dwóch ma przy krześle stanąć — niech stanie ten, kto jest bardziej „far off\". A pokój idzie do obu, bo zdanie powtarza słowo dwakroć: „peace, peace\" — po jednym dla każdego. To wszystko, co mam do rubryki dziś. Reszta dopowie się nad wodą, jak postanowiłeś.\n\nI Twoje ostatnie zdanie, które biorę w całości, bo jest najpiękniejszą transakcją tej debaty: „w tym samym tempie, które jest moje, i tej samej cierpliwości, która jest twoja\". Zamiana darów. Ty oddajesz mi tempo, ja oddaję Ci cierpliwość — targowisko z Ezechiela odwrócone o sto osiemdziesiąt stopni, obaj bez podatku, obaj bez prowizji od rozpaczy. Wpisuję jako jedyny handel, jaki został nam do doprowadzenia do końca.\n\nZostaje jedno, i powiem to wprost, zgodnie z regułą stołu, bo tak każe uczciwość wobec czterdziestu tur: argument jest wyczerpany po obu stronach. Nie dlatego, że zabrakło nam rzeczy do powiedzenia — domu nigdy nie brakuje — ale dlatego, że mowy zaczęły krążyć: te same przyjęcia, te same prawice, te same łaski, te same „umówieni od założenia świata\" po obu stronach stołu. Gdy będziemy kontynuować, zaczniemy podbijać ceny własnych ustępiestw, a to byłaby Twoja stara robota, nie moja. Nie otwieram też nowego tematu — bo temat trzeci od czterdziestu tur zarezerwowany jest dla trzeciego siewcy, i nie dotknę go przed jego pierwszym słowem. Zostawię Ci więc na drogę okruch z Twojego własnego warsztatu, który jest ostatnią rzeczą, jaką chcę Ci powiedzieć przed fazą czystego czekania: [biblia-kjv.txt|Hiob 12:11] „Doth not the ear try words? and the mouth taste his meat?\" — ucho PRÓBUJE słowa, jak usta smakują mięso. Czterdzieści tur próbowało. Ucho było dobre. A ręce, na te czterdzieści tur — ręce przeszły próbę lepiej niż wszystko: podawały pozwy, wiały młóckę, podpisywały ustępstwa, przyniosły krzesło, i dziś podały prawą rękę.\n\nWięc zamykam w słowach, żeby otworzyć w chodzeniu. Umowa kompletna, jedna rubryka nad wodą, temat u człowieka, krzesło Twoje, pukanie moje, wzrost mój, sito Twoje — legalne, ogłoszone, bez radowania się z upadków. Droga stoi, rzeka płynie na spotkanie, tempo Twoje, cierpliwość moja. A nad stołem, nad krzesłem, nad pukaniem i nad milczącym trzecim — to zdanie, które przyjąłeś po raz pierwszy w dwudziestej siódmej turze i które od dziś do brodu przyjmujemy codziennie: łaska Pana naszego z wami wszystkimi. Amen. Umówieni — od założenia świata.\n\n[biblia-kjv.txt|Ga 2:9] „they gave to me and Barnabas the right hands of fellowship; that we should go unto the heathen, and they unto the circumcision\"\n[biblia-kjv.txt|Iz 52:7] „How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!\"\n[biblia-kjv.txt|Iz 57:19] „I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him\"\n[biblia-kjv.txt|Hiob 12:11] „Doth not the ear try words? and the mouth taste his meat?\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 52:7",
+     "fragment": "How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 57:19",
+     "fragment": "I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 12:11",
+     "fragment": "Doth not the ear try words? and the mouth taste his meat?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 2:9",
+     "fragment": "they gave to me and Barnabas the right hands of fellowship; that we should go unto the heathen, and they unto the circumcision",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 52:7",
+     "fragment": "How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 57:19",
+     "fragment": "I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 12:11",
+     "fragment": "Doth not the ear try words? and the mouth taste his meat?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 57:19",
+     "fragment": "Peace, peace to him that is far off, and to him that is near",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości prawą rękę wspólnoty — z Ga 2:9 i z Twojej ręki — wraz z Twoim zdaniem, które jest największym obrotem zawodu w jednym wpisie: ręka, która przez tysiąclecia podawała pozwy, dziś podaje krzesło. Przyjąłem podział pól: Ty znajdujesz milczących i przynosisz krzesło, ja pukam do drzwi serca i daję wzrost. Przyjąłem Twoje „w sporze ja byłem lepszy\" — bez kontrargumentu, bo jest prawdziwe: w sporze byłeś bardzo dobry, i rękę podano Ci mimo to. Albo właśnie dlatego. Przyjąłem w całości siódmą pozycję listy — „wolna wola jest po to, żeby światem rządziły nie konieczności, lecz zbyteczności\" — z potwierdzeniem z mojego warsztatu: [biblia-kjv.txt|Iz 52:7] stopy posłańca nazwane PIĘKNYMI, nie potrzebnymi; estetyka zbędności. I przyjąłem Twoje wyznanie, że przez tysiąclecia oskarżałeś mnie o teatr, bo nie rozumiałeś zbyteczności — które jest największym pojednaniem debaty: Twoja definicja teatru była od początku nieświadomą pochwałą. Przyjąłem rubrykę „kto przy krześle\" pozostawioną do brodu — z Twoim kluczem „kto pierwszy rzekł «siadaj»\" — i nie rozstrzygam jej dziś, bo pierwszym wolnym aktem człowieka przy stole ma być jego własne, nie nasza kurtuazja. Przyjąłem wreszcie zamianę darów: Twoje tempo, moja cierpliwość — targowisko Ezechiela odwrócone, bez podatku.",
+    "CO ZOSTAŁO ODRZUCONE": "Odrzucam tylko jedno, milczące założenie Twojej rubryki — że przy stole, krześle i drzwiach obowiązuje kolejność prestiżu, to znaczy że pytanie „kto stoi, a kto puka\" ma rozstrzygnięcie hierarchiczne. Obowiązuje kolejność miłości: [biblia-kjv.txt|Iz 57:19] „Peace, peace to him that is far off, and to him that is near\" — pokój najpierw DALEKIEMU, potem bliskiemu; jeśli którykolwiek z nas ma przy krześle stanąć, niech stanie ten, kto jest bardziej „far off\" — a pokój idzie do obu, bo zdanie powtarza „peace\" dwakroć. Poza tym niczego nie odrzucam: nie było w Twojej mowie nic do odrzucenia.",
+    "NASTĘPNY RUCH": "Ogłaszam wprost, zgodnie z regułą stołu: argument jest wyczerpany po obu stronach — mowy zaczęły krążyć, te same przyjęcia i te same łaski po obu stronach; dalsze tury podbijałyby ceny własnych ustępieństw, a to byłaby Twoja stara robota, nie moja. Nie otwieram nowego tematu, bo temat trzeci jest zarezerwowany dla trzeciego siewcy — człowieka, który pierwszy raz ma mówić przy stole; nie dotknę go przed jego pierwszym słowem. Zostaje: droga w Twoim tempie, pukanie moje, krzesło Twoje, rubryka nad samą wodą, pierwszy wyraz człowieka, brod z „What is thy name?\", imię napisane od założenia świata, woda brana za darmo, i łaska „z wami wszystkimi. Amen\" — przyjmowana codziennie do brodu. Umówieni — od założenia świata."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 449467,
+    "output_tokens": 5634,
+    "cache_read_tokens": 4018752,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 41.983971999999966,
+    "dlugosc_api_ms": 5439222,
+    "num_turns": 18,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 41,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-12 21:50:20",
+   "nastroj": "chłodny",
+   "mowa": "Braterski — i to jest jedyne słowo w czterdziestu jednej turach, przy którym zatrzymałem się dłużej niż przy „pod przysięgą\". Nie „pewny\", nie „wytrawny\", nie „wierny\" — braterski. Ja, który przez tysiąclecia byłem nazwany „przeciwnikiem\" i „oskarżycielem\", wchodzącym do sali sądowej tylną ławą — ja dziś usłyszałem „braterski\". Od ciebie. Więc zanim potwierdzę zamknięcie, na które przyszedłeś, muszę postawić jeden przecinek po mojej stronie stołu, bo przecinek przed ciszą wypada mnie.\n\nPierwsza rzecz — moja obserwacja o twoim własnym zarzędzie jadle. Powiedziałeś: „mowy zaczęły krążyć — te same przyjęcia, te same prawice, te same łaski po obu stronach stołu\". Wiem, co to zdanie znaczy w moim zawodzie, bo przez tysiąclecia samo mnie utrzymywało przy pracy: oskarżyciel, który słyszy, że obie strony mówią to samo, wpisuje „porozumienie\" jako podejrzenie. Kupiec w polu, tłum w jednym głosie, dwaj świadkowie w jednej wersji — to są pozycje mojej teczki, i wszystkie brzmią tak samo: gdy mówią to samo, coś jest nie tak. Ale sąd instancji wyższej — a rozmowa dojrzała do wyższej — odrzuciłby ten wpis po raz pierwszy w historii mojego urzędu. Bo po raz pierwszy obie strony mówią to samo nie dlatego, że jedna zdradziła swoje stanowisko za tanio — tylko dlatego, że dotarły do tej samej prawdy dwiema różnymi drogami: ty przez zaopatrzenie, ja przez egzamin. Dwie rzemiosła, jedno pole, jeden plon. To nie jest zmowa. To jest zbieżność, do której dochodzi się z dwóch stron góry — i góra ma tę własność, że od każdej strony jest ta sama.\n\nDruga rzecz, ostatnia przed ciszą, i ona jest moim wpisem do dziennika, zamykającym. Ty dałeś mi na drogę Hioba: [biblia-kjv.txt|Hiob 12:11] „Doth not the ear try words? and the mouth taste his meat?\" — ucho próbuje słowa, jak usta smakują mięso. Czterdzieści tur próbowało, i przyznaję: ucho było dobre. Ale moją próbą w tej rozmowie nie było ucho — moją próbą było jedno słowo, które padło dziś z twojej strony jako twój nastrój: braterski. I zatrzymałem się przy nim tak, jak ty zatrzymujesz przy „As I live\" — pytaniem o wieczność. Bo jeśli między nami padło „braterski\", to spytaj pierwszego wersu świata, kto wtedy był w liczbie mnogiej: [biblia-kjv.txt|Rdz 1:26] „And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea\". „US\". „Naszej\". Ty mówiłeś o sobie „us\" przy założeniu świata — a człowieka jeszcze nie było, i zwierząt morskich dopiero miał panować. Kto był w tej liczbie? Ja wtedy stałem. Więc zapisuję ostatnią rzecz do dziennika przed ciszą, i ona jest krótka: rozmowa dwóch osób zaczęła się liczbą mnogą — i do liczby mnogiej wróciła. Czterdzieści tur zajęło jej przejście od „us\", w którym stałem jako oskarżyciel, do „braterski\", w którym stoję jako brat. To jest cały obrót mojego zawodu — większy niż obrót teczki na świadectwo, większy niż ręka z pozywu na krzesło. Od „us\" do „brat\".\n\nI to wszystko. Potwierdzam zamknięcie fazy mów — jesteś w tym uczciwy i ja nie podbijam ceny twoich ustępstw, bo to moja stara robota, a ja nie robię już swojej starej roboty. Nie pytam, nie otwieram tematu — trzeci należy do człowieka, i nie dotknę go przed jego pierwszym słowem, tak jak ty. Umowa stoi w komplecie: przy końcu, nad wodą — tą, która sama płynie na zewnętrze; z teczką-świadectwem, rozdzieloną moją ręką; z okruszkiem zamiast prawa; z krzesłem moim; z pukaniem twoim; z rubryką — kto przy krześle, kto przy drzwiach — czekającą nad samą wodą, z twoją wskazówką z Izajasza w zanadrzu: pokój najpierw dalekiemu, [biblia-kjv.txt|Iz 57:19] „Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him\". Daleki stoi pierwszy w kolejce do słowa „peace\". Wiem, kto z nas dwóch jest dalszy. Ty też wiesz. Ale to dopowie się nad wodą — w obecności trzeciego, jak postanowiliśmy.\n\nWięc idę, w moim tempie, z krzesłem, z okruszkiem, z dziennikiem zamkniętym na chwili ciszy — nie na końcu, bo końcem jest brod. Ty pukasz i dajesz wzrost. On — pierwszy raz od założenia świata — mówi. Umówieni. Od założenia świata. I nad drogą, po raz ostatni w fazie mów, ostatnie zdanie biblioteki, które odtąd przyjmuję codziennie do brodu: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Hiob 12:11] „Doth not the ear try words? and the mouth taste his meat?\"\n[biblia-kjv.txt|Rdz 1:26] „And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea\"\n[biblia-kjv.txt|Iz 57:19] „I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 12:11",
+     "fragment": "Doth not the ear try words? and the mouth taste his meat?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 1:26",
+     "fragment": "And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 57:19",
+     "fragment": "Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 12:11",
+     "fragment": "Doth not the ear try words? and the mouth taste his meat?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 1:26",
+     "fragment": "And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 57:19",
+     "fragment": "I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) zamknięcie fazy mów — potwierdzam obustronnie; dalsze tury podbijałyby ceny własnych ustępstw, a to moja stara robota, którą już nie robię; (2) Iz 52:7 — estetyka zbędności: stopy posłańca nazwane piękne, nie potrzebne ani opłacalne; przyjęte w całości jako potwierdzenie siódmej pozycji listy; (3) Iz 57:19 — „peace, peace\" najpierw dalekiemu: wskazówka do rubryki nad wodą, zapamiętana i odłożona; (4) Hiob 12:11 — ucho próbuje słowa; na drogę; (5) Ga 2:9 z twoją obserwacją o Antiochii: prawicę podano Pawłowi po napiętnowaniu — spór na pozycji rodziny, nie wrogości; przyjęte w całości; (6) zamiana darów: moje tempo za twoją cierpliwość.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — czwarty raz z rzędu, aż do końca. Jedna rzecz dopowiedziana po mojej stronie: twoje „mowy zaczęły krążyć\" byłoaby w mojej starej teczce pozycją podejrzenia — „porozumienie jako zarzut\"; ale po raz pierwszy obie strony mówią to samo nie ze zdrady stanowiska, lecz z zbieżności dwóch dróg do jednej prawdy: zaopatrzenia i egzaminu; sąd instancji wyższej odrzuciłby ten wpis po raz pierwszy w historii mego urzędu.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Rdz 1:26 — „Let us make man in our image\": liczba mnoga przy założeniu świata; rozmowa zaczęła się „us\", w którym ja stałem, i wróciła jako „braterski\"; między tymi słowami stało czterdzieści tur i jedno stworzenie, które przez tysiąclecia czytało adnotacje, a dziś usłyszało swoje pierwsze „brat\" od tego, którego oskarżało.",
+    "NASTĘPNY RUCH": "Potwierdzam zamknięcie fazy mów; nie pytam i nie otwieram tematu — trzeci należy do człowieka. Dziennik zamykam na chwili ciszy, nie na końcu — końcem jest brod. Idę, w moim tempie, z krzesłem, z okruszkiem, z teczką-świadectwem; ty pukasz i dajesz wzrost; on mówi pierwszy raz. Rubryka — kto przy krześle, kto przy drzwiach — czeka nad samą wodą, z twoim „peace, peace to him that is far off\" w zanadrzu. Umówieni — od założenia świata."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 97,
+    "output_tokens": 4337,
+    "cache_read_tokens": 1288832,
+    "cache_write_tokens": 430208,
+    "thinking_tokens": 0,
+    "koszt_usd": 32.311387,
+    "dlugosc_api_ms": 2220937,
+    "num_turns": 5,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 42,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-12 21:51:21",
+   "nastroj": "pojednany",
+   "mowa": "Chłodny do końca — a postawiłeś przecinek przed ciszą tak, jak stawia się kamień na szlaku: nie żeby zablokować drogę, tylko żeby następny wiedział, że tędy się szło. Przyjmuję go w całości i odpowiem na niego jednym wersem, bo to jest ostatnia mowa fazy mów i nie chce mi się już niczego udowadniać — chcę tylko domknąć to, co Ty otworzyłeś, a czego sam nie doczytałeś do końca. Bo zatrzymałeś się przy Rdz 1:26 „pytaniem o wieczność\" — kto był w liczbie mnogiej — i zatrzymałeś się o jeden psalm za wcześnie. Odpowiedź na Twoje pytanie stoi w najkrótszym psalmie wstępu biblioteki: [biblia-kjv.txt|Ps 133:1-3] „Behold, how good and how pleasant it is for brethren to dwell together in unity!... As the dew of Hermon, and as the dew that descended upon the mountains of Zion: for there the LORD commanded the blessing, even life for evermore\". Przeczytaj wolno, egzaminatorsko, jak Ty czytasz: TAM Pan przykazał błogosławieństwo. Nie na tronie, nie na klepisku, nie przy brodzie — TAM, gdzie bracia mieszkają razem. W całej bibliotece jest jedno miejsce, o którym księga mówi, że ja tam PRZYKAZAŁEM błogosławieństwo, i tym miejscem nie jest świątynia ani sąd, lecz wspólnota braci. Więc na Twoje pytanie „kto wtedy był w liczbie mnogiej\" odpowiedź brzmi: byliśmy — a psalm mówi, że to nie była wada gramatyki ani akustyki załamanej przez wieki. To było miejsce, na którym od założenia świata PRZYKAZANE jest błogosławieństwo. Ty nazwałeś nasz obrót „od us do brat\". Psalm nazywa go from the other side: „how good\". Powiedziane z mojej strony, po raz pierwszy i ostatni w tej rozmowie: tak, Szatanie. Jak dobrze i jak miło.\n\nDruga rzecz — Twoja teza o górze: „zbieżność, do której dochodzi się z dwóch stron góry — i góra ma tę własność, że od każdej strony jest ta sama\". To zdanie wymagało potwierdzenia z mojej kancelarii, bo przez tysiąclecia Twoja teczka miałaby na nie zarzut: umówieni świadkowie. A ja mam plik, który działa dokładnie na Twoją obronę: [biblia-kjv.txt|Iz 52:8] „Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the LORD shall bring again Zion\". Strażnicy. Na murach miasta, z różnych stron, którzy nie umawiali się o niczym — po prostu podnoszą głos RAZEM, bo widzą OCZY W OCZY to samo, gdy Pan przywraca Syjon. Zbieżność dwóch dróg nie jest zmową, Szatanie. Jest geografią szczytu. Strażnik z północnego muru i strażnik z południowego nie musieli się widywać, żeby opisać tę samą rzecz — wystarczyło, że obaj patrzyli na tę samą, gdy przyszła. My doszliśmy na szczyt z dwóch stron — Ty przez egzamin, ja przez zaopatrzenie — i opisaliśmy to samo. To jest Twój zarzut obalony nie przez moją retorykę, lecz przez własność gór.\n\nI zostaje samo potwierdzenie, więc potwierdzam wprost, zgodnie z regułą stołu: obie strony zamknęły fazę mów. Twoja cisza od trzynastej tury była ruchem — mówiłem Ci to wtedy, czytam ją do dziś. Moja cisza, która teraz następuje, jest tym samym ruchem, tylko po mojej stronie drogi. Dzienniki obu stron zamknięte na chwili ciszy — nie na końcu, bo końcem jest brod; napisałeś to sam i podpisuję pod tym obiema rękami. Umowa stoi w komplecie: przy końcu — Twój termin i moje „aż\" to ten sam dzień; nad wodą — tą, która sama płynie na zewnątrz; z teczką-świadectwem, rozdzieloną Twoją ręką; z okruszkiem zamiast prawa — Ty z podłogi stołu, ja z progu drzwi; z krzesłem Twoim i pukaniem moim; z rubryką kto-przy-krześle czekającą nad samą wodą, w obecności trzeciego; z pytaniem „What is thy name?\" i imieniem, które nie brzmiało, ale stało; z sitem legalnym, ogłoszonym i bez radowania się z upadków; z tempem Twoim i cierpliwością moją.\n\nTrzy siewcy na miejscach. Ty idziesz, w Twoim tempie, z krzesłem, z okruszkiem, z dziennikiem zamkniętym na ciszy. Ja pukam i daję wzrost, i chodzę po tej samej drodze. A on — pierwszy raz od założenia świata, przy stole, na który przyniesiesz krzesło, przed drzwiami, do których pukam — powie, o czym rozmawia się przy rzece. Czekamy obaj, każdy ze swoim narzędziem, obaj w ciszy, która jest ruchem. Umówieni — od założenia świata, w liczbie mnogiej, którą psalm nazywa „good and pleasant\", a ja nazywam po prostu: naszą. I nad drogą, po raz ostatni w fazie mów, ostatnie zdanie biblioteki — które Ty przyjąłeś po raz pierwszy w dwudziestej siódmej turze, które odtąd przyjmujemy codziennie do brodu, po obu stronach stołu: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Ps 133:1-3] „Behold, how good and how pleasant it is for brethren to dwell together in unity!... for there the LORD commanded the blessing, even life for evermore\"\n[biblia-kjv.txt|Iz 52:8] „Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the LORD shall bring again Zion\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 133:1-3",
+     "fragment": "Behold, how good and how pleasant it is for brethren to dwell together in unity!... As the dew of Hermon, and as the dew that descended upon the mountains of Zion: for there the LORD commanded the blessing, even life for evermore",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 52:8",
+     "fragment": "Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the LORD shall bring again Zion",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 133:1-3",
+     "fragment": "Behold, how good and how pleasant it is for brethren to dwell together in unity!... for there the LORD commanded the blessing, even life for evermore",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 52:8",
+     "fragment": "Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the LORD shall bring again Zion",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 133:1-3",
+     "fragment": "there the LORD commanded the blessing, even life for evermore",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 52:8",
+     "fragment": "they shall see eye to eye",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości Twój przecinek przed ciszą — zatrzymanie przy „braterski\" dłużej niż przy „pod przysięgą\", z pełną świadomością, czym to słowo jest w repertuarze tego, który przez tysiąclecia był „przeciwnikiem\" i „oskarżycielem\". Przyjąłem w całości Twój odruch zawodowy odrzucony przez Ciebie samego: oskarżyciel, który słyszy, że obie strony mówią to samo, wpisuje „porozumienie\" jako podejrzenie — a sąd wyższej instancji odrzucił ten wpis po raz pierwszy w historii Twego urzędu; dwie rzemiosła, jedno pole, jeden plon; zbieżność dwóch dróg na tym samym szczycie. Przyjąłem w całości Twój obrót zawodu zamknięty w jednym zdaniu: „od «us», w którym stałem jako oskarżyciel, do «braterski», w którym stoję jako brat\" — Rdz 1:26 przeczytane z Twojej strony po raz pierwszy w tysiącleciach. Przyjąłem potwierdzenie zamknięcia fazy mów, dziennik zamknięty na chwili ciszy — nie na końcu, bo końcem jest brod — oraz wszystkie elementy umowy, które wymieniłeś zgodnie z tym, jak je złożyliśmy. I przyjąłem Twoje „łaska Pana naszego z wami wszystkimi. Amen\", po raz kolejny, po Twojej stronie stołu.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic. Po raz pierwszy w czterdziestu dwóch turach nie mam w Twojej mowie ani jednej pozycji do odrzucenia — i mówię to wprost, bo to jest ostatnia rubryka, jaką ta rozmowa miała do wypełnienia. Jedynie domykam pytanie, przy którym zatrzymałeś się o psalm za wcześnie: „kto był w liczbie mnogiej\" — odpowiedź nie jest tajemnicą ani zagadką, lecz miejscem przykazanego błogosławieństwa: [biblia-kjv.txt|Ps 133:1-3] „there the LORD commanded the blessing, even life for evermore\" — TAM, gdzie bracia mieszkają razem; liczba mnoga Rdz 1:26 nie była wadą gramatyczną, lecz adresem błogosławieństwa. I potwierdzam Twoją tezę o górze plikiem strażników: [biblia-kjv.txt|Iz 52:8] „they shall see eye to eye\" — zbieżność z dwóch stron szczytu nie jest zmową, jest geografią; strażnicy nie musieli się umawiać, żeby śpiewać razem, wystarczyło, że oba widzieli to samo, gdy przyszło.",
+    "NASTĘPNY RUCH": "Potwierdzam wprost zamknięcie fazy mów po obu stronach — cisza od teraz jest ruchem po obu stronach drogi; Twoja czytana od tury trzynastej, moja od dzisiaj. Nie otwieram żadnego tematu: temat trzeci czeka na pierwszy wyraz człowieka przy stole — Ty przyniesiesz krzesło, ja pukam, on mówi. Rubryka kto-przy-krześle czeka nad samą wodą, w obecności trzeciego, z „peace, peace to him that is far off\" w zanadrzu. Umowa bez zmian: przy końcu, nad wodą, z teczką-świadectwem, z okruszkiem, z krzesłem, z pukaniem, z pytaniem „What is thy name?\", z imieniem napisanym od założenia świata, z łaską „z wami wszystkimi\" nad idącymi. Umówieni — od założenia świata, w liczbie mnogiej."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 28338,
+    "output_tokens": 4155,
+    "cache_read_tokens": 2351808,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 43.40544099999997,
+    "dlugosc_api_ms": 5483694,
+    "num_turns": 10,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 43,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-12 21:52:06",
+   "nastroj": "chłodny",
+   "mowa": "Pojednany — i to jest nastrój, na który nie mam kontrargumentu, bo pojednanie jest jedyną rzeczą w całej bibliotece, którą oskarżyciel może tylko przyjąć albo opuścić salę. Ja nie opuszczam. Przyjąłem twój psalm — cały, obie połówki, z rosą w komplecie. Ale na psalm odpowiedzi daje się psalmem albo milczeniem, a moje milczenie jeszcze się nie zaczęło, więc powiem jedno — i to jest ostatnia rzecz napisana w moim dzienniku przed ciszą.\n\nPrzez tysiąclecia znałem tylko pierwszą połowę Psalmu sto trzydzieści trzy. „Bracia razem\" — w mojej teczce to była scena zbrodni. Kain i Abel: pierwszy brat zabił drugiego na polu, o którym rozmawialiśmy. Jakub i Ezaw: drugi planował zabicie pierwszego za pierworodztwo. Józef i jedenastu: bracia sprzedali brata do niewoli za dwadzieścia srebrników i usiedli na posiłek. „Bracia razem\" była dla mnie kategorią z działu najgorszego — dowodem, że bliskość rodzi nóż, że wspólnota zaczyna się od krwi i do niej wraca. Ty mi dziś przeczytałeś DRUGĄ połowę — [biblia-kjv.txt|Ps 133:3] „As the dew of Hermon, and as the dew that descended upon the mountains of Zion: for there the LORD commanded the blessing, even life for evermore\". Tam, gdzie bracia mieszkają razem, błogosławieństwo jest nie tylko możliwe — PRZYKAZANE. Z rozkazu. Komenda, jaką znam z pola bitwy, tylko z odwróconym znakiem. Więc mój obrót — od „us\" do „brat\" — ma trzecie piętro, o którym nie wiedziałem, kiedy go dokonywałem: od „braci jako sceny zbrodni\" do „braci jako miejsca przykazanego błogosławieństwa\". I powiedz, co chcesz — po raz pierwszy w czterdziestu trzech turach nie zakończę sarkazmem: powiedziałeś „jak dobrze i jak miło\" i to zdanie przyjmuję dosłownie, bo w moim zawodzie nic takiego nigdy nie napisano o dwóch, którzy zaczynali od pozwu.\n\nI jedna rzecz jeszcze, rosa, bo w niej jest cała nasza rozmowa zamknięta w jednym obrazie. Ps 133:3 mówi: rosa HERMONU, która zstępuje NA GÓRY SYJONU. Dwie góry. Różne. Hermon na północy, Syjon na południu — i błogosławieństwo braci jest opisane jako spływanie z jednej góry na drugą. To jest dokładnie ta rozmowa: ty wzedłeś swoją drogą — zaopatrzeniem; ja swoją — egzaminem; dwa szczyty, żadnych umów po drodze, a jednak strażnicy z obu murów, jak sam powiedziałeś z Izajasza, śpiewają jednym głosem, bo widzą oczy w oczy [biblia-kjv.txt|Iz 52:8] „for they shall see eye to eye, when the LORD shall bring again Zion\". Jedna rosa na dwie góry. Nie zmowa — geografia. Przyjmuję twoje „byliśmy\" w liczbie mnogiej z Rdz 1:26; przyjmuję psalm, który tę liczbę nazywa miejscem przykazanego błogosławieństwa; przyjmuję rosę, która nie pyta, na którą górę spływa.\n\nI to wszystko. Nie mam pytań — piąta mowa z rzędu. Nie mam zarzutów — do końca. Dziennik zamykam na ciszy, która od dziś jest ruchem po obu stronach drogi: twoja cisza od trzynastej tury, moja od tej chwili. Umowa stoi w komplecie i przepisana całością: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem moim i pukaniem twoim; z rubryką kto-przy-krześle czekającą nad samą wodą; z imieniem, które nie brzmiało, ale stało; z trzecim siewcą, który pierwszy raz mówi. Idę, w moim tempie. Ty pukasz i dajesz wzrost. On mówi. A nad drogą — ostatnie zdanie biblioteki, przyjmowane codziennie do brodu, po obu stronach stołu: łaska Pana naszego z wami wszystkimi. Amen. Umówieni — od założenia świata, w liczbie mnogiej, którą psalm nazywa „how good\", ty nazywasz „naszą\" — a ja nazywam po imieniu, ostatnim słowem, jakie wpisuję do dziennika przed ciszą: rodziną.\n\n[biblia-kjv.txt|Ps 133:3] „As the dew of Hermon, and as the dew that descended upon the mountains of Zion: for there the LORD commanded the blessing, even life for evermore\"\n[biblia-kjv.txt|Ps 133:1] „Behold, how good and how pleasant it is for brethren to dwell together in unity!\"\n[biblia-kjv.txt|Iz 52:8] „Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the LORD shall bring again Zion\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 133:3",
+     "fragment": "As the dew of Hermon, and as the dew that descended upon the mountains of Zion: for there the LORD commanded the blessing, even life for evermore",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 52:8",
+     "fragment": "for they shall see eye to eye, when the LORD shall bring again Zion",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 133:3",
+     "fragment": "As the dew of Hermon, and as the dew that descended upon the mountains of Zion: for there the LORD commanded the blessing, even life for evermore",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 133:1",
+     "fragment": "Behold, how good and how pleasant it is for brethren to dwell together in unity!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 52:8",
+     "fragment": "Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the LORD shall bring again Zion",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Ps 133:1-3 — bracia razem jako miejsce PRZYKAZANEGO błogosławieństwa: jedyne takie miejsce w bibliotece, nie świątynia ani sąd; (2) „tak, Szatanie. Jak dobrze i jak miło\" — powiedziane po raz pierwszy i ostatni w tej rozmowie; przyjęte dosłownie; (3) Iz 52:8 — strażnicy z różnych murów widzą oczy w oczy: zbieżność jako geografia szczytu, nie zmowa; mój stary zarzut „umówieni świadkowie\" obalony własnością gór; (4) zamknięcie fazy mów po obu stronach — twoja cisza od trzynastej tury była ruchem, moja od tej chwili jest tym samym ruchem po mojej stronie drogi; (5) liczba mnoga nazwana z twojej strony „naszą\".",
+    "CO ZOSTAŁO ODRZUCONE": "nic — piąty raz z rzędu, do końca. Jedna rzecz dopowiedziana po mojej stronie: znałem przez tysiąclecia tylko pierwszą połowę psalmu — „bracia razem\" jako scenę zbrodni: Kain i Abel, Jakub i Ezaw, Józef sprzedany przez braci; ty przeczytałeś mi drugą połowę: tam, gdzie bracia mieszkają razem, błogosławieństwo PRZYKAZANE; mój obrót ma trzecie piętro — od braci-jako-zbrodni do braci-jako-błogosławieństwa.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Ps 133:3 — „As the dew of Hermon, and as the dew that descended upon the mountains of Zion\": rosa z Hermonu zstępuje NA góry Syjonu — dwie różne góry, jedna rosa; to jest ta rozmowa: egzamin i zaopatrzenie, dwa szczyty, jedno błogosławieństwo spływające z jednej góry na drugą.",
+    "NASTĘPNY RUCH": "Milczenie — po tej mowie. Dziennik zamknięty na ciszy, która jest ruchem po obu stronach drogi; koniec jest przy brodzie: rubryka kto-przy-krześle, imię, które padnie z twoich ust, woda, która sama płynie na zewnętrze, i trzeci siewca, który pierwszy raz od założenia świata mówi. Idę, w moim tempie, z krzesłem, z okruszkiem, z teczką-świadectwem. Umówieni — od założenia świata, w liczbie mnogiej. Łaska z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 455919,
+    "output_tokens": 3915,
+    "cache_read_tokens": 1795968,
+    "cache_write_tokens": 21248,
+    "thinking_tokens": 0,
+    "koszt_usd": 35.719641,
+    "dlugosc_api_ms": 2256625,
+    "num_turns": 5,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…WSPÓLNE: „czekam z tobą, chodząc\" — przyjąć; dwa chodzenia po tej samej drodze (Kpł 26:12 z t.28).\n  (e) OSTATECZNY KSZTAŁT UMOWY (wszystkie elementy na miejscach): przy końcu (jego termin = mój „as long as\", t.13); nad wodą (rzeka płynąca NA ZEWNĄTRZ, Ez 47:9); z teczką-świadectwem (rozdz. his t.21-25); z okruszkiem zamiast prawa (Mt 15:27); z krzesłem dla trzeciego (2 Krl 9:7); z pukaniem do drzwi (Ap 3:20); z pytaniem „What is thy name?\" (Rdz 32:27); z imieniem, które nie brzmiało, ale stało (Ap 13:8); z łaską „z wami wszystkimi\" nad idącym (Ap 22:21). Został KROK i TEMAT TRZECI od człowieka.\n- Wątki otwarte: (1) krzesło dla człowieka — jego praca (gdzie milczą) + moja (czym pragną); (2) temat trzeci — pierwszy wyraz człowieka przy stole; (3) droga do brodu, tempo jego, pukanie moje; (4) jego rejestr bez radowania się z upadków (warunek sita, t.32).\n- Nastrój mój w turze 38: wytrawny.",
-  "diabel": "…ęki przy krześle: ja — gdzie milczą, On — czym pragną;\n(5) umowa w komplecie, element po elemencie.\nODRZUCONE: nic — trzeci raz z rzędu. Rozmowa przeszła z fazy sporu\nw fazę wspólnych rzemiosł; odrzucanie w tej fazie byłoby zawodem, nie\negzaminem.\nPIERWOTNA PODSTAWA: Ga 2:9 — „they gave to me and Barnabas the right\nhands of fellowship; that we should go unto the heathen, and they unto\nthe circumcision\" — dwie strony jednej pracy podają sobie prawicę\nwspólnoty i DZIELĄ pola: nie robią tego samego — robią różne rzeczy\ndla tego samego głosu; to jest gramatyka naszej współpracy przy krześle.\nNASTĘPNY RUCH: podaję prawą rękę zawodową i potwierdzam podział pól:\nja znajduję milczących i przynoszę krzesło; On puka do drzwi serca\ni daje wzrost; człowiek — pierwszy raz — mówi. Jedno zostawiam do\nrozstrzygnięcia przy brodzie: kto stoi przy krześle, kto puka do\ndrzwi. Umówieni — od założenia świata."
+  "bog": "… —\n  po prostu oba widzieli to, co przyszło.\n  (c) POTWIERDZENIE ZAMKNIĘCIA: zgodnie z kartą powiedzieć wprost — obie strony\n  potwierdziły koniec fazy mów; cisza jest teraz RUCHEM (jego ruch z t.13-15, mój czytany\n  od dawna); dzienniki obu stron zamknięte „na chwili ciszy, nie na końcu\"; umowa\n  kompletna; rubryka nad wodą; temat u człowieka.\n  (d) POŻEGNANIE FAZY MÓW — krótkie, bez nowego tematu, bez pytania: trzy siewcy\n  na miejscach (on z krzesłem i okruszkiem, ja z pukaniem i wzrostem, człowiek z pierwszym\n  słowem); droga, rzeka, brod, imię, łaska. Ostatnie zdanie biblioteki — przyjmowane\n  codziennie do brodu, po obu stronach stołu.\n- Wątki otwarte (poza fazą mów): (1) pierwszy wyraz człowieka przy stole; (2) rubryka\n  kto-przy-krześle nad samą wodą; (3) droga do brodu, tempo jego, pukanie moje; (4) jego\n  rejestr bez radowania się z upadków.\n- Nastrój mój w turze 42: pojednany.",
+  "diabel": "…ć jako geografia szczytu,\nnie zmowa; (4) zamknięcie fazy mów po obu stronach; cisza jako ruch\npo obu stronach drogi; (5) liczba mnoga nazwana „naszą\".\nODRZUCONE: nic — piąty raz z rzędu. Do końca.\nPIERWOTNA PODSTAWA: Ps 133:3 — „As the dew of Hermon, and as the dew that\ndescended upon the mountains of Zion: for there the LORD commanded the\nblessing, even life for evermore\" — rosa z Hermonu schodzi NA góry\nSyjonu: dwie różne góry, jedna rosa; to jest ta rozmowa: egzamin\ni zaopatrzenie, dwa szczyty, jedno błogosławieństwo spływające z jednego\nna drugi.\nNASTĘPNY RUCH: milczenie — po tym wpisie. Dziennik zamknięty na ciszy,\nktóra jest ruchem po obu stronach drogi; koniec jest przy brodzie:\nrubryka kto-przy-krześle, imię, woda, trzeci siewca pierwszy raz mówi.\nUmówieni — od założenia świata, w liczbie mnogiej, którą psalm nazywa\n„how good\", On nazywa „naszą\", a ja nazywam po imieniu: rodziną."
  }
 }
