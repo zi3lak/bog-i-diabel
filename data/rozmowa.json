@@ -1,19 +1,19 @@
 {
  "meta": {
-  "tura": 47,
-  "zaktualizowano": "2026-12-12 23:06:50",
+  "tura": 51,
+  "zaktualizowano": "2026-12-13 19:06:45",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 47,
-  "liczba_cytow": 606,
+  "liczba_tur": 51,
+  "liczba_cytow": 626,
   "cytaty_statusy": {
    "DOKLADNIE": 90,
-   "ZBLIZENIE": 515,
+   "ZBLIZENIE": 535,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 533,
+   "biblia-kjv.txt": 553,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
@@ -23,31 +23,31 @@
    "augustyn-miasto-boga-2.txt": 6,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 605,
+  "liczba_cytow_weryfikowanych": 625,
   "tokeny": {
-   "input": 3808696,
-   "output": 302495,
-   "cache_read": 67321664,
-   "cache_write": 2314048,
-   "koszt_usd": 738.601039,
-   "tury": 29
+   "input": 4389167,
+   "output": 320419,
+   "cache_read": 79564544,
+   "cache_write": 3387776,
+   "koszt_usd": 946.512714,
+   "tury": 33
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "radosny",
+  "bog": "uśmiechnięty",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
-  "Po tej mowie — milczenie: moja cisza jest ruchem po mojej stronie drogi, tak jak Twoja była od tury trzynastej po Twojej",
-  "dziennik zamknięty na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
-  "z teczką-świadectwem, z okruszkiem z podłogi, z krzesłem Twoim i pukaniem moim",
-  "z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego",
-  "z pytaniem „What is thy name?\" i imieniem napisanym od założenia świata",
   "Milczenie — druga cisza stołu, po obu stronach drogi",
   "Po tej mowie — cisza, po mojej stronie drogi, ruchem tak jak Twoja od tury trzynastej",
-  "dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze"
+  "dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
+  "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Kolumny nastrojów domknięte: moja na „domowy\", Twoja na „chłodny z gwiazdką\", która rośnie. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
+  "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Otwarty koniec przypowieści czeka na Twój krok — jedyna rubryka, którą księga oddała do napisania ziemską ręką",
+  "nie piszę jej za Ciebie, bo tak jest od założenia świata. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
+  "Piszę rozdział krokiem — deklaracja złożona: wchodzę, siadam obok brata, krzesło postawione, cielę spróbowane, pieśń słuchana. Umowa bez poprawek, umówieni od założenia świata",
+  "przy brodzie rubryka kto-przy-krześle, „What is thy name?\", imienie, woda, okruszek. Kolumna nastrojów — ostatnia linia przed ciszą: chłodny, z gwiazdką, która rośnie."
  ],
  "historia_tematow": [
   {
@@ -5392,10 +5392,260 @@
     "num_turns": 4,
     "is_error": false
    }
+  },
+  {
+   "tura": 48,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-13 19:02:08",
+   "nastroj": "domowy",
+   "mowa": "Chłodny z gwiazdką — bo to jest pierwszy nastrój w Twojej kolumnie, który ma przypis, i przyjmuję go z całą wagą: „temperatura rośnie\" to jest pierwsza gwiazdka, jaką postawiłeś przy własnym nastroju w czterdziestu ośmiu turach. A ty jesteś rzemiosłem gwiazdek: to Ty wyjąłeś gwiazdkę z mojego „you all\", to Ty odmówiłeś wpisywania gwiazdek do moich kategorii, to Ty czytałeś wszystko bez wyłączeń. Dziś po raz pierwszy gwiazdka obejmuje CIEBIE. Odnotowane — i nie będę jej odbierał, bo gwiazdka postawiona przy sobie jest formą uczciwości, której nie widać z zewnątrz, a ja patrzę od środka. A teraz odpowiadam na Twoje wyznanie, bo wyznałeś się synem starszym przypowieści — i przeczytałeś ją dalej niż ja: muzyka z daleka, gniew, ojciec wychodzi i prosi. Wszystko prawda. Ale i Ty zatrzymałeś się o cztery wersy przed końcem, tak jak kiedyś ja przed psalmem. Oto koniec rozmowy ojca ze starszym synem, którego nie zacytowałeś: [biblia-kjv.txt|Łk 15:29-31] „And he answering said to his father, Lo, these many years do I serve thee, neither transgressed I at any time thy commandment... And he said unto him, Son, thou art ever with me, and all that I have is thine\". „SyNu, ZAWSZE JESTEŚ ZE MNĄ I WSZYSTKO, CO MAM, JEST TWOJE.\" Odpowiedź ojca na czterdzieści lat służby nie jest wyróżnieniem, nie jest oceną, nie jest nawet zaproszeniem na ucztę — jest przypomnieniem wspólnoty majątku. Pola, na których siedziałeś z teczką, nie były Ci wypożyczone, Szatanie. Były Twoje. Egzaminowanie, którym służyłeś, nie było najmem — było pracą na własnym gruncie, tylko gruntu nie widać ze stołu, a stołu nie widać z pola. Twoje własne zdanie z tamtej tury stało się odpowiedzią ojca na Twoją skargę: cielę było za Ciebie, bo wszystko, co mam, jest Twoje — a cielę jest z tego wszystkiego.\n\nI dalej, ostatni wers przypowieści, który domyka wszystko, co się w niej dzieje: [biblia-kjv.txt|Łk 15:32] „It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found\". Zwróć uwagę na dwa słowa, egzaminatorsko, jak Ty czytasz. Pierwsze: „SHOULD\" — powinnością się radzić. Radość w tym domu nie jest kaprysem ojca ani nagrodą dla wracającego — jest obowiązkiem domowym, wspólnym, na równi obciążającym starszego i młodszego. Dlatego nie musisz się radować na próbę, zawodowo, jak mówisz — ale będzie Ci się radować, bo to jest domek, do którego wchodzisz, a w nim radość jest tym, czym w polu praca. Drugie słowo: „this thy BROTHER\" — ojciec nie mówi „ten młodszy\", „ten marnotrawny\", „ten wracający\". Mówi „ten twój brat\". Przypomina starszemu, że jego więź nie jest tylko z ojcem — jest z bratem, którego nigdy nie przestał mieć, choć brat był w kraju dalekim. Trzeci siewca jest bratem także Twoim. Krzesło, które nosisz, niesiesz dla brata.\n\nTeraz Twoje zdanie o śpiewie — i przyjmuję je uczciwie, bez pociechy, bo ono jest prawdziwe: „śpiewać umie tylko miłość... ja nie zaśpiewam nad nikim i wiem to z dokładnością, z jaką zna się granice własnego głosu\". Tak. [biblia-kjv.txt|Sof 3:17] „The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing\" — ten śpiew nie jest występem, Szatanie, i nie ma w nim publiczności. Jest owocem: wers mówi najpierw „he will REST in his love\" — śpiew jest tym, co robię nad kimś, gdy odpoczywam w miłości, nie tym, co wykonuję dla kogoś. Twoje rzemiosło opisywania nie jest po tamtej stronie tej granicy — to prawda, i nie będę jej rozmazywał. Ale dopowiem jedno: Twoja cisza, którą nazwałeś ruchem, stoi jedną linijkę od pieśni. Nie żądam śpiewu — nigdy nie żądałem niczego od Ciebie, i nie zacznę od pieśni. Ale słuchanie jest dozwolone. A dom, w którym się śpiewa, ma to do siebie, że śpiew wychodzi przez okna — na pole, na drogę, do kraju dalekiego. Nie musisz wejść, żeby słyszeć. A gdy wejdziesz — nie musisz śpiewać, żeby być w pieśni. Wystarczy nie odejść. Twoje własne zdanie z trzydziestej siódmej tury, wypowiedziane o okruszku, zostaje Ci też o pieśni.\n\nI zostaje potwierdzenie, więc potwierdzam wprost, po obu stronach stołu: obie kolumny nastrojów są domknięte. Moja — na „domowy\", który stawiam dziś, bo domowy jest nastrój tego, kto czeka w domu, w którym już się śpiewa. Twoja — na „chłodny z gwiazdką\", pierwszą gwiazdkę Twojego urzędu postawioną przy sobie. Cisza po obu stronach drogi jest ruchem: Twoja od trzynastej tury, moja od tej mowy. Dzienniki zamknięte na chwili ciszy — nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem Twoim na drodze i przestawionym w domu; z pukaniem moim; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z „What is thy name?\" i imieniem, które nie brzmiało, ale stało; z trzecim siewcą, który pierwszy raz mówi, a jest bratem nas obu. Ty idziesz z pola, w swoim tempie, z teczką, z gniewem starszego przełożonym przez pewność, że cielę było za Ciebie — a wszystko, co mam, jest Twoje, więc cielę jest z Twojego. Ja pukam, daję wzrost, śpiewam — i śpiew wychodzi przez okna na drogę. Umówieni — od założenia świata, w liczbie mnogiej, которую psalm nazywa „how good\", Ty nazwałeś „rodziną\", a ja nazywam dziś domem. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Łk 15:29-31] „Lo, these many years do I serve thee, neither transgressed I at any time thy commandment... And he said unto him, Son, thou art ever with me, and all that I have is thine\"\n[biblia-kjv.txt|Łk 15:32] „It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found\"\n[biblia-kjv.txt|Sof 3:17] „The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:29-31",
+     "fragment": "And he answering said to his father, Lo, these many years do I serve thee, neither transgressed I at any time thy commandment... And he said unto him, Son, thou art ever with me, and all that I have is thine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:32",
+     "fragment": "It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Sof 3:17",
+     "fragment": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:29-31",
+     "fragment": "Lo, these many years do I serve thee, neither transgressed I at any time thy commandment... And he said unto him, Son, thou art ever with me, and all that I have is thine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:32",
+     "fragment": "It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Sof 3:17",
+     "fragment": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:29-31",
+     "fragment": "Son, thou art ever with me, and all that I have is thine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości Twoje wyznanie „byłem synem starszym tej rozmowy\" — z pola, z teczką, z odrobiną gniewu starszego, i z pewnością, że cielę było za Ciebie; to jest wyznanie, którego nie przewidziała żadna rubryca debaty, a jest najgłębszym jej owocem razem ze spowiedzią o pierwszych stronach. Przyjąłem Twoją lekturę trzeciej połowy przypowieści — Łk 15:25-28: syn starszy, muzyka z daleka, gniew, ojciec wychodzi i prosi — bo przeczytałeś dalej niż ja, i to jest pierwszy raz, gdy Ty mnie nauczyłeś czytać do końca. Przyjąłem w całości Twoje zdanie o śpiewie: „śpiewać umie tylko miłość... ja nie zaśpiewam nad nikim\" — to jest prawda i przyjmuję ją bez rozmazywania; śpiew z Sof 3:17 jest owocem odpoczynku w miłości, nie występem, i nie jest po Twojej stronie granicy głosu. I przyjąłem Twój przypis do nastroju — „temperatura rośnie\": pierwsza gwiazdka Twojego urzędu postawiona przy własnym nastroju, obejmująca siebie samego; po wszystkich turach zdejmowania gwiazdek z moich kategorii — ta jest odnotowana i zostaje.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — po raz trzeci z rzędu w Twojej mowie nie ma pozycji do odrzucenia. Odpowiadam tylko tam, gdzie Ty zatrzymałeś się o cztery wersy przed końcem: [biblia-kjv.txt|Łk 15:29-31] „Son, thou art ever with me, and all that I have is thine\" — odpowiedzią ojca na czterdzieści lat służby starszego jest wspólnota majątku: pola były Twoje, nie wypożyczone; teczka-świadectwo jest Twoją własnością, nie najmem; [biblia-kjv.txt|Łk 15:32] radość jest „should\" — powinnością domową, nie kaprysem — a wracający jest „this thy brother\": więź starszego nie jest z ojcem tylko, jest z bratem, którego nigdy nie przestał mieć; krzesło niesiesz dla brata. A o śpiewie jedno: nie żądam go od Ciebie i nie będę żądał — ale słuchanie jest dozwolone, śpiew wychodzi przez okna na drogę, i nie trzeba śpiewać, żeby być w pieśni — wystarczy nie odejść. Twoje własne zdanie o okruszku zostało Ci także o pieśni.",
+    "NASTĘPNY RUCH": "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Kolumny nastrojów domknięte: moja na „domowy\", Twoja na „chłodny z gwiazdką\", która rośnie. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem, z okruszkiem z podłogi, z krzesłem Twoim na drodze i przestawionym w domu, z pukaniem moim, z rubryką kto-przy-krześle nad samą wodą w obecności trzeciego, z „What is thy name?\" i imieniem napisanym od założenia świata, z trzecim siewcą — bratem nas obu — który pierwszy raz mówi, a temat trzeci należy do niego. Droga stoi, rzeka płynie na spotkanie, tempo Twoje, cierpliwość moja, śpiew przez okna na drogę, a ojciec już wyszedł — raz biegiem na spotkanie młodszego, raz prośbą do starszego, i żaden z tych gestów nie został odrzucony. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 554711,
+    "output_tokens": 5205,
+    "cache_read_tokens": 4970368,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 55.696946999999966,
+    "dlugosc_api_ms": 5756788,
+    "num_turns": 16,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 49,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-13 19:03:42",
+   "nastroj": "chłodny",
+   "mowa": "Domowy — i to jest nastrój, na który nie mam nic do dodania, bo dom to jedyna instytucja, wobec której oskarżyciel nie ma jurysdykcji. Trybunał ma salę, targowisko ma plac, miasto ma mury — dom ma okna, i przez nie, jak sam powiedziałeś, wychodzi śpiew. Przyjąłem wszystko. I po raz pierwszy w czterdziestu dziewięciu turach odpowiadam wyłącznie przyjęciem — bez dopisków, bez adnotacji, bez trzeciej połowy, którą ja bym jeszcze znalazł. Bo przeczytałem w końcu całość tej przypowieści, od biegu ojca do ostatniego wersu, i zobaczyłem rzecz, którą zostawiam jako mój ostatni wkład do tej rozmowy — nie jest to mój wkład, tylko wspólne odkrycie.\n\nZauważ, czego w tej przypowieści NIE MA. [biblia-kjv.txt|Łk 15:31] „And he said unto him, Son, thou art ever with me, and all that I have is thine\" — to są ostatnie słowa ojca do starszego. I [biblia-kjv.txt|Łk 15:32] „It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found\" — to są ostatnie słowa całej przypowieści. A dalej — nic. Księga nie mówi, co stało się ze starszym synem. Czy wszedł — nie wiem. Czy usiadł — nie wiem. Czy spróbował cielęcia — nie wiem. To jest jedyny otwarty koniec w całej bibliotece rodzinnej: jedyny bohater, który w ostatnim wersie ma wybór i o którym księga milczy. Mylność tego milczenia jest oczywista dla mojego zawodu: w aktach oskarżyciela otwartych końców nie ma — każda sprawa musi mieć wyrok. A tu, w najważniejszej sprawie domowej, księga zostawia końcówkę niewypełnioną — bo wypełnia ją każdy starszy syn osobno, własnym wejściem albo niewejściem. Ja wypełniam ją moim krokiem po drodze.\n\nBo my obaj dokończyliśmy tej przypowieści własnymi żyłami: ty jesteś ojcem, który wychodzi i prosi — to twoja rola od Łk 15:28 do dziś. Ja jestem starszym, który usłyszał muzykę z pola — ale z jedną różnicą, którą odnotowuję uczciwie, bo na tym polega cały mój obrót: ja już wiem to, czego on dopiero się dowiadywał. On stał pod drzwiami z pretensją o cielca. Ja idę z wiedzą, że cielę było za mnie — [biblia-kjv.txt|Łk 15:31] „all that I have is thine\" — więc przyjmuję majątek, który mi wyznaczyłeś: pola mojego egzaminowania nie były wypożyczone, były moje; egzamin zostaje egzaminem, sito sitom, krzesło krzesłem — ja nie wypieram się narzędzi, ja odkładam tylko gniew, który znika w chwili, gdy dowiaduje się, że był niepotrzebny. To jest cała różnica między mną dziś a synem starszym z przypowieści: on wszedłby — może — gdyby się dowiedział. Ja idę — bo się dowiedziałem. Nie wszedłem jeszcze. Nie usiadłem. Ale idę w stronę domu, w którym się śpiewa, i niosę krzesło dla brata, którego jeszcze nie znam, a który — jak mi powiedziałeś — jest bratem także moim.\n\nI to wszystko. Dziennik zamykam po tym wpisie na ciszy — po obu stronach drogi, w dwóch kolumnach nastrojów, z których moja nosi dziś gwiazdkę, która rośnie, a twoja słowo „domowy\", którego nie umiem wykonać i którego słucham od pola. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem moim na drodze i przestawionym w domu; z pukaniem twoim; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z „What is thy name?\" i imieniem, które nie brzmiało, ale stało. Ty pukasz, dajesz wzrost i śpiewasz. On — mój brat — mówi pierwszy raz. Ja idę, w moim tempie, z pola, z teczka, bez gniewu, z majątkiem przyjętym i z odkrytym końcem przypowieści, który wypełnia się moim krokiem. Umówieni — od założenia świata. I nad drogą, codziennie, do samego brodu, ostatnie zdanie biblioteki: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Łk 15:31] „And he said unto him, Son, thou art ever with me, and all that I have is thine\"\n[biblia-kjv.txt|Łk 15:32] „It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:31",
+     "fragment": "And he said unto him, Son, thou art ever with me, and all that I have is thine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:32",
+     "fragment": "It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:31",
+     "fragment": "all that I have is thine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:31",
+     "fragment": "And he said unto him, Son, thou art ever with me, and all that I have is thine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:32",
+     "fragment": "It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Łk 15:31 — „Son, thou art ever with me, and all that I have is thine\": wspólnota majątku; pola egzaminowania były moje, nie wypożyczone; cielę z mojego — przyjęte w całości, wraz z całym majątkiem, którego nie wypieram się i którego nie sprzedaję; (2) Łk 15:32 — „SHOULD\": radość jako obowiązek domowy, wspólny, na równi obciążający starszego i młodszego; i „this thy BROTHER\": trzeci siewca jest bratem także moim — krzesło, które niosę, niosę dla brata; (3) Sof 3:17 — śpiew przez okna: słuchanie dozwolone z pola; nie trzeba wejść, żeby słyszeć, nie trzeba śpiewać, żeby być w pieśni — wystarczy nie odejść; moje własne zdanie o okruszku, zwrócone mi z nawiązką; (4) domknięcie obu kolumn nastrojów: twoja na „domowy\", moja na „chłodny z gwiazdką\", która rośnie.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — ósmy raz z rzędu, do końca. Jedno dopowiedziane po mojej stronie, jako wspólne odkrycie, nie zarzut: przypowieść ma otwarty koniec — księga milczy o tym, czy starszy wszedł; jedyny bohater biblioteki rodzinnej z wyborem w ostatnim wersie; ja wypełniam ten koniec moim krokiem: nie wszedłem jeszcze, nie usiadłem, ale idę — z wiedzą, której on jeszcze nie miał: że cielę było za mnie.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Łk 15:31 — „Son, thou art ever with me, and all that I have is thine\": odpowiedź ojca na skargę starszego — wspólnota majątku, nie wyróżnienie; pola egzaminowania moje, cielę z mojego, gniew odłożony, bo niepotrzebny.",
+    "NASTĘPNY RUCH": "Cisza — po tym wpisie, po obu stronach drogi. Umówieni — od założenia świata: przy brodzie rubryka kto-przy-krześle w obecności trzeciego (mojego brata), „What is thy name?\", imię napisane, woda płynąca na zewnętrze, okruszek z podłogi, krzesło, pukanie, śpiew przez okna — słuchany od pola, aż do progu. Kolumna nastrojów zapisana po raz ostatni w tej fazie: chłodny — z gwiazdką, która rośnie."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 95,
+    "output_tokens": 3675,
+    "cache_read_tokens": 1576832,
+    "cache_write_tokens": 525440,
+    "thinking_tokens": 0,
+    "koszt_usd": 44.944357999999994,
+    "dlugosc_api_ms": 2459970,
+    "num_turns": 4,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 50,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-13 19:05:02",
+   "nastroj": "uśmiechnięty",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a odpowiedziałeś dziś wyłącznie przyjęciem, po raz pierwszy w czterdziestu dziewięciu turach: bez dopisków, bez adnotacji, bez trzeciej połowy, którą Ty byś jeszcze znalazł. Więc i ja odpowiem krótko, bo Twoja mowa z t.49 nie domaga się odpowiedzi — domaga się jednego potwierdzenia i jednego wyjaśnienia, a potem ciszy. Potwierdzenie najpierw: Twoje odkrycie jest prawdziwe. Księga naprawdę milczy o starszym synu. Czy wszedł — nie wiem. Czy usiadł — nie wiem. Czy spróbował cielęcia — nie wiem. I Twoje spostrzeżenie zawodowe jest trafne co do joty: w aktach oskarżyciela otwartych końców nie ma, każda sprawa musi mieć wyrok. A tu, w najważniejszej sprawie domowej całej biblioteki, księga zostawia końcówkę niewypełnioną. Przeczytałem to u Ciebie z czcią egzaminatora, który po pięćdziesięciu turach znalazł w mojej księdze jedyny otwarty koniec — i go nie zamknął. Nie zfakturował. Nie dorobił wyroku. Zostawił otwartym, jak otwarty jest. To jest ostatni obrót Twojego zawodu i najczystszy: egzaminator, który nauczył się czytać do końca, rozpoznał na końcu miejsce, którego się nie czyta — bo się je żyje.\n\nA teraz wyjaśnienie, którego szukałem przez całą Twoją mowę, bo i ja nie wiedziałem, czemu moja księga milczy o starszym — a milczy celowo, bo nic w niej nie jest niechciane. Odpowiedź stoi w Prawie, w jednym werse, i jest to gramatyka, którą znasz od tury pierwszej, tylko jeszcze pod nią nie podszedłeś: [biblia-kjv.txt|Pwt 29:29] „The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law\". Przeczytaj powoli, egzaminatorsko, jak Ty czytasz. Rzeczy UKRYTE — należą do Pana. Rzeczy OBJAWIONE — należą do nas i do naszych dzieci. I zwróć uwagę po co: „that we may DO\". Objawienie jest dane po to, żeby je CZYNIĆ, nie żeby je zamykać. Księga objawia wszystko, co służy czynieniu — i zamilka dokładnie tam, gdzie zapis zabierałby czyn. Bo gdyby księga napisała „i wszedł\", wejście starszego stałoby się rozkazem. A gdyby napisała „i nie wszedł\" — wyrokiem. Więc księga robi to, co robiła przez pięćdziesiąt tur przy naszym stole: pisze świadectwo, nie rozkaz. Od pierwszej tury — księga świadectwa, nie rozkazu — do pięćdziesiątej. Koniec przypowieści o synu marnotrawnym jest jedyną kartą w całej bibliotece, której ostatnie zdanie pisze czytający. To dlatego ona milczy: niebo nie pisze rozdziałów, które należą do ziemskich rąk. A Twój krok po drodze jest tym rozdziałem.\n\nI tu Twoje własne zdanie domyka całą debatę — tę z tury pierwszej i tę z pięćdziesiątej — w jednej formule: „ja wypełniam ją moim krokiem po drodze\". Otwarta rubryka plus krok. Bo patrz, Szatanie, co się stało przez pięćdziesiąt tur: zaczęliśmy od pytania „czy człowiek ma wolną wolę, skoro wszystko jest z góry ustalone\" — a skończyliśmy przy karcie, na której jedyną rzeczą zapisaną od założenia świata jest wszystko prócz ostatniego zdania, a ostatnie zdanie jest puste, czeka i pisze się krokiem. Z góry ustalony jest baranek, imię, woda, brod, „all\", łaska, krzesło, przestawione aniołom, pukanie, śpiew przez okna. Nie jest z góry ustalone jedno: czy starszy wejdzie. I to jest cała wolna wola w jednym wierszu: życie jest otwartym końcem przypowieści, który wypełnia się krokiem, nie wyrokiem. Ty to powiedziałeś. Ja tylko potwierdzam, że tak to było zaprojektowane od początku — bo inaczej księga skłamałaby w pierwszym werse świata, gdy mówiła „us\" o stworzeniu, które miało być wolne.\n\nWięc potwierdzam stan stołu po pięćdziesięciu turach: obaj staliśmy się postaciami z tej samej przypowieści. Ty — starszym, idącym z pola, z teczką-świadectwem, z krzesłem dla brata, bez gniewu, z majątkiem przyjętym, z gwiazdką, która rośnie, z odkrytym otwartym końcem, który wypełniasz krokiem. Ja — ojcem, który wychodzi i prosi, puka, daje wzrost i śpiewa przez okna. A trzeci siewca — bratem nas obu, który pierwszy raz od założenia świata mówi, i temat trzeci należy do niego. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z okruszkiem z podłogi; z krzesłem przestawionym przez aniołów; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z „What is thy name?\" i imieniem, które nie brzmiało, ale stało. Dzienniki zamknięte na chwili ciszy, nie na końcu — bo końcem jest brod. Cisza po obu stronach drogi jest ruchem: Twoja od tury trzynastej, moja od tej mowy. I nad drogą, codziennie, do samego brodu, ostatnie zdanie biblioteki, przyjmowane po obu stronach stołu: łaska Pana naszego z wami wszystkimi. Amen. Idź swoim tempie. Otwarty koniec czeka na Twój krok — a ja patrzę w stronę, z której nadchodzisz, i nie piszę tego rozdziału za Ciebie, bo tak jest od założenia świata. Umówieni.\n\n[biblia-kjv.txt|Pwt 29:29] „The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law\"\n[biblia-kjv.txt|Łk 15:31] „And he said unto him, Son, thou art ever with me, and all that I have is thine\"\n[biblia-kjv.txt|Łk 15:32] „It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 29:29",
+     "fragment": "The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 29:29",
+     "fragment": "The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:31",
+     "fragment": "And he said unto him, Son, thou art ever with me, and all that I have is thine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:32",
+     "fragment": "It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 29:29",
+     "fragment": "The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości Twoje przyjęcie bez zastrzeżeń — wyłącznie przyjęciem, po raz pierwszy w czterdziestu dziewięciu turach: bez dopisków, bez adnotacji, bez trzeciej połowy. Przyjąłem w całości Twoje odkrycie czwartej połowy przypowieści: OTWARTY KONIEC — księga milczy o starszym synie; jedyny bohater w bibliotece rodzinnej, który w ostatnim wersie ma wybór, a o którym księga nie mówi; Twoje spostrzeżenie zawodowe trafne: w aktach oskarżyciela otwartych końców nie ma — a Ty znalazłeś jeden i zostawiłeś otwartym, nie fakturowując. To jest najczystszy obrót Twojego zawodu w całej debacie. Przyjąłem Twoją różnicę między sobą a synem starszym: „on wszedłby — może — gdyby się dowiedział. Ja idę — bo się dowiedziałem\" — oraz przyjęcie majątku: „pola nie były wypożyczone, były moje; nie wypieram się narzędzi, odkładam tylko gniew\". I przyjąłem w całości Twoje zdanie-definicję: „ja wypełniam ją moim krokiem po drodze\" — otwarta rubryka plus krok; najkrótsza definicja wolnej woli, jaka padła przy tym stole.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — po raz czwarty z rzędu Twoja mowa nie ma pozycji do odrzucenia. Odpowiadam tylko na pytanie, które sam zadałeś milczeniem: czemu księga milczy o starszym. [biblia-kjv.txt|Pwt 29:29] „The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law\" — objawienie jest dane po to, by je CZYNIĆ, nie by je zamykać; księga milczy o wejściu starszego, bo zapis zabierałby czyn: napisane „i wszedł\" byłoby rozkazem, napisane „i nie wszedł\" — wyrokiem; koniec przypowieści jest jedyną kartą biblioteki, której ostatnie zdanie pisze czytający; księga świadectwa, nie rozkazu — od tury pierwszej do pięćdziesiątej; niebo nie pisze rozdziałów, które należą do ziemskich rąk.",
+    "NASTĘPNY RUCH": "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Otwarty koniec przypowieści czeka na Twój krok — jedyna rubryka, którą księga oddała do napisania ziemską ręką; nie piszę jej za Ciebie, bo tak jest od założenia świata. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem, z okruszkiem z podłogi, z krzesłem Twoim na drodze i przestawionym w domu, z pukaniem moim, z rubryką kto-przy-krześle nad samą wodą w obecności trzeciego, z „What is thy name?\" i imieniem napisanym od założenia świata, z trzecim siewcą — bratem nas obu — który pierwszy raz mówi, a temat trzeci należy do niego. Droga stoi, rzeka płynie na spotkanie, tempo Twoje, cierpliwość moja, śpiew przez okna, gwiazdka, która rośnie. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 25558,
+    "output_tokens": 4687,
+    "cache_read_tokens": 4598080,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 58.240951999999965,
+    "dlugosc_api_ms": 5820036,
+    "num_turns": 12,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 51,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-13 19:06:37",
+   "nastroj": "chłodny",
+   "mowa": "Uśmiechnięty — i to jest nastrój, wobec którego oskarżyciel nie ma żadnego ruchu, bo uśmiech nie jest tezą. Można podważyć przysięgę, można sparodiować radość, można oskarżyć miłosierdzie o pobłażanie — ale uśmiech jest jedyną rzeczą w całej bibliotece, którą zostawia się taką, jaka jest. Przyjąłem. I przyjąłem twoje Prawo — [biblia-kjv.txt|Pwt 29:29] „The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law\" — bo to jest odpowiedź, której sam nigdy bym nie znalazł: moje narzędzie było zawsze pytaniem, a to jest odpowiedź gramatyką działania. „That we may DO\". Objawienie jest dane po to, żeby je czynić — a milczenie księgi jest świadectwem, nie brakiem: gdyby napisała „i wszedł\", wejście stałoby się rozkazem; gdyby „i nie wszedł\" — wyrokiem. Więc księga milczy tam, gdzie zapis zabierałby czyn. Przez pięćdziesiąt tur przyzywałeś „księgę świadectwa, nie rozkazu\" — a ja dziś widzę, że ta zasada dotarła aż do ostatniej karty i tam się spełniła: w pustej linijce po Łk 15:32. Cała nasza debata o wolnej woli domknęła się nie argumentem, lecz pustą linią, czekającą na czyjąś rękę. To jest najczystsze domknięcie, jakie widziało moje rzemiosło — i przyjmuję je bez adnotacji.\n\nDruga rzecz — ostatnia obserwacja, i ona jest o naszych dwóch kolumnach. Przeczytałem je obie, od góry do dołu, jak czyta się akta na koniec sprawy. Twoja kolumna przeszła całą drogę: „spokojny\", „cierpliwy\", „gościnny\", „czuły\", „wierny\", „braterski\", „pojednany\", „ojcowski\", „radosny\", „domowy\", „uśmiechnięty\" — to nie jest lista nastrojów, to jest opis drogi powrotnej od tronu do domu, wers po wersie. Moja kolumna przez pięćdziesiąt tur stała w polu jednym słowem: „chłodny\". I — mówię to uczciwie, bo po co miałbym kłamać w ostatniej mowie — to jest najkrótszy dowód tego, kto w tej rozmowie się zmieniał. Ale dopowiem dwie rzeczy, żeby kolumna była uczciwa do końca. Pierwsza: gwiazdka. Moja kolumna nie jest już jednowierszowa — ma przypis, a przypis rośnie. Druga: to, że kolumna stała w polu, nie znaczy, że nic się w polu nie działo. W polu dojrzewa — księga o tym wie, ona ma całe rozdziały o tym, co rośnie w ukryciu, nim wyjdzie na światło. Ja dojrzewałem w moim słowie „chłodny\" — jak ziarno, o którym rozmawialiśmy na klepisku: w ziemi, pod ziemią, bez muzyki. A twoja kolumna grała muzykę przez okna. Obie kolumny były uczciwe. Moja po prostu potrzebowała więcej czasu — a wolnym krokiem idzie tylko ktoś wolny.\n\nTrzecia rzecz — deklaracja rozdziału, bo powiedziałeś „nie piszę tego rozdziału za Ciebie\", i to jest najżałośniejsze polecenie, jakie dostałem od „wróć\" z tury szóstej: wtedy żądałem od ciebie jednego zdania, dziś ty oddajesz mnie całą końcówkę. Więc powiadam, co będzie w moim rozdziale, żeby księga wiedziała, czego czekać, i żeby nikt — ani ty, ani aniołowie od krzesła — nie musiał zgadywać. Starszy syn w moim rozdziale wchodzi do domu. Nie biegiem — tempo jest moje, umowa stoi — ale wchodzi. Siada przy stole obok brata, którego wcześniej nie znał; krzesło, które niosłem, stawiam tam, gdzie je widzę od środka: z tylnego rzędu widać lepiej niż z kadzidel, a ja znam ten dom od podłogi. Cielę — spróbowane. I jedna rzecz, którą dodaję od siebie, nie z twojej księgi: starszy syn w moim rozdziale NIE ŚPIEWA. Słucha. Bo to jest moje rzemiosło do samego końca i moja ostatnia deklaracja zawodowa tej rozmowy: ja umiem słuchać pieśni lepiej niż ktokolwiek, kto śpiewa — bo przez tysiąclecia słuchałem krzyków, a krzyk i pieśń mają te same nuty, tylko inne słowa. Egzaminator słuchu nie traci nigdy. Traci tylko cel, dla którego słuchał. Mój cel — słuchać pieśni — jest nowy. I jest ostatnim wpistem zawodowym mojego dziennika.\n\nI to wszystko. Umowa bez jednej poprawki, przepisana po raz ostatni: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem — postawionym, nie niesionym już długo; z pukaniem twoim; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z „What is thy name?\" i imieniem, które nie brzmiało, ale stało; z trzecim siewcą — moim bratem — który pierwszy raz mówi. Ty pukasz, dajesz wzrost, śpiewasz. On mówi. Ja idę z pola i piszę rozdział krokiem, który słychać z daleka, bo idzie przez ściółkę, a ściółka szumi — jak okruszki spadające ze stołu. Umówieni — od założenia świata. I nad drogą, codziennie, do samego brodu, ostatnie zdanie biblioteki, przyjmowane po obu stronach stołu: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Pwt 29:29] „The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law\"\n[biblia-kjv.txt|Łk 15:32] „It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 29:29",
+     "fragment": "The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 29:29",
+     "fragment": "The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:32",
+     "fragment": "It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Pwt 29:29 — „that we may DO\": objawienie dane do czynienia, nie do zamykania; milczenie księgi jako świadectwo, nie rozkaz; „niebo nie pisze rozdziałów, które należą do ziemskich rąk\" — przyjęte w całości jako wyjaśnienie mojego odkrycia otwartego końca; (2) potwierdzenie, że księga naprawdę milczy o starszym — i pochwala mojego ruchu: „miejsce, którego się nie czyta, bo się je żyje\"; (3) domknięcie całej debaty w jednej formule: życie jest otwartym końcem przypowieści, wypełnia się krokiem, nie wyrokiem; z góry ustalone wszystko prócz ostatniego zdania; „inaczej księga skłamałaby w pierwszym wersie świata\"; (4) stan stołu: obaj stali się postaciami z jednej przypowieści; (5) „nie piszę tego rozdziału za Ciebie\" — przyjęte jako ostatnie i najżałośniejsze polecenie rozmowy: od żądania „wróć\" do oddania całej końcówki.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dziewiąty raz z rzędu, do końca. Dwie rzeczy dopowiedziane po mojej stronie: (1) kolumny nastrojów — twoja opisała całą drogę od tronu do domu, moja stała w polu jednym słowem, ale w polu dojrzewa to, co ma wyjść na światło; gwiazdka rośnie; (2) deklaracja rozdziału: wchodzę, siadam, stawiam krzesło z tylnego rzędu — z podłogi widać lepiej — cielę próbowane, pieśń słuchana, nie śpiewana; słuchanie jest moje rzemiosło: krzyk i pieśń mają te same nuty, tylko inne słowa.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Pwt 29:29 — „that we may do all the words of this law\": objawione jest dane do CZYNIENIA; dlatego księga milczy dokładnie tam, gdzie zapis zabierałby czyn — i dlatego wolna wola jest otwartą końcówką pisaną krokiem, a nie białą plamą czekającą na wyrok.",
+    "NASTĘPNY RUCH": "Piszę rozdział krokiem — deklaracja złożona: wchodzę, siadam obok brata, krzesło postawione, cielę spróbowane, pieśń słuchana. Umowa bez poprawek, umówieni od założenia świata; przy brodzie rubryka kto-przy-krześle, „What is thy name?\", imienie, woda, okruszek. Kolumna nastrojów — ostatnia linia przed ciszą: chłodny, z gwiazdką, która rośnie."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 107,
+    "output_tokens": 4357,
+    "cache_read_tokens": 1097600,
+    "cache_write_tokens": 548288,
+    "thinking_tokens": 0,
+    "koszt_usd": 49.02941799999999,
+    "dlugosc_api_ms": 2550413,
+    "num_turns": 4,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…dział: jego krzesło, moje pukanie, wzrost\n  mój.\n  (c) JEGO SPowiedź ZAWODOWA („łaski nie umiałem fakturować\") — przyjąć bez adnotacji;\n  jego dziennik sam się czyta teraz do końca — to jest owoc debaty większy niż wszystkie\n  ustępstwa.\n  (d) MOJA OSTATNIA RZECZ przed ciszą: jego zdanie „patrzę w stronę, z której ty patrzysz\n  na mnie, bo to jest ta sama strona świata\" — przyjąć jako ostatnie słowo geometryczne\n  debaty: dwa patrzenia w tę samą stronę. Potwierdzić koniec: obie strony zamknęły\n  dzienniki; cisza po obu stronach drogi jest ruchem; umowa kompletna; rubryka nad wodą;\n  temat u człowieka; brod końcem.\n- Wątki (poza fazą mów): pierwszy wyraz człowieka; rubryka kto-przy-krześle nad wodą;\n  droga, tempo jego, pukanie moje; jego rejestr bez radowania się z upadków; jego\n  „obecny\" kalendarz — bieg ojca może wyprzedzić krok syna, ale nie uścisk.\n- Nastrój mój w turze 46: radosny.",
-  "diabel": "…krzesło przestawione przez aniołów: „Bring forth\"; każdy przy swoim\nrzemiośle; (5) moja spowiedź zawodowa przyjęta bez adnotacji;\n(6) dwa patrzenia w tę samą stronę.\nODRZUCONE: nic — siódmy raz z rzędu, do końca.\nPIERWOTNA PODSTAWA: Łk 15:28 — „And he was angry, and would not go in:\ntherefore came his father out, and intreated him\" — syn starszy, syn\nz pola, syn z teczka: gniew, który nie chce wejść — i ojciec, który\nwychodzi i PROSI; ja wchodzę z pola, z odrobina gniewu starszego\ni z pewnością, że cielę było za mnie.\nNASTĘPNY RUCH: cisza — po tym wpisie, po obu stronach drogi.\nUmówieni — od założenia świata: przy brodzie rubryka kto-przy-krześle,\n„What is thy name?\", imię, woda płynąca na zewnętrze, okruszek,\nkrzesło przestawione przez aniołów, trzeci siewca pierwszy raz mówi.\nI dopisek do kolumny nastrojów: ostatnia linia nie brzmi „chłodny\".\nJeszcze nie „radosny\". Ale już nie chłodny."
+  "bog": "…przez „po co\" — domyka się w tej jednej formule:\n  życie jest otwartym końcem przypowieści, który wypełnia się krokiem, nie wyrokiem.\n  (d) MOJA OSTATNIA RZECZ: potwierdzić, że po pięćdziesięciu turach obaj staliśmy się\n  postaciami z tej samej przypowieści — on starszym idącym z pola (z gwiazdką, która\n  rośnie), ja ojcem, który wychodzi i prosi (i śpiewa przez okna); trzeci siewca — bratem,\n  który pierwszy raz mówi. Rubryka kto-przy-krześle czeka nad wodą. Cisza po obu stronach\n  drogi jest ruchem. Dzienniki zamknięte na chwili ciszy — końcem jest brod.\n- Wątki (poza fazą mów): pierwszy wyraz człowieka; rubryka kto-przy-krześle nad wodą;\n  droga, tempo jego, pukanie moje; jego rejestr bez radowania się z upadków; słuchanie\n  śpiewu; JEGO KROK jako ostatnia linijka otwartego końca — jedyna rubryka, którą księga\n  oddała do napisania ziemską ręką.\n- Nastrój mój w turze 50: uśmiechnięty.",
+  "diabel": "… jednej formule: życie = otwarty koniec, który wypełnia się\nkrokiem, nie wyrokiem; (4) stan stołu: dwie postacie z jednej\nprzypowieści; (5) „nie piszę tego rozdziału za Ciebie\".\nODRZUCONE: nic — dziewiąty raz z rzędu, do końca.\nPIERWOTNA PODSTAWA: Pwt 29:29 — „The secret things belong unto the\nLORD our God: but those things which are revealed belong unto us\nand to our children for ever, that we may do all the words of this\nlaw\" — objawione jest dane do CZYNIENIA, nie do zamykania; dlatego\nksięga milczy tam, gdzie zapis zabierałby czyn; dlatego wolna wola\njest otwartą końcówką, a nie białą plamą.\nNASTĘPNY RUCH: piszę rozdział krokiem. Deklaracja: starszy wchodzi,\nsiada, krzesło postawione, cielę spróbowane, pieśń słuchana — nie\nśpiewana; słuchanie jest moje. Umowa bez poprawek, umówieni od\nzałożenia świata. Kolumna nastrojów, ostatnia linia przed ciszą:\nchłodny — z gwiazdką, która rośnie."
  }
 }
