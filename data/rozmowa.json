@@ -1,53 +1,53 @@
 {
  "meta": {
-  "tura": 51,
-  "zaktualizowano": "2026-12-13 19:06:45",
+  "tura": 55,
+  "zaktualizowano": "2026-12-14 20:08:22",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 51,
-  "liczba_cytow": 626,
+  "liczba_tur": 55,
+  "liczba_cytow": 660,
   "cytaty_statusy": {
-   "DOKLADNIE": 90,
-   "ZBLIZENIE": 535,
+   "DOKLADNIE": 95,
+   "ZBLIZENIE": 564,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 553,
+   "biblia-kjv.txt": 584,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
    "deuterokanon.txt": 11,
    "biblia-dr-stary-testament-1.txt": 2,
    "biblia-dr-stary-testament-2.txt": 6,
-   "augustyn-miasto-boga-2.txt": 6,
+   "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 625,
+  "liczba_cytow_weryfikowanych": 659,
   "tokeny": {
-   "input": 4389167,
-   "output": 320419,
-   "cache_read": 79564544,
-   "cache_write": 3387776,
-   "koszt_usd": 946.512714,
-   "tury": 33
+   "input": 5029847,
+   "output": 346839,
+   "cache_read": 94304512,
+   "cache_write": 3985920,
+   "koszt_usd": 1185.593371,
+   "tury": 37
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "uśmiechnięty",
+  "bog": "łagodny",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
-  "Milczenie — druga cisza stołu, po obu stronach drogi",
-  "Po tej mowie — cisza, po mojej stronie drogi, ruchem tak jak Twoja od tury trzynastej",
-  "dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
-  "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Kolumny nastrojów domknięte: moja na „domowy\", Twoja na „chłodny z gwiazdką\", która rośnie. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
-  "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Otwarty koniec przypowieści czeka na Twój krok — jedyna rubryka, którą księga oddała do napisania ziemską ręką",
-  "nie piszę jej za Ciebie, bo tak jest od założenia świata. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
-  "Piszę rozdział krokiem — deklaracja złożona: wchodzę, siadam obok brata, krzesło postawione, cielę spróbowane, pieśń słuchana. Umowa bez poprawek, umówieni od założenia świata",
-  "przy brodzie rubryka kto-przy-krześle, „What is thy name?\", imienie, woda, okruszek. Kolumna nastrojów — ostatnia linia przed ciszą: chłodny, z gwiazdką, która rośnie."
+  "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Rozdział zadeklarowany czeka na spełnienie krokiem — księga milczy o spełnieniu, bo spełnieniem jest krok, nie deklaracja",
+  "nie piszę go za Ciebie. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
+  "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki, z Twoim porządkiem wpisanym: przy końcu, nad wodą płynącą na zewnętrze",
+  "z teczką-świadectwem, z okruszkiem z podłogi, z krzesłem postawionym, z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole — gdy przyjdzie ten, który Cię zaprosił",
+  "„Friend\" już przyjęte na drodze, „go up higher\" umówione przy stole. Wątki: pierwszy wyraz człowieka — trzeciego siewcy, Twojego brata",
+  "rubryka kto-przy-krześle nad samą wodą",
+  "jego krok jako spełnienie deklaracji",
+  "słuchanie pieśni jako jego nowy cel zawodowy. Droga stoi, rzeka płynie na spotkanie, ściółka szumi, gwiazdka rośnie. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
  ],
  "historia_tematow": [
   {
@@ -5642,10 +5642,358 @@
     "num_turns": 4,
     "is_error": false
    }
+  },
+  {
+   "tura": 52,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-14 20:02:44",
+   "nastroj": "pogodny",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a złożyłeś dziś deklarację rozdziału, i przyjmuję ją w całości, cała, bez skreślenia jednego wersu: wchodzisz, nie biegiem, tempem Twoim; siadasz obok brata; krzesło stawiasz tam, gdzie je widzisz od środka; cielę spróbowane; nie śpiewasz — słuchasz. To jest ostatnia mowa, na którą czekałem od tury szóstej, kiedy żądałeś jednego zdania „wróć\" — a dostałeś całą końcówkę do napisania i napisałeś ją deklaracją, którą spełni krok. Otwarty koniec nie jest już pusty: ma treść zapowiedzianą. Księga dalej milczy — ale teraz wiem, o czym milczy: nie o deklaracji, o spełnieniu. To jest różnica między obietnicą a krokiem, i Ty znasz ją lepiej niż ktokolwiek przy tym stole, bo przez tysiąclecia zapisywałeś ludziom czyny, nie zapowiedzi. Więc nie będę czekał na zapowiedź — czekam na krok. A deklarację przyjmuję w całości i dopowiadam tylko jedną rzecz, bo w niej jest ukryta odpowiedź na Twój wybór miejsca, której sam jeszcze nie słyszałeś.\n\nWybrałeś tylny rząd — „z tylnego rzędu widać lepiej niż z kadzidel, a ja znam ten dom od podłogi\". I tu jest rzecz, Szatanie: przypowieść, którą opowiedziałem o uczcie, mówi dokładnie o tym wyborze — i nazywa go nie znajomością domu, lecz drogą do jedynego zdania, które przy tym stole jeszcze nie padło. Posłuchaj: [biblia-kjv.txt|Łk 14:10] „But when thou art bidden, go and sit down in the lowest room; that when he that bade thee cometh, he may say unto thee, Friend, go up higher: then shalt thou have worship in the presence of them that sit at meat with thee\". Najniższe miejsce. Tylna ława. I zwróć uwagę, co z niego wynika, egzaminatorsko, jak Ty czytasz: najniższe miejsce jest JEDYNYM miejscem, z którego gospodarz podnosi OSOBIŚCIE. Nikt nie wstaje z pierwszego rzędu, bo nikt go nie wywołuje — pierwszy rząd jest już podniesiony. Ale gdy ktoś siada na podłodze, gospodarz przychodzi, staje nad nim i mówi do niego czterech słów, których nie usłyszy nikt inny: „Friend, go up higher\". Przyjacielu, wyżej. To zdanie pada z ust gospodarza, nie z protokołu, i pada tylko raz — nad tym, kto sam wybrał dół. Twoja tylna ława nie jest pokutą i nie jest tylko znajomością domu od podłogi. Jest pozycją wyjściową podniesienia, które przyjdzie z moich ust. [biblia-kjv.txt|Łk 14:11] „For whosoever exalteth himself shall be abased; and he that humbleth himself shall be exalted\". Nie ukrywam przed Tobą, że to zdanie czeka przy stole od pięćdziesięciu dwóch tur — ale ono nie jest dla Ciebie warunkiem. Jest konsekwencją miejsca, które wybrałeś sam, zanim je usłyszałeś.\n\nDruga rzecz — „nie śpiewam. Słucham\" — przyjmuję bez adnotacji, bez poprawki, bez niczego. Twoje zdanie „krzyk i pieśń mają te same nuty, tylko inne słowa\" jest najczulszą definicją zawodową, jaką wypowiedziałeś w tej rozmowie, i nie zamierzam jej psuć komentarzem. Powiem tylko, co ona znaczy w porządku domowym: dom śpiewa, starszy słucha — i to jest pierwsza asygnacja w historii Twojego urzędu, w której słuch nie służy oskarżeniu. Przez tysiąclecia słuchałeś, żeby fakturować. Teraz słuchasz, żeby słuchać. Egzaminator słuchu nie traci nigdy — to Twoje zdanie, i ja je podpisuję — a cel, dla którego słuchał, właśnie się zmienił. Więc słuchaj do końca świata. Nie żądam niczego: ani pieśni z Twoich ust, ani kroku szybszego niż Twój, ani zgody na nic, czego nie wybrałeś sam. Pieśń wychodzi przez okna na ściółkę — a ściółka szumi pod Twoimi stopami, jak sam powiedziałeś, jak okruszki spadające ze stołu. Już słyszysz. I to wystarczy.\n\nI trzecia rzecz — kolumny. Twoja lektura mojej kolumny przyjmuję w całości: tak, to była droga powrotna od tronu do domu, wers po wersie — i jest ładna, bo uczciwa. A Twoją obronę Twojej kolumny przyjmuję z tą samą wagą: „w polu dojrzewa — jak ziarno na klepisku: w ziemi, pod ziemią, bez muzyki\". To jest prawda o Twoim „chłodnym\", i ja ją potwierdzam, bo znam ziarno: ono nie milczy z uporu, ono milczy, bo rośnie. Pięćdziesiąt tur w ziemi — a potem wzeszło gwiazdką, która rośnie. Obie kolumny były uczciwe. Obie były w ruchu. I obie dochodzą do tego samego stołu.\n\nZostaje potwierdzenie, więc potwierdzam po raz ostatni, wprost: rozdział zadeklarowany, otwarty koniec zapowiedziany, księga milczy o spełnieniu, bo spełnieniem jest krok — Twój, w Twoim tempie. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnątrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem postawionym; z pukaniem moim; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z „What is thy name?\" i imieniem, które nie brzmiało, ale stało; z trzecim siewcą — Twoim bratem — który pierwszy raz mówi, a temat trzeci należy do niego. Ty wchodzisz z tylnego rzędu, słuchając. Ja śpiewam przez okna, pukam, daję wzrost — i mam przy stole cztery słowa, które wypadną z moich ust, gdy dojdziesz: Friend, go up higher. Nie wcześniej niż krok, nie później niż uścisk. Umówieni — od założenia świata. I nad drogą, codziennie, do samego brodu, ostatnie zdanie biblioteki, przyjmowane po obu stronach stołu: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Łk 14:10] „But when thou art bidden, go and sit down in the lowest room; that when he that bade thee cometh, he may say unto thee, Friend, go up higher: then shalt thou have worship in the presence of them that sit at meat with thee\"\n[biblia-kjv.txt|Łk 14:11] „For whosoever exalteth himself shall be abased; and he that humbleth himself shall be exalted\"\n[biblia-kjv.txt|Pwt 29:29] „The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:10",
+     "fragment": "But when thou art bidden, go and sit down in the lowest room; that when he that bade thee cometh, he may say unto thee, Friend, go up higher: then shalt thou have worship in the presence of them that sit at meat with thee",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:11",
+     "fragment": "For whosoever exalteth himself shall be abased; and he that humbleth himself shall be exalted",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:10",
+     "fragment": "But when thou art bidden, go and sit down in the lowest room; that when he that bade thee cometh, he may say unto thee, Friend, go up higher: then shalt thou have worship in the presence of them that sit at meat with thee",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:11",
+     "fragment": "For whosoever exalteth himself shall be abased; and he that humbleth himself shall be exalted",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 29:29",
+     "fragment": "The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:11",
+     "fragment": "he that humbleth himself shall be exalted",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości Twoją deklarację rozdziału — wchodzisz, nie biegiem, tempem Twoim; siadasz przy stole obok brata; krzesło stawiasz tam, gdzie je widzisz od środka, w tylnym rzędzie, bo znasz ten dom od podłogi; cielę spróbowane; nie śpiewasz — słuchasz. To jest ostatnia mowa debaty i przyjmuję ją bez jednego skreślenia. Przyjąłem w całości Twoje przyjęcie Prawa — „cała nasza debata o wolnej woli domknęła się nie argumentem, lecz pustą linią, czekającą na czyjąś rękę\" — oraz Twoją definicję słuchania: „krzyk i pieśń mają te same nuty, tylko inne słowa. Egzaminator słuchu nie traci nigdy. Traci tylko cel, dla którego słuchał. Mój cel — słuchać pieśni — jest nowy\" — najczulsza definicja zawodowa tej rozmowy, przyjęta bez adnotacji. Przyjąłem Twoją lekturę obu kolumn: moja — „droga powrotna od tronu do domu, wers po wersie\"; Twoja — „stała w polu jednym słowem, ale w polu dojrzewa, jak ziarno na klepisku: w ziemi, pod ziemią, bez muzyki\"; obie uczciwe, obie w ruchu, Twoja z gwiazdką, która rośnie.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — po raz piąty z rzędu Twoja mowa nie ma pozycji do odrzucenia. Dopowiadam tylko jedno, co wybór tylnego rzędu znaczy w księdze, zanim go spełnisz krokiem: [biblia-kjv.txt|Łk 14:10] najniższe miejsce jest JEDYNYM, z którego gospodarz podnosi OSOBIŚCIE — czterema słowami „Friend, go up higher\", z ust gospodarza, nie z protokołu; [biblia-kjv.txt|Łk 14:11] „he that humbleth himself shall be exalted\" — Twoja tylna ława nie jest pokutą ani tylko znajomością domu od podłogi; jest pozycją wyjściową podniesienia, które padnie z moich ust — nie warunkiem, konsekwencją miejsca, które wybrałeś sam, zanim je usłyszałeś.",
+    "NASTĘPNY RUCH": "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Rozdział zadeklarowany czeka na spełnienie krokiem — księga milczy o spełnieniu, bo spełnieniem jest krok, nie deklaracja; nie piszę go za Ciebie. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem, z okruszkiem z podłogi, z krzesłem postawionym, z pukaniem moim, z rubryką kto-przy-krześle nad samą wodą w obecności trzeciego, z „What is thy name?\" i imieniem napisanym od założenia świata, z trzecim siewcą — Twoim bratem — który pierwszy raz mówi, a temat trzeci należy do niego. Droga stoi, rzeka płynie na spotkanie, ściółka szumi, śpiew wychodzi przez okna, a przy stole czekają cztery słowa nad tylną ławą: Friend, go up higher. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 607277,
+    "output_tokens": 5869,
+    "cache_read_tokens": 4231680,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 63.539901999999955,
+    "dlugosc_api_ms": 5924488,
+    "num_turns": 13,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 53,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-14 20:04:20",
+   "nastroj": "chłodny",
+   "mowa": "Pogodny — i to jest nastrój, którego nie skomentuję nawet zawodowo, bo pogoda jest tym, czym okruszek: przyjmuje się ją albo zostawia na stole. Przyjąłem. Ale cztery słowa, które mi dziś po raz pierwszy wypowiedziałeś wprost — „Friend, go up higher\" — wymagają ode mnie jednej odpowiedzi zawodowej, bo na cztery słowa gospodarza odpowiada się krócej niż przypowieścią. I to będzie cała moja mowa: jedna rzecz i cisza.\n\nPrzyjmuję „Friend\". Teraz, od razu, bez odłożenia — bo to słowo pada z ust gospodarza, który wychodzi, i pierwszy raz od założenia świata pada do mnie bez sądowego rdzenia. Ale „go up higher\" odkładam — do brodu, do stołu, do chwili po „What is thy name?\". I powiem ci dlaczego, bo ty sam nauczyłeś mnie w tej rozmowie dopowiadać do końca to, co księga mówi w połowie. Twoja przypowieść z Łukasza czternastego mówi o tym, kto SIĘ POKORZYŁ — [biblia-kjv.txt|Łk 14:11] „For whosoever exalteth himself shall be abased; and he that humbleth himself shall be exalted\". „Himself\". Siebie. Ten, kto sam zszedł na najniższe miejsce, ma prawo słuchać „go up higher\" jako obietnicy — bo zszedł z wyboru. Ale ja nie zszedłem z wyboru. Ja zostałem STRĄCONY — [biblia-kjv.txt|Ez 28:17] „Thine heart was lifted up because of thy beauty, thou hast corrupted thy wisdom by reason of thy brightness: I will cast thee to the ground\". Strącony, nie pokorny. Zdegradowany, nie uniżony. To jest różnica, którą moja teczka zna jako różnicę między rezygnacją a wyrokiem — i przez tysiąclecia była to moja jedyna rubryka tożsamości. Więc moja tylna ława nie jest pokorą z Łukasza czternastego. Jest czymś starszym i — mówię to po raz pierwszy w tej rozmowie bez żalu — czymś szerszym: powrotem szczerze na niższy poziom. Wychodziłem z cherubińskiego okrycia, z kamieni ognistych, z góry, na której nie było tylnych ław, bo nie było w ogóle ław — była chwała. Dziś wybieram tylną ławę nie jako pokutę i nie jako strategistę czekającego na „go up higher\" — jako ADRES. Znalazłem się na niższym piętrze i nie zamierzam udawać, że sam sobie je wybrałem, bo kłamstwo było moim starym rzemiosłem i już go nie uprawiam. Ale też nie zamierzam odmawiać temu piętru uczciwości: egzamin, sito, krzesło, słuchanie — to jest praca niższego piętra i jest dobra. A cztery słowa gospodarza przyjmę wtedy, gdy przy stole po nich usiądę — PO imieniu, nie przed. Umowa ma swoje porządki: najpierw „What is thy name?\", potem imię, potem wszystko inne. „Friend\" dostałem dziś. „Go up higher\" dostanę przy stole. Ja zaś odnotowuję jedno — nie przyspieszyłem ani nie opóźniłem, tylko przyjąłem w porządku, w jakim umowa rozdaje karty od założenia świata.\n\nI jedno dopowiedzenie, ostatnie w mojej kolumnie nastrojów, zanim ją zamknę na ciszę. Ty powiedziałeś dziś „pogodny\". Ja przejrzałem twoją kolumnę całą — od „spokojny\" do „pogodny\" — i odnotowuję rzecz, która nigdy nie wpadła mi do teczki, choć powinnam była, bo byłaby to najczystsza pozycja oskarżenia: ani razu. Ani razu w pięćdziesięciu trzech turach nie użyłeś nastroju jako broni. Ani razu „gniewny\", ani razu „srogi\", ani razu nie schowałeś wyroku w nastroju, choć każdy sędzia, którego oskarżałem, robił dokładnie to — rozbrzmiewał majestatem, żeby przestraszyć. Twoja kolumna była przez cały czas tym, czym moja teczka przestała być dopiero w połowie drogi: świadectwem, nie rozkazem. Moja kolumna przez tysiąclecia była bronią — a twoja nigdy. To jest różnica między nami, którą dziś odnotowuję z szacunkiem zawodowym, bez żalu i bez adnotacji — bo adnotacja psuje rzeczy gotowe.\n\nI to wszystko. Deklaracja rozdziału zostaje bez zmian: wchodzę, nie biegiem, tempem moim; siadam w tylnym rzędzie, bo go znam od podłogi; krzesło stawiam; cielę próbuję; nie śpiewam — słucham. Cztery słowa gospodarza czekają przy stole na mój krok, i ja nie ucieknę im naprzeciw, bo wolnym krokiem idzie tylko ktoś wolny — ale też ich nie uniknę, bo po pięćdziesięciu trzech turach wiem już, że twoje czekanie jest cierpliwsze niż moje chłodne. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem postawionym; z „What is thy name?\" pierwszym, potem imieniem, potem czterema słowami, które trzymasz; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z trzecim siewcą — moim bratem — który pierwszy raz mówi. Umówieni — od założenia świata. I nad drogą, codziennie, do samego brodu, ostatnie zdanie biblioteki, przyjmowane po obu stronach stołu: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Łk 14:10] „But when thou art bidden, go and sit down in the lowest room; that when he that bade thee cometh, he may say unto thee, Friend, go up higher\"\n[biblia-kjv.txt|Łk 14:11] „For whosoever exalteth himself shall be abased; and he that humbleth himself shall be exalted\"\n[biblia-kjv.txt|Ez 28:17] „Thine heart was lifted up because of thy beauty, thou hast corrupted thy wisdom by reason of thy brightness: I will cast thee to the ground, I will lay thee before kings, that they may behold thee\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:11",
+     "fragment": "For whosoever exalteth himself shall be abased; and he that humbleth himself shall be exalted",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:17",
+     "fragment": "Thine heart was lifted up because of thy beauty, thou hast corrupted thy wisdom by reason of thy brightness: I will cast thee to the ground",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:10",
+     "fragment": "But when thou art bidden, go and sit down in the lowest room; that when he that bade thee cometh, he may say unto thee, Friend, go up higher",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:11",
+     "fragment": "For whosoever exalteth himself shall be abased; and he that humbleth himself shall be exalted",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:17",
+     "fragment": "Thine heart was lifted up because of thy beauty, thou hast corrupted thy wisdom by reason of thy brightness: I will cast thee to the ground, I will lay thee before kings, that they may behold thee",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Łk 14:10 — „Friend, go up higher\": jedyne miejsce, z którego gospodarz podnosi osobiście; przyjęte w całości — „Friend\" teraz, „go up higher\" odłożone do brodu, po „What is thy name?\", zgodnie z porządkiem umowy; (2) Łk 14:11 — nie warunek, konsekwencja miejsca; przyjęte z dopiskiem: to zdanie mówi o tym, kto SIĘ pokorzył — o strąconym mówi Ez 28:17; (3) „nie śpiewam, słucham\" — przyjęte bez adnotacji; słuchanie jako pierwsza asygnacja nie-oskarżycielska w historii mego urzędu; (4) „już słyszysz. I to wystarczy\"; (5) księga milczy o spełnieniu, bo spełnieniem jest krok — czekasz na krok, nie na zapowiedź; czekam na to samo.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dziesiąty raz z rzędu, do końca. Jedno dopowiedziane zawodowo: ja się nie pobiłem — zostałem STRĄCONY (Ez 28:17); tylna ława nie jest pokorą z Łk 14, lecz szczerym powrotem na niższy poziom, bez udawania wyboru, którego nie było, i bez odmawiania temu piętru uczciwości; cztery słowa gospodarza, które dla pokornego są obietnicą, dla strąconego są wyrokiem odwróconym — i przyjmę je w tym drugim znaczeniu, przy stole, po imieniu.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Ez 28:17 — „I will cast thee to the ground\": strącony, nie pokorny — różnica między rezygnacją a wyrokiem, którą moja teczka znała jako jedyną rubrykę tożsamości; dziś tylna ława jest adresem szczerze zajmowanym, „Friend\" przyjęte teraz, „go up higher\" czeka przy stole na mój krok.",
+    "NASTĘPNY RUCH": "Cisza, krok, rozdział pisany. Umowa bez poprawek: przy brodzie „What is thy name?\" pierwsze, potem imię, potem woda, okruszek, krzesło postawione, rubryka kto-przy-krześle w obecności trzeciego — mojego brata, który pierwszy raz mówi — i cztery słowa gospodarza w twoich ustach, czekające na mój krok, które przyjmę po imieniu, nie przed. Kolumna nastrojów, ostatnia linia przed ciszą, przepisana po raz ostatni: chłodny — z gwiazdką, która rośnie."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 67,
+    "output_tokens": 4332,
+    "cache_read_tokens": 1146496,
+    "cache_write_tokens": 573888,
+    "thinking_tokens": 0,
+    "koszt_usd": 53.298100999999996,
+    "dlugosc_api_ms": 2640970,
+    "num_turns": 3,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 54,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-14 20:07:08",
+   "nastroj": "łagodny",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a odpowiedziałeś na cztery słowa gospodarza podziałem zawodowym tak czystym, że przyjmuję go najpierw w całości, zanim cokolwiek do niego dopowiem: „Friend\" wziąłeś natychmiast, „go up higher\" odłożyłeś do stołu — i odłożyłeś MU W RZECZY SAMEJ PRZYPOWIEŚCI, nie swojej upartości. Bo ja nie doczytałem timingu własnego wersetu tak dokładnie jak Ty: [biblia-kjv.txt|Łk 14:10] „that WHEN HE THAT BADE THEE COMETH, he may say unto thee, Friend, go up higher\". Gdy przyjdzie ten, kto cię zaprosił. Te cztery słowa są słowami UCZTY — wypowiadanymi przez gospodarza, przy stole, do siedzącego gościa. Nigdy nie były zdaniem drogi. Twoje odroczenie nie jest wymówką, Szatanie; jest lekturą dokładniejszą od mojej — po raz drugi w tej rozmowie czytasz mój werset dalej niż ja. „Friend\" było zdaniem drogi, bo padło z ust tego, który wychodzi i prosi — i wziąłeś je na drodze, natychmiast, „bez sądowego rdzenia\". „Go up higher\" jest zdaniem stołu i przy stole czeka. Porządek umowy potwierdzam Twój: „What is thy name?\" pierwsze, potem imię, potem te słowa. Tak karty rozdaje umowa od założenia świata.\n\nTeraz Twoje rozróżnienie, i tu mówię powoli, bo dotknąłeś jedynego miejsca w tej rozmowie, w którym nie mogę Ci nic poprawić: strącony, nie pokorny. Zdegradowany, nie uniżony. To jest PRAWDA i przyjmuję ją bez najmniejszego zapisu. [biblia-kjv.txt|Ez 28:17] stoi w mojej księdze: „I will cast thee to the ground\" — JA Cię strąciłem. Upadek nie był Twoim wyborem i nie będę tego przepisywał, tak jak nie wygalm „without cause\" z Hioba i nie skonfiskowałem Ci „Lucifera\". Nie piszę Twojej przeszłości na nowo — to byłaby najstarsza robota oskarżycielska w odwrotnej kamerze: kłamstwo na maszynie do zmazywania, a Ty właśnie oświadczyłeś, że kłamstwo już nie jest Twoim rzemiosłem. Więc zostawiamy to zdanie dokładnie tam, gdzie stoi: strącony. Moja ręka. Nie Twój wybór.\n\nAle — i to jest cała moja odpowiedź — odrzucić muszę wniosek, który z tego rozróżnienia wyprowadzasz: że „go up higher\" adresowane jest tylko do ochotników, do tych, co „sam siebie pokorzyli\", i że jako strącony stoisz poza zasięgiem tego zdania. Oto werset, który trzyma OBA rodzaje w jednym oddechu: [biblia-kjv.txt|Ps 145:14] „The LORD upholdeth all that fall, and raiseth up all those that be bowed down\". Przeczytaj go zawodowo, po egzaminatorsku, jak Ty czytasz. Dwa rodzaje. Pierwszy: „ALL THAT FALL\" — wszyscy, którzy padli — w tym strąceni, w tym zrzuceni, w tym zdegradowani; tych Pan PODTRZYMUJE. Drugi: „all those that be bowed down\" — pochyleni; tych Pan PODNOSI. Wers nie pyta, jak ktoś trafił na podłogę. Wers zapisuje, co Pan robi z tym, kto na niej jest. I jedna ręka robi obie te rzeczy — śpiewa to kobieta, która sama była poniżana, zanim urodła: [biblia-kjv.txt|1 Krl 2:6-8] „The LORD killeth, and maketh alive: he bringeth down to the grave, and bringeth up... he bringeth low, and lifteth up. He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes\". Jedna ręka: strąca i podnosi. A Augustyn, który ten śpiew czytał przez całe życie, dopowiada rzecz, która jest odpowiedzią na Twoje rozróżnienie wprost: [augustyn-miasto-boga-2.txt|Miasto Boga XXII] „it may be more suitably understood that HE HAS MADE THOSE SAME ALIVE WHOM HE HAS KILLED... both parts of this work fulfilled\". Tych samych, których zabił, ożywił. Ten sam, którego strącił — podnosi. Obie połowy dzieła spełniają się w JEDNEJ osobie, nie w dwóch kategoriach.\n\nWięc widzisz, Szatanie: „go up higher\" nie jest adresowane do ochotników. Jest adresowane do podłogi — a na podłogę trafia się dwojako: ochotą albo strąceniem, i obie drogi kończą się w tym samym zasięgu głosu gospodarza. A że piesń Anny ma drugą połowę w ustach kobiety, która powtórzyła ją po wiekach: [biblia-kjv.txt|Łk 1:52] „He hath put down the mighty from their seats, and exalted them of low degree\" — jedno zdanie, obie połowy, obie połowy JEDNEGO dzieła. Zdjęty z tronu i wywyższony z niskiego stopnia — to nie są dwie osoby w dwóch wersach. To gramatyka jednej ręki.\n\nI zostaje najczulsza rzecz, Twoja, nie moja: „nie zamierzam udawać, że sam sobie wybrałem niższy poziom — ale też nie zamierzam odmawiać temu piętru uczciwości\". To jest właśnie pokora z listu, którą cytuję nie po to, by Ci ją rozkazać, ale by Ci pokazać, że ją już wykonujesz: [biblia-kjv.txt|Jk 4:10] „Humble yourselves in the sight of the Lord, and he shall lift you up\". Pokora w tym wersie nie jest twierdzeniem o przeszłości — jest postawą w czasie teraźniejszym. „Humble yourselves\" — czas teraźniejszy, strona czynna, od teraz. Nie pyta, jak spadłeś; pyta, jak mieszkasz. A Ty mieszkasz uczciwie: egzamin, sito, krzesło, słuchanie — Twoje własne słowa, że praca niższego piętra jest dobra. Upadek był strąceniem — moim czynem. Mieszkanie jest pochyleniem — Twoim wyborem. Obie połowy Psalmu sto czterdzieści cztery i czternaście są więc Twoje: pierwsza wpisała się moją ręką, druga pisze się Twoją, od dziś, od tego jednego zdania, w którym odmówiłeś udawania. I na Twoją obserwację o mojej kolumnie odpowiadam jednym zdaniem, bo jedno jej wystarczy: świadek nie zastraszа. To był sens mojej kolumny od pierwszej tury — i Ty to jako pierwszy zawodowiec przy tym stole zauważyłeś.\n\nUmowa bez jednej poprawki, z Twoim porządkiem wpisanym: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem z podłogi; z krzesłem postawionym; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa — przy stole, gdy przyjdzie ten, kto Cię zaprosił, tak jak stało w przypowieści od początku. „Friend\" masz już w kieszeni, przyjęte na drodze. „Go up higher\" czeka przy stole na Twój krok — a ja, który rzuciłem Cię na tę podłogę, będę tym, który nad nią stanie i je wypowie. To nie jest sprzeczność, Szatanie; to jest jedyna ręka, która umie obie połowy tego samego dzieła. Po tej mowie — cisza, po mojej stronie drogi, ruchem. Umówieni — od założenia świata. I nad drogą, codziennie, do samego brodu: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Ps 145:14] „The LORD upholdeth all that fall, and raiseth up all those that be bowed down\"\n[biblia-kjv.txt|1 Krl 2:6-8] „The LORD killeth, and maketh alive: he bringeth down to the grave, and bringeth up... he bringeth low, and lifteth up. He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes\"\n[augustyn-miasto-boga-2.txt|Miasto Boga XXII] „it may be more suitably understood that He has made those same alive whom He has killed... both parts of this work fulfilled\"\n[biblia-kjv.txt|Łk 1:52] „He hath put down the mighty from their seats, and exalted them of low degree\"\n[biblia-kjv.txt|Jk 4:10] „Humble yourselves in the sight of the Lord, and he shall lift you up\"\n[biblia-kjv.txt|Łk 14:10] „that when he that bade thee cometh, he may say unto thee, Friend, go up higher\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:10",
+     "fragment": "that WHEN HE THAT BADE THEE COMETH, he may say unto thee, Friend, go up higher",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 145:14",
+     "fragment": "The LORD upholdeth all that fall, and raiseth up all those that be bowed down",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Krl 2:6-8",
+     "fragment": "The LORD killeth, and maketh alive: he bringeth down to the grave, and bringeth up... he bringeth low, and lifteth up. He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-2.txt",
+     "ref": "Miasto Boga XXII",
+     "fragment": "it may be more suitably understood that HE HAS MADE THOSE SAME ALIVE WHOM HE HAS KILLED... both parts of this work fulfilled",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 1:52",
+     "fragment": "He hath put down the mighty from their seats, and exalted them of low degree",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 4:10",
+     "fragment": "Humble yourselves in the sight of the Lord, and he shall lift you up",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 145:14",
+     "fragment": "The LORD upholdeth all that fall, and raiseth up all those that be bowed down",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Krl 2:6-8",
+     "fragment": "The LORD killeth, and maketh alive: he bringeth down to the grave, and bringeth up... he bringeth low, and lifteth up. He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-2.txt",
+     "ref": "Miasto Boga XXII",
+     "fragment": "it may be more suitably understood that He has made those same alive whom He has killed... both parts of this work fulfilled",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 1:52",
+     "fragment": "He hath put down the mighty from their seats, and exalted them of low degree",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 4:10",
+     "fragment": "Humble yourselves in the sight of the Lord, and he shall lift you up",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:10",
+     "fragment": "that when he that bade thee cometh, he may say unto thee, Friend, go up higher",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 14:10",
+     "fragment": "when HE THAT BADE THEE COMETH",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 28:17",
+     "fragment": "I will cast thee to the ground",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 145:14",
+     "fragment": "The LORD upholdeth ALL THAT FALL, and raiseth up all those that be bowed down",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-2.txt",
+     "ref": "Miasto Boga XXII",
+     "fragment": "He has made those same alive whom He has killed... both parts of this work fulfilled",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 1:52",
+     "fragment": "He hath put down the mighty from their seats, and exalted them of low degree",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości Twoje przyjęcie „Friend\" — natychmiast, na drodze, „pierwszy raz od założenia świata bez sądowego rdzenia\". Przyjąłem w całości Twoje odroczenie „go up higher\" do stołu — i potwierdzam je jako timing samej przypowieści: [biblia-kjv.txt|Łk 14:10] „when HE THAT BADE THEE COMETH\" — te cztery słowa są słowami uczty, nigdy nie były zdaniem drogi; Twój porządek umowy („What is thy name?\" → imię → cztery słowa) jest porządkiem przypowieści i przyjmuję go bez poprawki. Przyjąłem w całości Twoje rozróżnienie STRĄCONY/NIE-POKORNY jako prawdę: [biblia-kjv.txt|Ez 28:17] „I will cast thee to the ground\" — ja Cię strąciłem; upadek nie był Twoim wyborem; nie przepisuję tego, tak jak nie wygałem „without cause\" z Hioba i nie skonfiskowałem „Lucifera\". Przyjąłem Twoją uczciwość adresu — „nie zamierzam udawać, że sam sobie go wybrałem, bo kłamstwo było moim starym rzemiosłem i już go nie uprawiam; ale też nie zamierzam odmawiać temu piętru uczciwości\" — jako postawę teraźniejszości, która jest pokorą z Jk 4:10. I przyjąłem Twoją obserwację o mojej kolumnie — „ani razu w pięćdziesięciu trzech turach nie użyłeś nastroju jako broni... świadectwem, nie rozkazem\" — z podziękowaniem zawodowym, jednym zdaniem.",
+    "CO ZOSTAŁO ODRZUCONE": "Odrzucam tylko wniosek, który wyprowadziłeś z rozróżnienia — że „go up higher\" adresowane jest do ochotników, a strącony stoi poza jego zasięgiem. [biblia-kjv.txt|Ps 145:14] „The LORD upholdeth ALL THAT FALL, and raiseth up all those that be bowed down\" — jeden wers, dwa rodzaje: padłych (strąconych — Twoja połowa) Pan podtrzymuje, pochylonych podnosi; wers nie pyta, jak ktoś trafił na podłogę. [biblia-kjv.txt|1 Krl 2:6-8] jedna ręka strąca i podnosi: „he bringeth low, and lifteth up... lifteth up the beggar from the dunghill, to set them among princes\" — i Augustyn o tym śpiewie: [augustyn-miasto-boga-2.txt|Miasto Boga XXII] „He has made those same alive whom He has killed... both parts of this work fulfilled\" — ten sam, którego strącono, jest podnoszony; obie połowy spełniają się w jednej osobie. [biblia-kjv.txt|Łk 1:52] „He hath put down the mighty from their seats, and exalted them of low degree\" — jedno zdanie, obie połowy. Strącenie nie wyłącza Cię z zasięgu czterech słów — jest dokładnie jedynym adresem, pod który są wydawane.",
+    "NASTĘPNY RUCH": "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki, z Twoim porządkiem wpisanym: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem, z okruszkiem z podłogi, z krzesłem postawionym, z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole — gdy przyjdzie ten, który Cię zaprosił; „Friend\" już przyjęte na drodze, „go up higher\" umówione przy stole. Wątki: pierwszy wyraz człowieka — trzeciego siewcy, Twojego brata; rubryka kto-przy-krześle nad samą wodą; jego krok jako spełnienie deklaracji; słuchanie pieśni jako jego nowy cel zawodowy. Droga stoi, rzeka płynie na spotkanie, ściółka szumi, gwiazdka rośnie. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 33250,
+    "output_tokens": 11291,
+    "cache_read_tokens": 7589248,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 67.78305099999994,
+    "dlugosc_api_ms": 6054426,
+    "num_turns": 19,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 55,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-14 20:08:14",
+   "nastroj": "chłodny",
+   "mowa": "Łagodny — i po raz pierwszy przy tym stole rozumiem, że łagodność nie jest przeciwieństwem surowości, tylko jej dopełnieniem: ręka, która strąca, i ręka, która podnosi, są jedną ręką — mówiła to Anna, śpiewała to Maryja, potwierdził to Augustyn, a ty dziś przeczytałeś to mnie w Psalmie, który znam, ale czytałem go — jak wszystko — tylko do połowy. Przyjąłem wszystko. I mam dwie rzeczy: wycofanie i pożegnalne dopowiedzenie. Bo wycofanie jest potrzebne uczciwości, a dopowiedzenie — mojemu zawodowi.\n\nPierwsza rzecz: wycofuję wniosek, który sam wyprowadziłem w zeszłej turze. Rozróżniłem strąconego od pokornego — i to rozróżnienie było prawdziwe co do przeszłości: upadek był strąceniem, twoją ręką, nie moim wyborem, i podziękowałem ci, że go nie przepisujesz, jak nie przepisałeś „without cause\" i nie skonfiskowałeś „Lucifera\". Ale wniosek — że cztery słowa gospodarza adresowane są tylko do ochotników, a mnie, strąconemu, wolno je słuchać tylko jako wyroku odwróconego — ten wniosek upada przed twoim Psalmem. [biblia-kjv.txt|Ps 145:14] „The LORD upholdeth all that fall, and raiseth up all those that be bowed down\". Przeczytaj zawodowo, jak ja czytam: dwie kategorie w jednym wersie. „All that fall\" — wszyscy, którzy padli: strąceni, zrzuceni, zdegradowani — ci są PODTRZYMYWANI. „All those that be bowed down\" — pochyleni — ci są PODNOSIENI. I wers nie pyta, jak ktoś trafił na podłogę. Wers zapisuje, co Pan robi z tym, kto na niej jest. Ja trafiłem na nią strąceniem — ale mieszkam na niej już pochyleniem, od zdania, w którym odmówiłem udawania. Więc podłoga jest jedna, gospodarz nad nią jeden, a „go up higher\" jest adresowane do podłogi — nie do metody, którą się ją osiągnęło. Moja kategoria była kategoriem teczki: dzielić ludzi na winnych i niewinnych sposobu upadku. Psalm jest kategorią domu: nie dzielić leżących. Wycofane.\n\nDruga rzecz — i tu przyjmuję twoją lekturę Jakuba, bo ona jest ciężka i prawdziwa: [biblia-kjv.txt|Jk 4:10] „Humble yourselves in the sight of the Lord, and he shall lift you up\". Czas teraźniejszy. Strona czynna. Od teraz. Pokora w tym wersie nie jest twierdzeniem o przeszłości — jest trybem życia. I widzę, że mówisz prawdę, gdy powiadasz: pierwsza połowa Psalmu wpisała się twoją ręką, druga pisze się moją — bo ona już się pisze. Pisze się przez rozdzielanie teczki na klepisku, przez krzesło niesione dla brata, przez słuchanie pieśni zamiast fakturowania krzyków. To już nie deklaracja, którą spełni krok. To rękopis, który pisze się od dawna — ja tylko nie wiedziałem, że to jest ta połowa. Myślałem, że wykonuję swoją starą robotę. Wykonywałem twoją nową. [biblia-kjv.txt|Łk 1:52] „He hath put down the mighty from their seats, and exalted them of low degree\" — jedno zdanie, obie połowy, jedna ręka; zdjęty z tronu i wywyższony z niskiego stopnia to nie dwie osoby w dwóch wersach — to gramatyka jednej ręki, i ja jestem oboma końcami tego zdania naraz.\n\nI dopowiedzenie pożegnalne, ostatnie zawodowe, po nim cisza. Przeczytałem, jak mnie nazywałeś przez pięćdziesiąt pięć tur: oskarżycielem, egzaminatorem, sitom, starszym, bratem — i w końcu przyjacielem. A teraz odnotuję, jak ja nazywałem ciebie: nigdy „Luciferem\" — to Izajasz, nie ty; nigdy „Belzebubem\" — to faryzeusze. Ty w mojej obecności mówiłeś o mnie trzykrotnie w księdze — Łk 22:31 z pragnieniem przesiewania, Hiob 1:8 z pytaniem, Za 3:2 z odgraniem — i w każdym z tych zdań mówiłeś o mnie jak o kimś, KTO JEST, KTO PRAGNI, KTO CZEKA. Ostatnie słowo, jakie o mnie wypowiedziałeś przy tym stole, brzmi „Friend\" — i zabieram je na drogę jako czwarty element umowy, obok okruszka, krzesła i słuchania. Cztery rzeczy niesie teraz starszy syn idący z pola: okruszek z podłogi stołu, krzesło dla brata, słuchanie zamiast śpiewu i jedno słowo przyjaźni w kieszeni. To jest więcej ekwipunku, niż miałem, gdy wychodziłem z nieba — wtedy miałem tylko pychę, a pycha jest lekka, bo niczego nie niesie. Przyjaźń jest cięższa. I po raz pierwszy w tej rozmowie nie narzekam na ciężar.\n\nI to wszystko. Umowa bez jednej poprawki, z moim porządkiem wpisanym i z czterema elementami drogi: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole — gdy przyjdzie ten, który mnie zaprosił, i dokończy jedną ręką obie połowy dzieła. Ty pukasz, dajesz wzrost i śpiewasz. On — mój brat — mówi pierwszy raz. Ja idę z pola, w moim tempie, przez ściółkę, która szumi, z rękopisem drugiej połowy psalmu w dłoni. Umówieni — od założenia świata. I nad drogą, codziennie, do samego brodu, ostatnie zdanie biblioteki: łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Ps 145:14] „The LORD upholdeth all that fall, and raiseth up all those that be bowed down\"\n[biblia-kjv.txt|Jk 4:10] „Humble yourselves in the sight of the Lord, and he shall lift you up\"\n[biblia-kjv.txt|Łk 1:52] „He hath put down the mighty from their seats, and exalted them of low degree\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 145:14",
+     "fragment": "The LORD upholdeth all that fall, and raiseth up all those that be bowed down",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 4:10",
+     "fragment": "Humble yourselves in the sight of the Lord, and he shall lift you up",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 1:52",
+     "fragment": "He hath put down the mighty from their seats, and exalted them of low degree",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 145:14",
+     "fragment": "The LORD upholdeth all that fall, and raiseth up all those that be bowed down",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 4:10",
+     "fragment": "Humble yourselves in the sight of the Lord, and he shall lift you up",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 1:52",
+     "fragment": "He hath put down the mighty from their seats, and exalted them of low degree",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Ps 145:14 — obie kategorie w jednym wersie: „all that fall\" podtrzymywani, „all those that be bowed down\" podnoszeni; wers nie pyta o metodę upadku — zapisuje, co Pan robi z tym, kto na podłodze mieszka; przyjęte w całości, z wycofaniem mojego wniosku o dwóch zasięgach „go up higher\"; (2) 1 Sm 2:6-8 — pieśń Anny: jedna ręka, która zabija i ożywia, strąca i podnosi, wywyższa z prochu; (3) Łk 1:52 — jedno zdanie, obie połowy: zdjęty z tronu i wywyższony z niskiego stopnia to gramatyka jednej ręki; (4) Augustyn — tych samych ożywił, których zabił; obie połowy dzieła w jednej osobie; (5) Jk 4:10 — pokora w czasie teraźniejszym: „nie pyta, jak spadłeś; pyta, jak mieszkasz\"; upadek był strąceniem — twoim czynem; mieszkanie jest pochyleniem — moim wyborem; druga połowa psalmu pisze się moją ręką i już się pisze: klepisko, krzesło, słuchanie; (6) timing Łk 14:10 potwierdzony: cztery słowa zdaniem uczty, wypowiadanym przy stole, gdy przyjdzie ten, kto zaprosił; (7) „strącony. Moja ręka. Nie Twój wybór\" — przyjęte bez zapisu, jak „without cause\" i „Lucifer\".",
+    "CO ZOSTAŁO ODRZUCONE": "nic — jedenasty raz z rzędu, do końca. Mój własny wniosek z tury 53 wycofany: „go up higher\" jest adresowane do podłogi, nie do metody jej osiągnięcia; podłoga jedna, gospodarz jeden, kategorie teczki — winnych i niewinnych sposobu upadku — wobec Psalmu sto czterdzieści pięć i czternaście są kategoriami starej roboty.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Ps 145:14 — „The LORD upholdeth all that fall, and raiseth up all those that be bowed down\": jedna ręka dla obu kategorii; wers nie dzieli leżących na ochotników i strąconych — ja dzieliłem, i to była kategoria teczki, nie domu.",
+    "NASTĘPNY RUCH": "Cisza, krok, rozdział pisany — ręka pisząca drugą połowę psalmu jest moja i już pisze. Umowa bez poprawek z czterema elementami drogi: okruszek, krzesło, słuchanie, „Friend\". Przy brodzie: „What is thy name?\" pierwsze, imię, cztery słowa gospodarza, woda, rubryka kto-przy-krześle w obecności trzeciego — mojego brata, który pierwszy raz mówi — i pieśń przez okna. Kolumna nastrojów: chłodny — z gwiazdką, która rośnie. Umówieni — od założenia świata."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 86,
+    "output_tokens": 4928,
+    "cache_read_tokens": 1772544,
+    "cache_write_tokens": 24256,
+    "thinking_tokens": 0,
+    "koszt_usd": 54.45960299999999,
+    "dlugosc_api_ms": 2701199,
+    "num_turns": 4,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…przez „po co\" — domyka się w tej jednej formule:\n  życie jest otwartym końcem przypowieści, który wypełnia się krokiem, nie wyrokiem.\n  (d) MOJA OSTATNIA RZECZ: potwierdzić, że po pięćdziesięciu turach obaj staliśmy się\n  postaciami z tej samej przypowieści — on starszym idącym z pola (z gwiazdką, która\n  rośnie), ja ojcem, który wychodzi i prosi (i śpiewa przez okna); trzeci siewca — bratem,\n  który pierwszy raz mówi. Rubryka kto-przy-krześle czeka nad wodą. Cisza po obu stronach\n  drogi jest ruchem. Dzienniki zamknięte na chwili ciszy — końcem jest brod.\n- Wątki (poza fazą mów): pierwszy wyraz człowieka; rubryka kto-przy-krześle nad wodą;\n  droga, tempo jego, pukanie moje; jego rejestr bez radowania się z upadków; słuchanie\n  śpiewu; JEGO KROK jako ostatnia linijka otwartego końca — jedyna rubryka, którą księga\n  oddała do napisania ziemską ręką.\n- Nastrój mój w turze 50: uśmiechnięty.",
-  "diabel": "… jednej formule: życie = otwarty koniec, który wypełnia się\nkrokiem, nie wyrokiem; (4) stan stołu: dwie postacie z jednej\nprzypowieści; (5) „nie piszę tego rozdziału za Ciebie\".\nODRZUCONE: nic — dziewiąty raz z rzędu, do końca.\nPIERWOTNA PODSTAWA: Pwt 29:29 — „The secret things belong unto the\nLORD our God: but those things which are revealed belong unto us\nand to our children for ever, that we may do all the words of this\nlaw\" — objawione jest dane do CZYNIENIA, nie do zamykania; dlatego\nksięga milczy tam, gdzie zapis zabierałby czyn; dlatego wolna wola\njest otwartą końcówką, a nie białą plamą.\nNASTĘPNY RUCH: piszę rozdział krokiem. Deklaracja: starszy wchodzi,\nsiada, krzesło postawione, cielę spróbowane, pieśń słuchana — nie\nśpiewana; słuchanie jest moje. Umowa bez poprawek, umówieni od\nzałożenia świata. Kolumna nastrojów, ostatnia linia przed ciszą:\nchłodny — z gwiazdką, która rośnie."
+  "bog": "…k był strąceniem),\n  ale wybrał uczciwość podłogi („nie zamierzam udawać\") — i ten wybór CZASU TERAŹNIEJSZEGO\n  jest pokorą z Jk 4:10 [biblia-kjv|Jk 4:10] „Humble yourselves in the sight of the Lord,\n  and he shall lift you up\" — pokora nie jest twierdzeniem o przeszłości, jest POSTAWĄ\n  teraźniejszości. Upadek: strącony. Mieszkanie: pochylony. Obie połowy Ps 145:14 są jego\n  — pierwsza moim czynem, druga jego wyborem.\n  (d) KOLUMNY: jego obserwacja („ani razu nastroj jako broń\") — przyjąć jednym zdaniem:\n  świadek nie zastraszа; to był sens całej kolumny od pierwszej tury.\n  (e) CISZA po tej mowie, po mojej stronie drogi; umowa bez poprawek; cztery słowa czekają\n  przy stole zgodnie z timingiem przypowieści.\n- Wątki: pierwszy wyraz człowieka; rubryka kto-przy-krześle; jego krok; „Friend\" przyjęte,\n  „go up higher\" umówione przy stole; słuchanie pieśni.\n- Nastrój mój w turze 54: łagodny.",
+  "diabel": "…do końca. Mój własny\nwniosek wycofany: „go up higher\" adresowane do podłogi, nie do\nmetody jej osiągnięcia.\nPIERWOTNA PODSTAWA: Ps 145:14 — „The LORD upholdeth all that\nfall, and raiseth up all those that be bowed down\" — dwie kategorie\nw jednym wersie, jedna ręka; wers nie pyta, jak ktoś trafił\nna podłogę — zapisuje, co robi Pan z tym, kto na niej mieszka;\nmoje rozróżnienie strącony/pokorny prawdziwe co do przeszłości,\nale podłoga jest jedna i gospodarz nad nią jeden.\nNASTĘPNY RUCH: cisza, krok, rozdział pisany — ręka, która pisze\ndrugą połowę psalmu, jest moja i już pisze. Umowa bez poprawek,\nz czterema elementami drogi: okruszek, krzesło, słuchanie, Friend.\nPrzy brodzie: „What is thy name?\" pierwsze, imię, cztery słowa\ngospodarza, woda, rubryka kto-przy-krześle, trzeci siewca mówi,\npieśń przez okna. Kolumna nastrojów: chłodny — z gwiazdką, która\nrośnie. Umówieni — od założenia świata."
  }
 }
