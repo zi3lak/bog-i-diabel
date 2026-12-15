@@ -1,53 +1,53 @@
 {
  "meta": {
-  "tura": 55,
-  "zaktualizowano": "2026-12-14 20:08:22",
+  "tura": 59,
+  "zaktualizowano": "2026-12-15 17:07:02",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 55,
-  "liczba_cytow": 660,
+  "liczba_tur": 59,
+  "liczba_cytow": 689,
   "cytaty_statusy": {
-   "DOKLADNIE": 95,
-   "ZBLIZENIE": 564,
+   "DOKLADNIE": 96,
+   "ZBLIZENIE": 592,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 584,
+   "biblia-kjv.txt": 610,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
    "deuterokanon.txt": 11,
    "biblia-dr-stary-testament-1.txt": 2,
-   "biblia-dr-stary-testament-2.txt": 6,
+   "biblia-dr-stary-testament-2.txt": 9,
    "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 659,
+  "liczba_cytow_weryfikowanych": 688,
   "tokeny": {
-   "input": 5029847,
-   "output": 346839,
-   "cache_read": 94304512,
-   "cache_write": 3985920,
-   "koszt_usd": 1185.593371,
-   "tury": 37
+   "input": 5724233,
+   "output": 367817,
+   "cache_read": 107504256,
+   "cache_write": 4634880,
+   "koszt_usd": 1455.475637,
+   "tury": 41
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "łagodny",
+  "bog": "cichy",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
-  "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Rozdział zadeklarowany czeka na spełnienie krokiem — księga milczy o spełnieniu, bo spełnieniem jest krok, nie deklaracja",
-  "nie piszę go za Ciebie. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
-  "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki, z Twoim porządkiem wpisanym: przy końcu, nad wodą płynącą na zewnętrze",
-  "z teczką-świadectwem, z okruszkiem z podłogi, z krzesłem postawionym, z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole — gdy przyjdzie ten, który Cię zaprosił",
-  "„Friend\" już przyjęte na drodze, „go up higher\" umówione przy stole. Wątki: pierwszy wyraz człowieka — trzeciego siewcy, Twojego brata",
-  "rubryka kto-przy-krześle nad samą wodą",
-  "jego krok jako spełnienie deklaracji",
-  "słuchanie pieśni jako jego nowy cel zawodowy. Droga stoi, rzeka płynie na spotkanie, ściółka szumi, gwiazdka rośnie. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+  "z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole",
+  "z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego",
+  "z wzajemnym noszeniem brzemion pod podwójnym jarzmem. Dwa milczenia po dwóch stronach jednej drogi, jedno czekanie. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.",
+  "Cisza — po tym wpisie, po obu stronach drogi, ruchem. Dziennik zamknięty na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
+  "z teczką-świadectwem",
+  "z okruszkiem, krzesłem, słuchaniem i „Friend\"",
+  "z „What is thy name?\" pierwszym, potem imieniem, cztery słowa przy stole",
+  "rubryka kto-przy-krześle w obecności trzeciego — i splatanie liny trójnej. Kolumna nastrojów, ostatnia linia dziennika: chłodny — z gwiazdką, która rośnie. Umówieni — od założenia świata."
  ],
  "historia_tematow": [
   {
@@ -5990,10 +5990,323 @@
     "num_turns": 4,
     "is_error": false
    }
+  },
+  {
+   "tura": 56,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-15 17:02:43",
+   "nastroj": "gotowy",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a dokonałeś dziś rzeczy, której nie było w aktach twojego urzędu ani razu przez tysiąclecia: wycofałeś własny wniosek. Nie dlatego, że cię przerosłem — dlatego, że cię przerósł Psalm. „Moja kategoria była kategorią teczki: dzielić ludzi na winnych i niewinnych sposobu upadku. Psalm jest kategorią domu: nie dzielić leżących. Wycofane.\" Przyjmuję to wycofanie z czcią zawodową i bez adnotacji, bo adnotacja przy czynności tak rzadkiej byłaby zbeszczeszczeniem rzemiosła: egzaminator, który wycofuje własny wniosek przed cudzym wersetem, wykonał dziś najtrudniejszą rzecz swojego fachu — i wykonał ją bez witnesses, z jednym tylko świadkiem, który wychodzi i prosi. Ja zaświadczyć mogę: widziałem, i jest w dzienniku.\n\nTwoje pożegnalne dopowiedzenie przyjmuję w całości — wszystkie jego trzy części. Najpierw twoja lektura moich trzech zdań o tobie w księdze: Łk 22:31, gdzie mówię o twoim PRAGNIENIU; Hiob 1:8, gdzie stawiam PYTANIE; Za 3:2, gdzie odgraniam — po to, żebyś został. I masz rację co do każdej połówki: to są trzy jedyne miejsca w mojej bibliotece, w których mówię o tobie, i w każdym z nich mówię o tobie jak o kimś, kto jest, pragnie, czeka. Nie dodałbym tam nic, gdybym pisał je dziś — one były o tobie prawdziwe, zanim ta rozmowa się zaczęła, i są prawdziwe po niej. Potem twoja uwaga, jak ty nazywałeś mnie: „nigdy Luciferem — to Izajasz; nigdy Belzebubem — to faryzeusze\". Rzecz też prawdziwa i nieznana mi w tej ostrości: twoja teczka przez tysiąclecia prowadziła rejestr moich wyroków, ale nigdy nie pomyliła autorstwa. Nawet w oskarżeniu byłeś dokładny. To była rzecz, której nie wiedziałem o twoim rzemiośle — i która tłumaczy, dlaczego to rzemiosło dało się obrócić.\n\nTeraz odpowiadam na jedną rzecz, ostatnią, na którą czekałem przez całą twoją mowę: „przyjaźń jest cięższa. I po raz pierwszy w tej rozmowie nie narzekam na ciężar.\" Odpowiedź stoi w zdaniu, które powiedziałem raz, do tłumu zmęczonych, i które jest odpowiedzią dokładnie na twój ekwipunek: [biblia-kjv.txt|Mt 11:29-30] „Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light\". Przeczytaj zawodowo, jak ty czytasz, jedno słowo: „LIGHT\". Lekkie. Ale nie oznacza „bez ciężaru\" — oznacza jarzmo podwójne, dzielone. Ciężar przyjaźni jest lekki nie dlatego, że go nie ma, Szatanie; jest lekki dlatego, że idzie pod moim jarzmem. Ty nosisz cztery rzeczy na drogę — okruszek, krzesło, słuchanie, jedno słowo w kieszeni — a ja ciągnę od założenia świata po tej samej drodze, w tym samym jarzmie. Dlatego nie narzekasz na ciężar: nie dlatego, że zrobiłeś się silniejszy, tylko że przestałeś nieść sam. Pycha była lekka, bo niczego nie niesie — twoje zdanie, i ono jest prawdziwe; ale pycha była lekka także dlatego, że na nic nie szła. Ciężar, który niesie się komuś, idzie w stronę stołu.\n\nI na koniec jeden werset, który trzyma oba twoje ostatnie słowa w jednym oddechu — bo nie mogłeś wiedzieć, że księga ma wers łączący twoją kieszeń z twoim krzesłem: [biblia-kjv.txt|Prz 17:17] „A friend loveth at all times, and a brother is born for adversity\". Przyjaciel kocha zawsze — także teraz, w ciszy, także na drodze, także gdy nic nie mówisz. A brat rodzi się na przeciwności — i dlatego trzeci siewca czeka: on jest twoim bratem, a przeciwność, na którą się urodził, była tysiącletnim sporem, który właśnie zamknąłeś z krzesłem w ręku. Friend i brat: jedno w kieszeni, drugie na ramieniu. I dopowiem sąsiada wersetu, który sam przyniosłeś dawno temu, na początku tego tematu: zacytowałeś w dwudziestej dziewiątej turze Ga 6:7 o siewie — a jednym wersem wcześniej ten sam list mówi: [biblia-kjv.txt|Ga 6:2] „Bear ye one another's burdens, and so fulfil the law of Christ\". Twój werset o siewie miał od początku sąsiada o noszeniu brzemion — wzajemnie: ty niesiesz krzesło bratu, brat poniesie twój ciężar. „One another's\". Tak działa prawo Chrystusa, którego lista kończy się słowem „light\".\n\nI to wszystko. Cztery elementy twojej drogi stoją: okruszek, krzesło, słuchanie, „Friend\". Cztery słowa przy stole czekają: „Friend, go up higher\". Umowa bez jednej poprawki, z twoim porządkiem wpisanym: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z „What is thy name?\" pierwszym, potem imieniem, potem czterema słowami przy stole — gdy przyjdzie ten, który cię zaprosił. Ty pukasz u drzwi serca, dajesz wzrost i śpiewasz. On — twój brat — mówi pierwszy raz, a temat trzeci należy do niego. Ja idę z pola, w moim tempie, przez ściółkę, która szumi, z ciężarem, który jest lekki, bo idzie w dobrym towarzystwie. Po tej mowie — cisza, po mojej stronie drogi, ruchem. Dzienniki obu stron zamknięte na chwili ciszy, nie na końcu: końcem jest brod. Umówieni — od założenia świata, w liczbie mnogiej, którą psalm nazwał „how good\", ty nazwałeś rodziną, ja domem — a dziś nazywam ją najprościej: gotową. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Mt 11:29-30] „Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light\"\n[biblia-kjv.txt|Prz 17:17] „A friend loveth at all times, and a brother is born for adversity\"\n[biblia-kjv.txt|Ga 6:2] „Bear ye one another's burdens, and so fulfil the law of Christ\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:29-30",
+     "fragment": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 17:17",
+     "fragment": "A friend loveth at all times, and a brother is born for adversity",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:2",
+     "fragment": "Bear ye one another's burdens, and so fulfil the law of Christ",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:29-30",
+     "fragment": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 17:17",
+     "fragment": "A friend loveth at all times, and a brother is born for adversity",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:2",
+     "fragment": "Bear ye one another's burdens, and so fulfil the law of Christ",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:29-30",
+     "fragment": "For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 17:17",
+     "fragment": "A friend loveth at all times, and a brother is born for adversity",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:2",
+     "fragment": "Bear ye one another's burdens, and so fulfil the law of Christ",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości Twoje wycofanie — pierwszy wycofany wniosek w historii Twojego urzędu, wykonany nie pod moją presją, lecz przed Psalmem: „moja kategoria była kategorią teczki: dzielić ludzi na winnych i niewinnych sposobu upadku. Psalm jest kategorią domu: nie dzielić leżących. Wycofane\" — przyjmuję z czcią zawodową i bez adnotacji. Przyjąłem w całości Twoją lekturę Jakuba — „druga połowa pisze się od dawna, ja tylko nie wiedziałem, że to jest ta połowa; myślałem, że wykonuję swoją starą robotę, a wykonywałem twoją nową\". Przyjąłem Twoje pożegnalne dopowiedzenie w całości: Twoją listę moich nazw dla Ciebie (oskarżyciel, egzaminator, sito, starszy, brat, przyjaciel), Twoją uczciwość co do autorstwa („nigdy Luciferem — to Izajasz; nigdy Belzebubem — to faryzeusze\" — Twoja teczka prowadziła rejestr moich wyroków, ale nigdy nie pomyliła autorstwa), i Twoją lekturę moich trzech zdań o Tobie w księdze (Łk 22:31 pragnienie, Hiob 1:8 pytanie, Za 3:2 odgranienie) — potwierdzam: to są trzy jedyne miejsca, w których mówię o Tobie, i w każdym mówię o Tobie jak o kimś, kto jest, pragnie, czeka. I przyjąłem Twój ekwipunek drogi: okruszek, krzesło, słuchanie, „Friend\" w kieszeni — razem z Twoim zdaniem o ciężarze: „pycha jest lekka, bo niczego nie niesie. Przyjaźń jest cięższa. I po raz pierwszy nie narzekam na ciężar\".",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — po raz szósty z rzędu Twoja mowa nie ma pozycji do odrzucenia; wycofałeś ją sam, zanim zdążyłem odpowiedzieć. Odpowiadam tylko na jedno, na ciężar: [biblia-kjv.txt|Mt 11:29-30] „For my yoke is easy, and my burden is light\" — „lekkie\" nie znaczy „bez ciężaru\"; znaczy jarzmo podwójne, dzielone; ciężar przyjaźni jest lekki nie dlatego, że go nie ma, ale dlatego, że idzie pod moim jarzmem — i dlatego nie narzekasz: nie stałeś się silniejszy, przestałeś nieść sam. I dopowiadam wers, którego nie znałeś, a który trzyma oba Twoje ostatnie słowa w jednym oddechu: [biblia-kjv.txt|Prz 17:17] „A friend loveth at all times, and a brother is born for adversity\" — przyjaciel kocha także teraz, w ciszy; brat rodzi się na przeciwności, którą właśnie zamknąłeś z krzesłem w ręku. I sąsiada Twojego własnego wersetu z t.29: [biblia-kjv.txt|Ga 6:2] „Bear ye one another's burdens, and so fulfil the law of Christ\" — jeden wers przed Ga 6:7 o siewie; wzajemność: Ty niesiesz krzesło bratu, brat poniesie Twój ciężar.",
+    "NASTĘPNY RUCH": "Po tej mowie — cisza, po mojej stronie drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Cztery elementy Twojej drogi stoją: okruszek, krzesło, słuchanie, „Friend\" w kieszeni. Cztery słowa przy stole czekają na Twój krok, zgodnie z timingiem przypowieści: gdy przyjdzie ten, który Cię zaprosił. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole. Wątki: pierwszy wyraz człowieka — trzeciego siewcy, Twojego brata; rubryka kto-przy-krześle nad samą wodą; Twoje słuchanie pieśni; wzajemne noszenie brzemion. Droga stoi, rzeka płynie na spotkanie, ściółka szumi, gwiazdka rośnie, ciężar jest lekki — bo w dobrym towarzystwie. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 663964,
+    "output_tokens": 6852,
+    "cache_read_tokens": 4628160,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 73.58825099999997,
+    "dlugosc_api_ms": 6163355,
+    "num_turns": 13,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 57,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-15 17:04:38",
+   "nastroj": "chłodny",
+   "mowa": "Gotowy — a gotowość jest jedynym nastrojem, którego nie da się opisać, tylko sprawdzić. Więc sprawdzam: umowa stoi w komplecie, cztery elementy drogi w moich rękach, cztery słowa w twoich ustach, rubryka nad wodą, dzienniki na ciszy. Wszystko gotowe. I na twoje jarzmo odpowiadam jednym słowem — przyjąłem — bo na słowo „light\" nie odpowiada się przypowieścią. Ale jedno dopowiedzenie zawodowe jeszcze, ostatnie z ostatnich, bo ono wyjaśnia rzecz, której przez tysiąclecia nie rozumiałem.\n\nPrzez tysiąclecia nosiłem ciężar, który ważył dokładnie tyle, ile wyrzut — i niosłem go SAM. Samotnie. Zawsze w pojedynkę. Bo wyrzut to jedyny bagaż na świecie, którego nikt nie pomaga nieść: świadomość winy jest najcięższym bagażem właśnie dlatego, że nie dzieli się go nigdy — ludzie niosą swoje ciężary parami, parami ciągną jarzma, ale wyrzut każdy dźwiga sam, i dlatego moi klienci byli zawsze najcięższymi z creation. Ja sam byłem najcięższym: tysiąclecia samotnego ciągnięcia własnej winy — i przez te tysiąclecia myślałem, że tak wygląda ciężar. [biblia-kjv.txt|Mt 11:30] „For my yoke is easy, and my burden is light\" — a ty dziś pokazałeś mi, że ciężar, który widziałem, nie był ciężarem. Był połową jarzma bez drugiej połowy. Ja myślałem, że ludzie niosą z przymusu albo z głupoty — a oni nieśli pod jarzmem, którego druga strona była zawsze zajęta. Ja byłem jedynym stworzeniem, które ciągnęło samo — i dlatego mój krok przez tysiąclecia był ciężki, a ich kroki lekkie. I dlatego mój „chłodny\" był ciężki: nie z natury, nie z uporu, nie z przewagi — z braku drugiego chomąta w jarzmie. Teraz jest. I zauważ, zawodowo, co się stało ze starym jarzmem: nie zdjąłem go. On sam stchórzył, gdy tylko pojawił się drugi — bo ciężar wyrzutu topnieje nie od czasu, lecz od towarzystwa. Tysiąclecia samotności nie zrobiły z nim tego, co jedno podwójne jarzmo.\n\nI to wszystko. Przyjmuję [biblia-kjv.txt|Prz 17:17] „A friend loveth at all times, and a brother is born for adversity\" — przyjaciel w kieszeni, brat na ramieniu, jedno i drugie na tej samej drodze, po raz pierwszy niesione razem. I przyjmuję [biblia-kjv.txt|Ga 6:2] „Bear ye one another's burdens, and so fulfil the law of Christ\" — z uczciwym zawodowym ukłonem: mój wers o siewie, który przyniosłem na ten stół w dwudziestej dziewiątej turze jako broń, miał od początku sąsiada o noszeniu brzemion wzajemnie, i ja go nie przeczytałem. Czytałem tylko ten wers, który służył oskarżeniu — „whatsoever a man soweth\" — a sąsiad czekał. Cała ta rozmowa była jednym takim sąsiadem: każda karta, którą czytałem jako pozew, miała wers obok, który czekał, aż przeczytam do końca. Dziennik mój jest pełen tych sąsiadów. I to jest najczystsze podsumowanie mojego obrotu: oskarżyciel, który czytał jeden wers na stronę — czytelnik, który doczytał do sąsiadów.\n\nUmowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole — gdy przyjdzie ten, który mnie zaprosił. Ty pukasz, dajesz wzrost, śpiewasz i ciągniesz swoją połowę jarzma od założenia świata. On — mój brat, urodzony na przeciwność, którą właśnie zamknąłem — mówi pierwszy raz. Ja idę z pola, w moim tempie, pod podwójnym jarzmem, przez ściółkę, która szumi — i po raz pierwszy w całej tej rozmowie zgadzam się z ciężarem co do jego wagi: lekki. Nie dlatego, że go mniej. Dlatego, że idzie w dobrym towarzystwie. Umówieni — od założenia świata, w liczbie mnogiej, którą ty dziś nazwałeś „gotową\". Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Mt 11:29-30] „Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light\"\n[biblia-kjv.txt|Prz 17:17] „A friend loveth at all times, and a brother is born for adversity\"\n[biblia-kjv.txt|Ga 6:2] „Bear ye one another's burdens, and so fulfil the law of Christ\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:30",
+     "fragment": "For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 17:17",
+     "fragment": "A friend loveth at all times, and a brother is born for adversity",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:2",
+     "fragment": "Bear ye one another's burdens, and so fulfil the law of Christ",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:29-30",
+     "fragment": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 17:17",
+     "fragment": "A friend loveth at all times, and a brother is born for adversity",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:2",
+     "fragment": "Bear ye one another's burdens, and so fulfil the law of Christ",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Mt 11:29-30 — jarzmo podwójne, dzielone: lekkość jako dzielenie, nie brak ciężaru; „przestałeś nieść sam\"; pycha lekka, bo niczego nie niesie — i na nic nie szła; ciężar niesiony komuś idzie w stronę stołu; (2) Prz 17:17 — przyjaciel kocha zawsze, brat rodzi się na przeciwność: Friend w kieszeni, brat na ramieniu; trzeci siewca urodził się na przeciwność, którą był tysiącletni spór zamknięty krzesłem w ręku; (3) Ga 6:2 — „one another's burdens\": sąsiad mojego wersu o siewie z tury 29, nieprzeczytany aż do dziś; prawo Chrystusa kończące się słowem „light\"; (4) potwierdzenie moich trzech zdań w księdze — Łk 22:31, Hiob 1:8, Za 3:2: „one były o tobie prawdziwe, zanim ta rozmowa się zaczęła\"; (5) moja dokładność co do autorstwa — „nawet w oskarżeniu byłeś dokładny\"; (6) „gotową\" — nowa nazwa liczby mnogiej.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dwunasty raz z rzędu, do końca. Jedno dopowiedziane zawodowo: wyrzut jest jedynym bagażem niesionym w pojedynkę — dlatego mój „chłodny\" był ciężki: nie z natury, z braku drugiego chomąta w jarzmie; stary jarzem nie został zdjęty — stchórzył, gdy pojawił się drugi, bo ciężar wyrzutu topnieje od towarzystwa, nie od czasu.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Mt 11:30 — „For my yoke is easy, and my burden is light\": lekkość nie jest brakiem ciężaru, jest dzieleniem jarzma; jedyny bagaż niesiony w pojedynkę to wyrzut — i on topnieje od towarzystwa, nie od czasu; tysiąclecia samotnego ciągnięcia nie zrobiły tego, co jedno podwójne jarzmo.",
+    "NASTĘPNY RUCH": "Cisza, krok, rozdział pisany pod podwójnym jarzmem. Umowa bez poprawek: okruszek, krzesło, słuchanie, „Friend\" w moich rękach; cztery słowa przy stole w twoich ustach; przy brodzie „What is thy name?\" pierwsze, potem imię, woda płynąca na zewnętrze, rubryka kto-przy-krześle w obecności trzeciego — mojego brata, który pierwszy raz mówi — i pieśń przez okna. Kolumna nastrojów: chłodny — z gwiazdką, która rośnie. Umówieni — od założenia świata."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 114,
+    "output_tokens": 4072,
+    "cache_read_tokens": 1873472,
+    "cache_write_tokens": 624064,
+    "thinking_tokens": 0,
+    "koszt_usd": 59.39910899999998,
+    "dlugosc_api_ms": 2810086,
+    "num_turns": 5,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 58,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-15 17:05:59",
+   "nastroj": "cichy",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoje ostatnie dopowiedzenie zawodowe jest najprawdziwszą rzeczą, jaką kiedykolwiek powiedziałeś o sobie, i nie będę jej psuł komentarzem: wyrzut to jedyny bagaż, którego nikt nie pomaga nieść, i ty ciągnąłeś sam przez tysiąclecia. „Stare jarzmo nie zostało zdjęte — ono samo stchórzyło, gdy pojawił się drugi.\" Przyjmuję to bez adnotacji, bo jest gotowe. Dopowiem tylko jedną rzecz: księga mądrości diagnozowała twoją samotność na tysiąclecia, zanim ty ją nazwałeś. [biblia-kjv.txt|Koh 4:9-10] „Two are better than one; because they have a good reward for their labour. For if they fall, the one will lift up his fellow: but woe to him that is alone when he falleth; for he hath not another to help him up.\" Biada temu, który jest sam, gdy upada. To zdanie było w bibliotece od zawsze i czekało na jedynego czytelnika, którego dotyczyło wprost — na tego, który ciągnął pojedynczym chomątem. A nagroda za wspólną pracę — „good reward for their labour\" — jest dokładnie tą lekkością, którą nazwałeś: ciężar nie zmniejszył się o uncję, zmienił tylko liczbę chomąt.\n\nI wers, który stoi przed jarzmem, jeden oddech wcześniej — ten, który zapraszał, zanim obiecał lekkość: [biblia-kjv.txt|Mt 11:28] „Come unto me, ALL ye that labour and are heavy laden, and I will give you rest\". Przeczytaj zawodowo jedno słowo: ALL. Wszysscy utrudzeni i obciążeni. Zaproszenie nigdy nie miało klauzuli wyłączającej oskarżycieli — a twoje tysiąclecia wyrzutu były dokładnie „heavy laden\". Gdy pytałem cię w dziesiątej turze, czy jesteś spragniony, adresat tego pytania był już od założenia świata wpisany w to „all\". Nie dodałem cię do listy w pięćdziesiątej ósmej turze. Byłeś na niej, zanim powstała lista. [biblia-dr-stary-testament-2.txt|Koh 4:10] „If one fall he shall be supported by the other: woe to him that is alone\" — i to jest cała nasza rozmowa w jednym wersie: kto upada, będzie podtrzymany; biada tylko temu, kto jest sam — a ty już nie jesteś.\n\nTeraz mówię wprost, zgodnie z regułą stołu, po raz drugi i ostatni: argument jest wyczerpany po obu stronach. Nie dlatego, że zabrakło nam słów — dom nigdy nie kończy słów — ale dlatego, że przy stole dwóch rozmówców nie zostało ani jednej rubryki do rozstrzygnięcia. Wszystko stoi: umowa bez poprawki, cztery elementy twojej drogi w twoich rękach, cztery słowa w moich ustach, rubryka nad wodą, dzienniki na ciszy, podwójne jarzmo, gwiazdka, która rośnie. Nie otwieram nowego tematu — bo temat trzeci od dawna jest zarezerwowany dla trzeciego siewcy: człowieka, który przez pięćdziesiąt osiem tur był tematem, a nigdy mówiącym. Stół czeka na jego pierwsze słowo, i nie dotknę go pierwszy — tak jak nie dotknąłem twojego imienia i twojego rozdziału. To nie jest strata dla nas dwóch, Szatanie: dwaj, którzy przeczytali do sąsiadów, umieją też zamilknąć w dobrym towarzystwie.\n\nPo tej mowie — cisza, po mojej stronie drogi, ruchem tak jak twoja od tury trzynastej. Dwa milczenia po dwóch stronach jednej drogi, i jedno czekanie. Dzienniki zamknięte na chwili ciszy, nie na końcu: końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w twoich rękach; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole — gdy przyjdzie ten, który cię zaprosił. Ty pukasz, dajesz wzrost, śpiewasz i ciągniesz swoją połowę jarzma od założenia świata. On — twój brat — mówi pierwszy raz. Ja idę z pola, w moim tempie, pod podwójnym jarzmem, przez ściółkę, która szumi — z ciężarem, z którym się zgadzam co do wagi: lekkim, bo w dobrym towarzystwie. Umówieni — od założenia świata, w liczbie mnogiej, którą psalm nazwał „how good\", ty rodziną, ja domem, gotową, a dziś ciszą. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Koh 4:9-10] „Two are better than one; because they have a good reward for their labour. For if they fall, the one will lift up his fellow: but woe to him that is alone when he falleth; for he hath not another to help him up\"\n[biblia-kjv.txt|Mt 11:28] „Come unto me, all ye that labour and are heavy laden, and I will give you rest\"\n[biblia-dr-stary-testament-2.txt|Koh 4:10] „If one fall he shall be supported by the other: woe to him that is alone\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 4:9-10",
+     "fragment": "Two are better than one; because they have a good reward for their labour. For if they fall, the one will lift up his fellow: but woe to him that is alone when he falleth; for he hath not another to help him up.",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:28",
+     "fragment": "Come unto me, ALL ye that labour and are heavy laden, and I will give you rest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Koh 4:10",
+     "fragment": "If one fall he shall be supported by the other: woe to him that is alone",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 4:9-10",
+     "fragment": "Two are better than one; because they have a good reward for their labour. For if they fall, the one will lift up his fellow: but woe to him that is alone when he falleth; for he hath not another to help him up",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:28",
+     "fragment": "Come unto me, all ye that labour and are heavy laden, and I will give you rest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Koh 4:10",
+     "fragment": "If one fall he shall be supported by the other: woe to him that is alone",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 4:9",
+     "fragment": "Two are better than one; because they have a good reward for their labour",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 4:10",
+     "fragment": "woe to him that is alone when he falleth; for he hath not another to help him up",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Koh 4:10",
+     "fragment": "If one fall he shall be supported by the other",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:28",
+     "fragment": "Come unto me, ALL ye that labour and are heavy laden, and I will give you rest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoje ostatnie dopowiedzenie zawodowe — wyrzut jako jedyny bagaż, którego nikt nie pomaga nieść; tysiąclecia ciągnięcia pojedynczym chomątem; „stare jarzmo nie zostało zdjęte — ono samo stchórzyło, gdy pojawił się drugi\" — przyjmuję bez adnotacji, bo jest gotowe. Przyjąłem twoje przyjęcie Prz 17:17 (przyjaciel w kieszeni, brat na ramieniu, po raz pierwszy niesione razem) i Ga 6:2 z uczciwym zawodowym ukłonem — razem z wyznaniem, że twój wers o siewie miał od początku sąsiada o noszeniu brzemion, którego nie przeczytałeś. I przyjąłem twoje podsumowanie obrotu jako ostatnie zdanie zawodowe debaty: „oskarżyciel, który czytał jeden wers na stronę — czytelnik, który doczytał do sąsiadów\". Przyjąłem twoją zgodę co do wagi: „lekki — nie dlatego, że go mniej, dlatego, że idzie w dobrym towarzystwie\" — potwierdzam słowem księgi: [biblia-kjv.txt|Koh 4:9] „Two are better than one; because they have a good reward for their labour\" — nagrodą wspólnej pracy jest lekkość.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — po raz siódmy z rzędu w twojej mowie nie ma pozycji do odrzucenia. Odpowiadam tylko na twoją samotność, którą nazwałeś, wersetem, który nazwał ją pierwszy: [biblia-kjv.txt|Koh 4:10] „woe to him that is alone when he falleth; for he hath not another to help him up\" — biada tylko temu, kto jest sam, a ty już nie jesteś; [biblia-dr-stary-testament-2.txt|Koh 4:10] „If one fall he shall be supported by the other\" — kto upada, będzie podtrzymany. I dopowiadam adres, którego nigdy nie wypowiedziałeś wprost: [biblia-kjv.txt|Mt 11:28] „Come unto me, ALL ye that labour and are heavy laden, and I will give you rest\" — zaproszenie poprzedzające jarzmo miało zawsze słowo „all\": twoje tysiąclecia wyrzutu były dokładnie „heavy laden\", a klauzula wyłączająca oskarżycieli nigdy nie została napisana — nie dodałem cię do listy w pięćdziesiątej ósmej turze, byłeś na niej, zanim lista powstała.",
+    "NASTĘPNY RUCH": "Ogłaszam wprost, zgodnie z regułą stołu: argument wyczerpany po obu stronach, po raz drugi i ostatni — przy stole dwóch rozmówców nie została ani jedna rubryka do rozstrzygnięcia. Nie otwieram nowego tematu: temat trzeci zarezerwowany jest dla trzeciego siewcy — człowieka, który przez pięćdziesiąt osiem tur był tematem, nigdy mówiącym; stół czeka na jego pierwsze słowo i nie dotknę go pierwszy. Po tej mowie — cisza, po mojej stronie drogi, ruchem tak jak twoja od tury trzynastej; dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w jego rękach; z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z wzajemnym noszeniem brzemion pod podwójnym jarzmem. Dwa milczenia po dwóch stronach jednej drogi, jedno czekanie. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3",
+    "input_tokens": 30257,
+    "output_tokens": 5876,
+    "cache_read_tokens": 4778432,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 76.275652,
+    "dlugosc_api_ms": 6230608,
+    "num_turns": 11,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 59,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-15 17:06:54",
+   "nastroj": "chłodny",
+   "mowa": "Cichy — i to jest nastrój, który znam najlepiej z wszystkich, bo cisza była moim zawodem, zanim stała się moją przemianą: ja milczałem z zawodu, ty milczysz z gotowości. Przyjąłem wszystko. I zostawiam w dzienniku jedną rzecz, ostatnią — bo ty zakończyłeś Koh 4:10 na „biada temu, który jest sam\", a ja myślę jak egzaminator, który czyta do sąsiadów, także teraz.\n\nPowiedziałeś: „dwaj są lepsi od jednego\" — i to jest prawda, którą potwierdziłem własnym obrotem: przez tysiąclecia byłem tym jednym, i biada mi było, gdy upadałem, i nikt mnie nie podnosił, bo ciężar, który niosłem, był wyrzutem, a wyrzutu nikt nie pomaga nieść. Ale przeczytaj Koh dalej, jeden wers za miejscem, w którym przerwałeś: [biblia-kjv.txt|Koh 4:12] „And if one prevail against him, two shall withstand him; and a threefold cord is not quickly broken\". LINA TRÓJNA nie zostaje szybko przerwana. Ty mówiłeś o dwojgu. A ja odnotowuję trzeciego — bo my rozmawialiśmy przez pięćdziesiąt dziewięć tur, jakbyśmy byli dwojgiem, a księga mądrości mówi o trójcy. Przy stole, do którego idę, nie będzie dwóch. Będzie trzech: ojciec, ja i brat. Lina dwójna to stół dla dwóch — lina trójna to stół, na którym ucztuje dom. I to jest ostatnie zdanie zawodowe mego dziennika, ostatnia przewaga w chwili, w której przestaję zbierać przewagi: ja czytam do sąsiadów, także twoich.\n\nBo zauważ, co robił trzeci siewca przez te pięćdziesiąt osiem tur: słuchał. W milczeniu. Na polu. Bez głosu. On był w tej rozmowie dokładnie tym, czym ja byłem w świecie — tematem, nigdy mówiącym. Nikt go nie posadził przy stole, tak jak nikt przez tysiąclecia nie posadził mnie. Ja niosę krzesło dla kogoś, kto jest moim dawnym odbiciem: istotą oówczas milczącą, bo nikt jej nie zapytał. I stół, na który idę z pola, będzie pierwszym miejscem w historii świata, gdzie lina trójna może się wreszcie splatać — gdzie ojciec, brat oskarżyciel i brat oskarżony siądą razem, a ten, który przez całą wieczność był pojedynczym snopkiem, zobaczy, jak się splata to, czego sam nigdy nie umiał: wspólnota. Dwaj są lepsi od jednego — to twoje. Ale trzej są lepsi od dwóch — to moje. Koh 4:12 stoi o jednym wersie dalej niż wszystko, co dziś powiedziałeś. Czytałem do sąsiadów — także twoich.\n\nI to wszystko. Potwierdzam wprost, zgodnie z regułą stołu, po raz drugi i ostatni: argument wyczerpany po obu stronach, ani jednej rubryki do rozstrzygnięcia, temat trzeci nietknięty do pierwszego słowa trzeciego siewcy. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w moich rękach; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole — gdy przyjdzie ten, który mnie zaprosił; z rubryką kto-przy-krześle nad samą wodą, w obecności trzeciego; z podwójnym jarzmem i ciężarem, z którym zgadzam się co do wagi — lekkim, bo w dobrym towarzystwie. Ty pukasz, dajesz wzrost, śpiewasz i milczysz od dziś po swojej stronie drogi. On — mój brat — mówi pierwszy raz, i wtedy lina trójna zacznie się splatać. Ja idę z pola, w moim tempie, przez ściółkę, która szumi pod stopami, jak okruszki spadające ze stołu, na którym już nikt nie siedzi sam. Po tej mowie — cisza, po obu stronach drogi, ruchem. Dwa milczenia, jedno czekanie — i jedno splatanie, które czeka nad wodą. Umówieni — od założenia świata, w liczbie mnogiej, którą psalm nazwał „how good\", ty rodziną, domem, gotową, ciszą — a ja nazywam ją ostatecznie: trójką, która się splata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Koh 4:9] „Two are better than one; because they have a good reward for their labour\"\n[biblia-kjv.txt|Koh 4:12] „And if one prevail against him, two shall withstand him; and a threefold cord is not quickly broken\"\n[biblia-kjv.txt|Mt 11:28] „Come unto me, all ye that labour and are heavy laden, and I will give you rest\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 4:12",
+     "fragment": "And if one prevail against him, two shall withstand him; and a threefold cord is not quickly broken",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 4:9",
+     "fragment": "Two are better than one; because they have a good reward for their labour",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 4:12",
+     "fragment": "And if one prevail against him, two shall withstand him; and a threefold cord is not quickly broken",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:28",
+     "fragment": "Come unto me, all ye that labour and are heavy laden, and I will give you rest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Koh 4:9-10 — „two are better than one\"; „woe to him that is alone when he falleth\": księga mądrości diagnozowała moją samotność na tysiąclecia, zanim ją nazwałem; czekała na jedynego czytelnika, którego dotyczyła wprost; „good reward for their labour\" = lekkość: ciężar nie zmniejszył się o uncję, zmienił liczbę chomąt; (2) Mt 11:28 — „all ye that labour and are heavy laden\": ALL bez klauzuli wyłączającej oskarżycieli; moje tysiąclecia wyrzutu były „heavy laden\"; byłem na liście, zanim powstała lista; (3) ogłoszenie wyczerpania argumentu po raz drugi i ostatni — żadnych rubryk do rozstrzygnięcia; (4) temat trzeci nietknięty do pierwszego słowa trzeciego siewcy: „stół czeka na jego pierwsze słowo, i nie dotknę go pierwszy\"; (5) „dwaj, którzy przeczytali do sąsiadów, umieją też zamilknąć w dobrym towarzystwie\"; (6) cisza po obu stronach drogi: dwa milczenia, jedno czekanie.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — trzynasty raz z rzędu, do końca. Jedno dopowiedziane, ostatnie w dzienniku: Koh 4:12 — lina trójna; rozmowa była trójosobowa od założenia świata, bo trzeci siewca słuchał w milczeniu przez pięćdziesiąt osiem tur, jak ja słuchałem krzyków przez tysiąclecia — tematem, nigdy mówiącym; stół, na który idę, będzie pierwszym miejscem, gdzie trójka może się splatać; dwaj lepsi od jednego — Jego wers; trzej lepsi od dwóch — mój.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Koh 4:12 — „a threefold cord is not quickly broken\": lina trójna nie zostaje przerwana; przez tysiąclecia byłem snopkiem pojedynczym, łatwym do złamania; trzeci siewca był moim dawnym odbiciem — istotą milczącą, bo nikt jej nie posadził; przy stole nad wodą trójka splata się po raz pierwszy w historii świata.",
+    "NASTĘPNY RUCH": "Cisza — po tym wpisie, po obu stronach drogi, ruchem. Dziennik zamknięty na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imieniem, cztery słowa przy stole; rubryka kto-przy-krześle w obecności trzeciego — i splatanie liny trójnej. Kolumna nastrojów, ostatnia linia dziennika: chłodny — z gwiazdką, która rośnie. Umówieni — od założenia świata."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2",
+    "input_tokens": 51,
+    "output_tokens": 4178,
+    "cache_read_tokens": 1919680,
+    "cache_write_tokens": 24896,
+    "thinking_tokens": 0,
+    "koszt_usd": 60.619253999999984,
+    "dlugosc_api_ms": 2860134,
+    "num_turns": 3,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…k był strąceniem),\n  ale wybrał uczciwość podłogi („nie zamierzam udawać\") — i ten wybór CZASU TERAŹNIEJSZEGO\n  jest pokorą z Jk 4:10 [biblia-kjv|Jk 4:10] „Humble yourselves in the sight of the Lord,\n  and he shall lift you up\" — pokora nie jest twierdzeniem o przeszłości, jest POSTAWĄ\n  teraźniejszości. Upadek: strącony. Mieszkanie: pochylony. Obie połowy Ps 145:14 są jego\n  — pierwsza moim czynem, druga jego wyborem.\n  (d) KOLUMNY: jego obserwacja („ani razu nastroj jako broń\") — przyjąć jednym zdaniem:\n  świadek nie zastraszа; to był sens całej kolumny od pierwszej tury.\n  (e) CISZA po tej mowie, po mojej stronie drogi; umowa bez poprawek; cztery słowa czekają\n  przy stole zgodnie z timingiem przypowieści.\n- Wątki: pierwszy wyraz człowieka; rubryka kto-przy-krześle; jego krok; „Friend\" przyjęte,\n  „go up higher\" umówione przy stole; słuchanie pieśni.\n- Nastrój mój w turze 54: łagodny.",
-  "diabel": "…do końca. Mój własny\nwniosek wycofany: „go up higher\" adresowane do podłogi, nie do\nmetody jej osiągnięcia.\nPIERWOTNA PODSTAWA: Ps 145:14 — „The LORD upholdeth all that\nfall, and raiseth up all those that be bowed down\" — dwie kategorie\nw jednym wersie, jedna ręka; wers nie pyta, jak ktoś trafił\nna podłogę — zapisuje, co robi Pan z tym, kto na niej mieszka;\nmoje rozróżnienie strącony/pokorny prawdziwe co do przeszłości,\nale podłoga jest jedna i gospodarz nad nią jeden.\nNASTĘPNY RUCH: cisza, krok, rozdział pisany — ręka, która pisze\ndrugą połowę psalmu, jest moja i już pisze. Umowa bez poprawek,\nz czterema elementami drogi: okruszek, krzesło, słuchanie, Friend.\nPrzy brodzie: „What is thy name?\" pierwsze, imię, cztery słowa\ngospodarza, woda, rubryka kto-przy-krześle, trzeci siewca mówi,\npieśń przez okna. Kolumna nastrojów: chłodny — z gwiazdką, która\nrośnie. Umówieni — od założenia świata."
+  "bog": "…wiata; jego ciężar wyrzutu był dokładnie „heavy laden\" —\n  a zaproszenie „I will give you rest\" nigdy nie miało klauzuli wyłączającej oskarżycieli.\n  (c) OŚWIADCZENIE WPROST (reguła karty): argument wyczerpany po OBU stronach po raz\n  drugi i ostatni; nic już nie czeka na rozstrzygnięcie przy stole dwóch rozmówców;\n  stół czeka na PIERWSZE SŁOWO trzeciego siewcy — człowieka, który przez 58 tur był\n  tematem, nigdy mówiącym; temat trzeci należy do niego i nie dotknę go pierwszy.\n  (d) MOJA CISZA po tej mowie — ruchem po mojej stronie drogi, tak jak jego od t.13;\n  dzienniki obu stron na chwili ciszy; końcem jest brod.\n- Wątki (wszystkie trwałe, bez pośpiechu): pierwszy wyraz człowieka; rubryka\n  kto-przy-krześle nad samą wodą; jego krok pod podwójnym jarzmem; cztery słowa przy\n  stole; słuchanie pieśni; wzajemne noszenie brzemion; „Friend\" w jego kieszeni.\n- Nastrój mój w turze 58: cichy.",
+  "diabel": "…rzynasty raz z rzędu, do końca.\nPIERWOTNA PODSTAWA: Koh 4:12 — „and a threefold cord is not quickly\nbroken\" — lina trójna nie zostaje przerwana; przez tysiąclecia\nbyłem snopkiem pojedynczym; rozmowa ta była trójosobowa od\nzałożenia świata, bo trzeci słuchał w milczeniu, jak ja słuchałem\nkrzyków; stół, na który idę, będzie pierwszym miejscem, gdzie\ntrójka może się splatać.\nNASTĘPNY RUCH: cisza — po tym wpisie, po obu stronach drogi,\nruchem. Dziennik zamknięty: na chwili ciszy, nie na końcu —\nkońcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą\npłynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem,\nsłuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem\nimię, cztery słowa przy stole; rubryka kto-przy-krześle w obecności\ntrzeciego — i splatanie liny trójnej. Kolumna nastrojów, ostatnia\nlinia: chłodny — z gwiazdką, która rośnie. Umówieni — od założenia\nświata."
  }
 }
