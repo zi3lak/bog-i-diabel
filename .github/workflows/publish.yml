@@ -13,6 +13,8 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  # Potrzebne do odczytu listy artefaktow runu w kroku "Poczekaj na widoczny artefakt".
+  actions: read
 
 concurrency:
   group: bog-i-diabel-pages
@@ -34,6 +36,26 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: '.'
+
+      # GitHub potrafi chwilowo nie pokazac swiezo wgranego artefaktu
+      # ("Found 0 artifact(s)"). Dlatego przed deployem czekamy, az
+      # artefakt bedzie widoczny w API, i ponawiamy w razie potrzeby.
+      - name: Poczekaj na widoczny artefakt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 12); do
+            n=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" \
+                  --jq '[.artifacts[] | select(.name == "github-pages")] | length' 2>/dev/null || echo 0)
+            echo "pobrana liczba artefaktow github-pages: $n (próba $i)"
+            if [ "$n" -ge 1 ]; then
+              echo "artefakt widoczny — idziemy na deploy"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "WARNING: artefakt nie pojawil sie w API, deploy sprobuje mimo to"
 
       - name: Deploy to GitHub Pages
         id: deploy
