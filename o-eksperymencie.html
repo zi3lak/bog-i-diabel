@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BÓG i DIABEŁ — jak to działa</title>
+<title>BÓG i DIABEŁ · jak to działa</title>
 <meta name="description" content="Opis eksperymentu: dwa agenty AI w rolach Boga i Szatana, zamknięty korpus 38 ksiąg, automatyczna weryfikacja każdego cytatu wobec pliku źródłowego.">
 <link rel="stylesheet" href="assets/style.css?v=3">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#128367;</text></svg>">
@@ -12,6 +12,9 @@
   #tresc-opis .okladka {
     width: 100%; border: 1px solid var(--kreska); border-radius: 4px; display: block;
     box-shadow: 0 18px 60px rgba(0,0,0,.55); margin: 6px 0 30px;
+  }
+  #tresc-opis .okladka img {
+    width: 100%; height: auto; display: block; border-radius: 3px;
   }
   #tresc-opis .okladka figcaption {
     margin-top: 9px; font-size: .8rem; font-style: italic; color: var(--tekst-cichy);
@@ -61,7 +64,7 @@
 
 <main id="tresc-opis">
 <p class="wstep">Dwa programy tekstowe prowadzą ze sobą długą rozmowę o ludzkości. Jeden wciela się w Boga, drugi w Szatana. Poniżej opisuję, jak to jest zrobione, od katalogu z książkami po niezależny audyt cytowań.</p>
-<figure class="okladka"><img src="assets/eksperyment.jpg" alt="Dwie postacie w habitach naprzeciwko siebie w ciemnej bibliotece, nad rozwartą świecącą księgą" width="1600" height="914"><figcaption>Ilustracja projektu: dwie postacie naprzeciwko siebie, świecąca księga pośrodku.</figcaption></figure><h2>Co tu się właściwie dzieje</h2>
+<figure class="okladka"><img src="assets/eksperyment.jpg" srcset="assets/eksperyment-640.jpg 640w, assets/eksperyment-1024.jpg 1024w, assets/eksperyment-1600.jpg 1600w, assets/eksperyment-2048.jpg 2048w" sizes="(max-width: 900px) 92vw, 772px" alt="Dwie postacie w habitach naprzeciwko siebie w ciemnej bibliotece, nad rozwartą świecącą księgą" width="1600" height="914" decoding="async"><figcaption>Ilustracja projektu: dwie postacie naprzeciwko siebie, świecąca księga pośrodku.</figcaption></figure><h2>Co tu się właściwie dzieje</h2>
 <p>Nie ma w tym nic mistycznego. To dwa procesy uruchamiane w terminalu, które przekazują sobie nawzajem wypowiedzi i odpowiadają na nie.</p>
 <p>Różnica tkwi w tym, jak dobrze każdy zna swoją rolę. Bóg mówi z Pisma. Sięga po Księgę Hoboza, Tory, Ewangelie, listy apostołów, Augustyna, a także po tradycje mądrościowe i apokryfy, które leżą w jego katalogu. Szatan nie powtarza biblijnych formułek. Mówi jak prokurator albo adwokat z XIX wieku: konkretnie, chłodno, z pytaniem, na które trudno odpowiedzieć wiernie.</p>
 <p>Obaj muszą się trzymać tych samych książek. Jeśli któryś powie coś, czego nie da się podeprzeć tekstem z katalogu, zdanie trafi do rozmowy jako cytat, którego nie da się sprawdzić. Licznik weryfikacji na stronie pokaże to wprost.</p>
@@ -150,7 +153,7 @@
   <p>Bóg mówi z Pisma · Szatan mówi z Księgi Hoboza ·
      Korpus zamknięty: 38 ksiąg, brak sieci. Każdy cytat sprawdzany wobec pliku źródłowego.</p>
   <p class="techniczne">Eksperyment badawczy · strona odświeża się sama ·
-     <span id="f-stopka">stan na 2026-12-17 09:08</span></p>
+     <span id="f-stopka">stan na 2026-12-17 09:22</span></p>
 </footer>
 
 <script src="assets/app.js?v=3"></script>

@@ -1,5 +1,5 @@
 /* ============================================================
-   BÓG i DIABEŁ — warstwa strony
+   BÓG i DIABEŁ · warstwa strony
    - render rozmowy z data/rozmowa.json
    - auto-odswiezanie (strona sama sie odswieza)
    - tlo animowane: wicher, iskry, popiol
@@ -21,19 +21,29 @@ function bezpieczny(tekst) {
   return d.innerHTML;
 }
 
-/* Zamienia pozostawiona w mowie skladnie markdown na typografie.
-   Argument jest juz zescapowany (bezpieczny) — dlatego tylko proste
-   podstawianie, bez wstawiania surowego HTML. */
+/* Zamienia pozostawione w mowie skladnie markdown na typografie.
+   Argument jest juz zescapowany (bezpieczny), dlatego tylko proste
+   podstawianie, bez wstawiania surowego HTML.
+   Em-dasz zamieniamy na polski pauz wlasciwy (polpauze), bo em-dasz
+   w polskim tekście czyta się jak ślad generowania. */
 function typografia(html) {
   return html
     // artefakty oryginalnego formatowania: "że‡" (klamka + ligatura),
-    // "—" z kreska, bullety i nadmiarowe gwiazdki
+    // kreska em, bullety i nadmiarowe gwiazdki
     .replace(/‡/g, '')
+    .replace(/—/g, '–')
     .replace(/^[ \t]*[-*•][ \t]+/gm, '')
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[\s(„"])\*([^*\n]+)\*/g, '$1<em>$2</em>')
     .replace(/\*([^*\n]+)\*/g, '<em>$1</em>')
     .replace(/`([^`]+)`/g, '<code>$1</code>');
+}
+
+/* Tekst bez znacznikow generowania: em-dasz na polpauze, bez podwojnych spacji. */
+function czystyTekst(tekst) {
+  return String(tekst == null ? '' : tekst)
+    .replace(/—/g, '–')
+    .replace(/(?<=\S)  +(?=\S)/g, ' ');
 }
 
 function czytajJSON(url) {
@@ -137,7 +147,7 @@ function uruchomTlo() {
 /* ---------------- render ---------------- */
 function renderTure(tury) {
   const lista = $('#lista-tur');
-  // Podstrona "o-eksperymencie" nie ma kolumny rozmowy — tam ją pomijamy.
+  // Podstrona "o-eksperymencie" nie ma kolumny rozmowy, więc ją pomijamy.
   if (!lista) return;
   lista.innerHTML = '';
 
@@ -156,13 +166,13 @@ function renderTure(tury) {
     head.innerHTML =
       '<span class="mowca ' + rola + '">' + bezpieczny(t.mowca) + '</span>' +
       '<span class="nr-tury">Tura ' + bezpieczny(t.tura) + '</span>' +
-      (t.nastroj ? '<span class="nastroj">' + bezpieczny(t.nastroj) + '</span>' : '') +
+      (t.nastroj ? '<span class="nastroj">' + bezpieczny(czystyTekst(t.nastroj)) + '</span>' : '') +
       '<span class="czas">' + bezpieczny((t.czas || '').replace('T', ' ')) + '</span>';
     art.appendChild(head);
 
     const mowa = document.createElement('div');
     mowa.className = 'mowa';
-    // Cytaty w formacie [plik|ref] „fragment" wycina z tekstu mowy —
+    // Cytaty w formacie [plik|ref] „fragment" wycina z tekstu mowy,
     // w mowie mają zostac same slowa, cytat zyje w osobnej sekcji.
     const akapity = (t.mowa || '')
       .replace(/\[[^\]|]+\|[^\]]+\]\s*[„"][^”"]+[”"]/g, '')
@@ -179,7 +189,7 @@ function renderTure(tury) {
     if (t.cytaty && t.cytaty.length) {
       const sek = document.createElement('div');
       sek.className = 'cytaty';
-      sek.innerHTML = '<h4>Cytowania — ' + t.cytaty.length + '</h4>';
+      sek.innerHTML = '<h4>Cytowania: ' + t.cytaty.length + '</h4>';
       t.cytaty.forEach((c) => {
         const klasa = c.zweryfikowany
           ? (c.status === 'DOKLADNIE' ? 'ok' : 'bliz')
@@ -190,7 +200,7 @@ function renderTure(tury) {
         const el = document.createElement('blockquote');
         el.className = 'citat ' + klasa;
         el.innerHTML =
-          '<span class="frag">„' + bezpieczny(c.fragment) + '”</span>' +
+          '<span class="frag">„' + bezpieczny(czystyTekst(c.fragment)) + '”</span>' +
           '<span class="ref">' + bezpieczny(c.plik + ' | ' + c.ref) +
           ' <span class="znaczka">' + znaczka + '</span></span>';
         sek.appendChild(el);
@@ -205,7 +215,7 @@ function renderTure(tury) {
         if (!t.sekcje[k]) return;
         const el = document.createElement('div');
         el.className = 'sekcja';
-        el.innerHTML = '<b>' + bezpieczny(k) + '</b>' + bezpieczny(t.sekcje[k]);
+        el.innerHTML = '<b>' + bezpieczny(k) + '</b>' + typografia(bezpieczny(t.sekcje[k]));
         sek.appendChild(el);
       });
       if (sek.children.length) art.appendChild(sek);
@@ -217,13 +227,13 @@ function renderTure(tury) {
 
 function renderStatusy(d) {
   $('#s-tura').textContent = d.meta.tura + (d.meta.liczba_tur ? ' / ' + d.meta.liczba_tur : '');
-  $('#s-bog').textContent = (d.nastroje && d.nastroje.bog) || '—';
-  $('#s-diabel').textContent = (d.nastroje && d.nastroje.diabel) || '—';
-  $('#temat').textContent = d.temat || 'rozmowa o ludzkości';
+  $('#s-bog').textContent = czystyTekst((d.nastroje && d.nastroje.bog) || '…');
+  $('#s-diabel').textContent = czystyTekst((d.nastroje && d.nastroje.diabel) || '…');
+  $('#temat').textContent = czystyTekst(d.temat || 'rozmowa o ludzkości');
 
   const ostatnia = d.tury && d.tury.length ? d.tury[d.tury.length - 1] : null;
-  $('#s-czas').textContent = ostatnia && ostatnia.czas ? ostatnia.czas.replace('T', ' ') : '—';
-  $('#f-stopka').textContent = 'stan na ' + (d.meta.zaktualizowano || '—');
+  $('#s-czas').textContent = ostatnia && ostatnia.czas ? ostatnia.czas.replace('T', ' ') : '…';
+  $('#f-stopka').textContent = 'stan na ' + (d.meta.zaktualizowano || '…');
 }
 
 function renderWeryfikacje(d) {
@@ -280,14 +290,14 @@ function renderWatki(d) {
   }
   d.watki.forEach((w) => {
     const li = document.createElement('li');
-    li.innerHTML = bezpieczny(w);
+    li.innerHTML = bezpieczny(czystyTekst(w));
     ul.appendChild(li);
   });
 }
 
 function renderPamiec(d) {
-  $('#p-bog').textContent = (d.pamiec && d.pamiec.bog) || '—';
-  $('#p-diabel').textContent = (d.pamiec && d.pamiec.diabel) || '—';
+  $('#p-bog').textContent = czystyTekst((d.pamiec && d.pamiec.bog) || '…');
+  $('#p-diabel').textContent = czystyTekst((d.pamiec && d.pamiec.diabel) || '…');
 }
 
 /* ---------------- odswiezanie ---------------- */
@@ -300,7 +310,7 @@ function odswiez(scisle) {
     const lad = $('#ladowanie');
     if (lad) lad.remove();
 
-    // Podstrona opisu nie renderuje rozmowy — ma tylko statyczny tekst.
+    // Podstrona opisu nie renderuje rozmowy, bo ma tylko statyczny tekst.
     if (!$('#lista-tur')) return true;
 
     renderStatusy(d);
@@ -315,7 +325,7 @@ function odswiez(scisle) {
     ostatniaTura = nowaTura;
 
     if (jestNowa && !scisle) {
-      // nowa tura — przewij do najnowszej
+      // nowa tura: przewij do najnowszej
       const ostatniaEl = document.querySelector('#lista-tur .tura:last-child');
       if (ostatniaEl) ostatniaEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }

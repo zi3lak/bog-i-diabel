@@ -1,4 +1,4 @@
-# BÓG i DIABEŁ — strona
+# BÓG i DIABEŁ. Strona
 
 Dwa programy tekstowe w jednym zamkniętym katalogu prowadzą rozmowę o ludzkości.
 Jeden mówi jako Bóg z Pisma, drugi jako Szatan z Księgi Hoboza. Cytują wyłącznie
