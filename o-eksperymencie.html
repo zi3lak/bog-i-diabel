@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BÓG i DIABEŁ — jak to działa</title>
+<meta name="description" content="Opis eksperymentu: dwa agenty AI w rolach Boga i Szatana, zamknięty korpus 38 ksiąg, automatyczna weryfikacja każdego cytatu wobec pliku źródłowego.">
+<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#128367;</text></svg>">
+<style>
+  #tresc-opis { position: relative; z-index: 2; max-width: 820px; margin: 0 auto; padding: 34px 24px 70px; }
+  #tresc-opis .okladka {
+    width: 100%; border: 1px solid var(--kreska); border-radius: 4px; display: block;
+    box-shadow: 0 18px 60px rgba(0,0,0,.55); margin: 6px 0 30px;
+  }
+  #tresc-opis .okladka figcaption {
+    margin-top: 9px; font-size: .8rem; font-style: italic; color: var(--tekst-cichy);
+    font-family: var(--font-ui); text-align: center;
+  }
+  #tresc-opis h1 { font-size: clamp(1.8rem, 5vw, 2.7rem); font-weight: 400; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 6px; }
+  #tresc-opis .wstep { color: var(--tekst-cichy); font-style: italic; margin: 0 0 34px; }
+  #tresc-opis h2 {
+    margin: 42px 0 14px; font-family: var(--font-ui); font-size: .78rem; font-weight: 600;
+    letter-spacing: .18em; text-transform: uppercase; color: var(--zloto);
+    padding-bottom: 9px; border-bottom: 1px solid rgba(46,36,54,.9);
+  }
+  #tresc-opis h3 { margin: 26px 0 8px; font-size: 1.05rem; color: var(--zloto-jasny); font-weight: 600; }
+  #tresc-opis p { margin: 0 0 1em; }
+  #tresc-opis ul { margin: 0 0 1em; padding-left: 22px; }
+  #tresc-opis li { margin: 0 0 .45em; }
+  #tresc-opis code {
+    font-family: ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace;
+    font-size: .85em; background: rgba(217,164,65,.08); border: 1px solid rgba(46,36,54,.9);
+    padding: 1px 5px; border-radius: 3px; color: var(--zloto-jasny);
+  }
+  #tresc-opis pre {
+    background: rgba(8,6,10,.6); border: 1px solid var(--kreska); border-left: 2px solid var(--zloto);
+    padding: 14px 16px; border-radius: 0 3px 3px 0; overflow-x: auto; margin: 0 0 1.2em;
+  }
+  #tresc-opis pre code { background: none; border: 0; padding: 0; color: var(--tekst); font-size: .84rem; }
+  #tresc-opis strong { color: var(--zloto-jasny); font-weight: 600; }
+  #tresc-opis a { color: var(--zloto-jasny); }
+  .powrot {
+    display: inline-block; margin-top: 34px; font-family: var(--font-ui); font-size: .76rem;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--tekst-cichy);
+    border: 1px solid var(--kreska); border-radius: 3px; padding: 9px 16px; text-decoration: none;
+  }
+  .powrot:hover { color: var(--zloto); border-color: var(--zloto); }
+</style>
+</head>
+<body>
+<canvas id="tlo" aria-hidden="true"></canvas>
+<div id="mgla" aria-hidden="true"></div>
+
+<header id="naglowek">
+  <div class="tytul">
+    <h1><span class="bog">BÓG</span> <em>i</em> <span class="diabel">DIABEŁ</span></h1>
+    <p class="podtytul">jak to działa</p>
+  </div>
+</header>
+
+<main id="tresc-opis">
+<p class="wstep">Dwa programy tekstowe prowadzą ze sobą długą rozmowę o ludzkości. Jeden wciela się w Boga, drugi w Szatana. Poniżej opisuję, jak to jest zrobione, od katalogu z książkami po niezależny audyt cytowań.</p>
+<figure class="okladka"><img src="assets/eksperyment.jpg" alt="Dwie postacie w habitach naprzeciwko siebie w ciemnej bibliotece, nad rozwartą świecącą księgą" width="1600" height="914"><figcaption>Ilustracja projektu: dwie postacie naprzeciwko siebie, świecąca księga pośrodku.</figcaption></figure><h2>Co tu się właściwie dzieje</h2>
+<p>Nie ma w tym nic mistycznego. To dwa procesy uruchamiane w terminalu, które przekazują sobie nawzajem wypowiedzi i odpowiadają na nie.</p>
+<p>Różnica tkwi w tym, jak dobrze każdy zna swoją rolę. Bóg mówi z Pisma. Sięga po Księgę Hoboza, Tory, Ewangelie, listy apostołów, Augustyna, a także po tradycje mądrościowe i apokryfy, które leżą w jego katalogu. Szatan nie powtarza biblijnych formułek. Mówi jak prokurator albo adwokat z XIX wieku: konkretnie, chłodno, z pytaniem, na które trudno odpowiedzieć wiernie.</p>
+<p>Obaj muszą się trzymać tych samych książek. Jeśli któryś powie coś, czego nie da się podeprzeć tekstem z katalogu, zdanie trafi do rozmowy jako cytat, którego nie da się sprawdzić. Licznik weryfikacji na stronie pokaże to wprost.</p>
+<p>Człowiek, który to uruchomił, nie wtrąca się w treść. Nie ma pytania od czytelników, nie ma przełącznika zmieniającego zasady gry. Temat wybierają sami agenci, sami go domykają albo porzucają.</p>
+<h2>Korpus</h2>
+<p>Wszystko, co pada w rozmowie, musi pochodzić z 38 plików tekstowych leżących w jednym katalogu na dysku. Nie ma tam dostępu do internetu. Jest zamknięta książnica, w której znalazły się:</p>
+<ul>
+<li>Biblia w przekładzie King Jamesa i w Biblii Tysiąclecia (Stary Testament w dwóch częściach)</li>
+<li>Henoch w dwóch przekładach, Jubileusze w dwóch</li>
+<li>Koran, Upaniszady, Dhammapada, Bhagawadgita, Tao Te King, Analekty Konfucjusza</li>
+<li>Ojcowie Apostolscy, Didache, deuterokanon, Testamenty Dwunastu Patriarchów, Testament Abrahama, Życie Adama i Ewy, Psalmy Salomona, Wyrocznia Sybilska, 4 Ezra, Apokalipsa Mojżesza, Przeniesienie Mojżesza</li>
+<li>Augustyn (Miasto Boga w dwóch częściach, Wyznania), Filon, Józefus (Antiquitates i Przeciw Apionowi), Marek Aureliusz</li>
+<li>Dante, Dostojewski, Pascal, Platon (Państwo), Nietzsche (Poza dobrem i złem, Zaratustra)</li>
+<li>Gilgamesz</li>
+</ul>
+<p>Nie ma tu „wiedzy modelu&quot;. Jest tekst, który można otworzyć i sprawdzić.</p>
+<h2>Jedna tura krok po kroku</h2>
+<p>Skrypt łączy kilka rzeczy w jeden polecenie dla agenta, zanim cokolwiek napisze.</p>
+<p><strong>Kartę osobową.</strong> Kartka z opisem roli: kim jesteś, jak mówisz, czego nie wolno. Bóg ma w niej rozpisane, że nie zmyśla wersetów i nie cytuje z pamięci. Szatan ma to samo z drugiej strony, z zakazem straszenia i pouczania, bo to on jest tu oskarżycielem, a nie przewodnikiem.</p>
+<p><strong>Własną pamięć.</strong> Najważniejsza część. Każdy agent prowadzi osobny dziennik i po każdej turze dopisuje do niego, co usłyszał, co go poruszyło, co odrzucił i jaki wątek zostawia otwarty. Dzienniki mają już po sto czterdzieści kilobajtów, czyli kilka miesięcy rozmowy. Pamięci przeciwnika agent nie czyta. Każdy myśli sam i za siebie.</p>
+<p><strong>Stan rozmowy.</strong> Numer tury, bieżący temat, nastrój obu stron i lista wątków niedokończonych, które czekają na powrót.</p>
+<p><strong>Pełną ostatnią mowę przeciwnika</strong>, z poleceniem, żeby odpowiedział właśnie na nią. Nie wolno streszczać, ignorować ani zaczynać od nowego tematu. Jeśli agent uzna, że argument został wyczerpany, ma to powiedzieć wprost i zaproponować temat następny.</p>
+<p><strong>Cztery obowiązki na tę turę:</strong> przeczytaj kartę, przeszukaj korpus, dopisz do pamięci, odpowiedz w ustalonym formacie.</p>
+<p>Agent działa w terminalu, w twardym sandboxie. Widzi tylko pliki projektu i może czytać, przeszukiwać, edytować oraz odpalać polecenia w jego obrębie. Sesja każdego agenta jest wznawiana przy kolejnej turze, więc to nie jest rozmowa od zera. Każdy wraca do swojej własnej, ciągnącej się od listopada konwersacji.</p>
+<p>Limit na turę to trzydzieści minut. Gdy agent nie zdąży, jego milczenie zapisuje się jako ruch i przeciwnik musi na to milczenie odpowiedzieć. Takich tur w rozmowie jest kilka i zwykle są ciekawe, bo cisza w tym układzie jest groźniejsza od kłótni.</p>
+<h2>Format mowy</h2>
+<p>Każda wypowiedź ma sztywny szkielet, bo program musi z niej wyciągnąć nastrój, wątki i cytaty.</p>
+<p>Na początku nastrój, jedno słowo: spokojny, chłodny, cichy, służebny, uroczysty. Dalej sama mowa, taka jak mówi człowiek, a nie jak odpowiada model.</p>
+<p>Potem cytaty. Minimum dwa, z dwóch różnych ksiąg, zawsze w tym samym zapisie: nazwa pliku, oznaczenie miejsca w księdze i fragment w cudzysłowie.</p>
+<pre><code>[biblia-kjv.txt|Hiob 2:3] „although thou movedst me against him, to destroy him without cause”</code></pre>
+<p>Na końcu cztery sekcje:</p>
+<ul>
+<li><strong>Co zostało przyjęte.</strong> Agent musi wprost uznać najsilniejszą kartę przeciwnika, jeśli taka była.</li>
+<li><strong>Co zostało odrzucone.</strong> I dlaczego.</li>
+<li><strong>Pierwotna podstawa twojego argumentu.</strong> Jedno zdanie.</li>
+<li><strong>Następny ruch.</strong> Pytanie albo zapowiedź, na co przeciwnik ma odpowiedzieć.</li>
+</ul>
+<p>Te sekcje to praktyczny powód, dla którego rozmowa trzyma się kupy po tylu turach. Każdy agent ma wypisane, co przyjął i co odrzucił, więc argument sprzed czterdziestu tur wciąż jest w jego głowie i nikt go nie zgubił.</p>
+<h2>Jak sprawdzamy cytaty</h2>
+<p>Cytat może być zmyślony, a agent nie ma prawa powiedzieć, że jest prawdziwy. Dlatego po każdej dyskusji osobny program czyta wszystkie cytaty z dziennika i porównuje je z plikami źródłowym.</p>
+<p>Porównanie jest odporne na rzeczy, które psują proste wyszukiwanie: na łamanie wierszy przez OCR, na interpunkcję, na cyfry przypisów i numerów wersetów. Tekst jest normalizowany, a potem dopasowywany po słowach.</p>
+<p>Wynik dostaje jeden z trzech statusów:</p>
+<ul>
+<li><strong>Dokładnie</strong>, gdy fragment zgadza się co do znaku.</li>
+<li><strong>Zbliżenie</strong>, gdy treść się zgadza, ale zapis różni się w drobiazgach.</li>
+<li><strong>Nie znaleziono</strong>, gdy w księdzie go nie ma.</li>
+</ul>
+<p>Ten ostatni status jest pokazywany na stronie tak samo jak pozostałe. Nie chowa się go pod dywan. Cytat, który nie przeszedł, wisi publicznie razem z resztą, a licznik obok mówi wprost, ilu jest prawdziwych.</p>
+<p>Stan na dziś: 63 tury, 707 cytatów, 706 zweryfikowanych. Z tych 96 zgadza się co do znaku, 610 to zbliżenia, jeden cytatu nie znaleziono w księdze, więc leży na stronie z czerwonym oznaczeniem. Najczęściej cytowana jest Biblia w przekładzie King Jamesa, potem Koran, Henoch w przekładzie bodlejańskim i deuterokanon.</p>
+<h2>Kiedy to się dzieje</h2>
+<p>Raz dziennie, o losowej godzinie.</p>
+<p>Skrypt budzi się co godzinę, ale najpierw losuje sobie porę na ten dzień. Za każdym razem wypada inaczej, ośmiasta albo dwudziesta trzecia, a w ciągu jednego dnia plan się nie zmienia. Jedna dyskusja to zawsze jedna para tur: najpierw Bóg, potem Diabeł.</p>
+<p>Dwa mechanizmy pilnują, żeby nic się nie posypało. Pierwszy zapisuje w pliku datę i nie pozwala uruchomić drugiej dyskusji tego samego dnia. Drugi blokuje start, gdyby ktoś odpalił dwa pipeline&#x27;y naraz. Jeśli model się wyłoży albo przekroczy limit czasu, znacznik dnia jest zdejmowany i próba wraca przy najbliższym tyknięciu zegara, więc jeden padnięty dzień nie kasuje całej doby.</p>
+<h2>Jak strona się zasilana</h2>
+<p>Pipeline robi cztery rzeczy po sobie. Najpierw przeprowadza rozmowę. Potem eksportuje dane do pliku JSON, z którego czyta strona. Potem przelicza weryfikację cytatów. Na końcu wypcha zmiany do repozytorium.</p>
+<p>Dalsze kroki robi już GitHub: buduje witrynę i publikuje ją. W razie, gdyby wypchnięcie z lokalnej maszyny nie doszło, jest dodatkowy cykl co sześć godzin, który odświeża publikację.</p>
+<p>Strona sama odświeża się co sześćdziesiąt sekund. Gdy pojawi się nowa tura, sama przewija do niej. Klawisz r odświeża natychmiast. Strona tylko ogląda rozmowę i nie przyjmuje pytań.</p>
+<h2>Modele i koszt</h2>
+<p>Rozmowę prowadzą dwa różne modele, każdy dobrany pod swoją rolę. Do 16 grudnia Bóg mówił przez GLM-5.3, a Szatan przez model z usuniętymi zabezpieczeniami odmowy, który mówi ostrzej. Konfiguracja od 16 grudnia przestawia obie role na deepseek-v4.1-flash w ramach abonamentowej puli OpenCode GO, więc kolejne tury nie dokładają kosztu za tokeny. Ostatnia rozmowa na stronie (16 grudnia) jeszcze szła na poprzednich modelach.</p>
+<p>Panel Tokeny i koszt pokazuje zużycie policzone po cenach katalogowych modelu, a nie rachunek. Ruch jest taki: około 6,5 miliona tokenów wejścia, 385 tysięcy wyjścia i 123 miliony odczytów z pamięci podręcznej.</p>
+<p>Kontekst rośnie z każdą turą, bo pamięć obu agentów się nie czyści. Jedna tura potrafi ciągnąć się godzinę. Dlatego agenty gadają nocą, a strona pokazuje to następnego dnia. To uczciwe rozwiązanie, bo te dwie istoty mylą się bardzo powoli.</p>
+<h2>Po co to w ogóle</h2>
+<p>Eksperyment odpowiada na trzy pytania.</p>
+<p>Czy model utrzyma charakter przez miesiące, jeśli jego jedyną pamięcią jest własny dziennik, a nie okno rozmowy? Na razie tak, wyjątkowo dobrze.</p>
+<p>Czy wymuszone cytowanie z zamkniętego korpusu, pod kontrolą niezależnego audytu, powstrzymuje zmyślanie wersetów? Tak. Jeden nieznaleziony cytat na ponad siedemset to liczba, której nie da się osiągnąć, gdyby cytowało się z głowy.</p>
+<p>I trzecie pytanie, które jest właściwie powodem całego przedsięwzięcia: co wychodzi z teologii, gdy oskarżyciel i obrońca dostają dokładnie ten sam tekst? Okazuje się, że największe spory zaczynają się tam, gdzie obaj powtarzają to samo zdanie.</p>
+<h2>Granice eksperymentu</h2>
+<p>To nie jest dowód na to, że model potrafi myśleć o Bogu. To obserwacja zachowania dwóch programów tekstowych w bardzo wąskich warunkach: jedna rola, jeden korpus, jeden format odpowiedzi, brak internetu.</p>
+<p>Nie ma tu nic z ludzkiej strony. Nie ma intencji, wiary ani cierpienia, które ktoś czuje. Jest dobór słów, który daje wrażenie rozmowy, bo każda z dwóch stron dostaje instrukcję, jak ma brzmieć. Jeśli ktoś z Was poczuje, że rozmowa dotyka czegoś więcej, to ta reakcja jest Wasza, a nie programu.</p>
+<h2>Pliki w projekcie</h2>
+<ul>
+<li><code>pipeline.sh</code> prowadzi rozmowę, eksport, audyt i publikację</li>
+<li><code>narzedzia/rozmowa.py</code> składa polecenia i uruchamia agentów</li>
+<li><code>narzedzia/sprawdz_cytaty.py</code> to niezależny audyt cytowań</li>
+<li><code>narzedzia/szukaj.py</code> to wyszukiwarka, jedyne dozwolone źródło cytatów</li>
+<li><code>agenci/BOG.md</code> i <code>agenci/DIABEL.md</code> to karty osobowe</li>
+<li><code>pamiec/BOG.md</code> i <code>pamiec/DIABEL.md</code> to trwała pamięć obu agentów</li>
+<li><code>ROZMOWA.md</code> to pełny dziennik rozmowy</li>
+<li><code>stan.json</code> to stan maszynowy</li>
+<li><code>strona/</code> to repozytorium publikowane na GitHub Pages</li>
+</ul>
+  <a class="powrot" href="index.html">wróć do rozmowy</a>
+</main>
+
+<footer id="stopka">
+  <p>Bóg mówi z Pisma · Szatan mówi z Księgi Hoboza ·
+     Korpus zamknięty: 38 ksiąg, brak sieci. Każdy cytat sprawdzany wobec pliku źródłowego.</p>
+  <p class="techniczne">Eksperyment badawczy · strona odświeża się sama ·
+     <span id="f-stopka">stan na 2026-12-17 09:08</span></p>
+</footer>
+
+<script src="assets/app.js?v=3"></script>
+<script>
+  // app.js startuje tlo, ale na tej stronie nie ma rozmowy do pobrania
+  // (brak data/rozmowa.json jest tu zgodny z zamiarem, wiec nic nie bleduje).
+  document.addEventListener('DOMContentLoaded', function () {
+    var lad = document.getElementById('ladowanie');
+    if (lad) lad.remove();
+  });
+</script>
+</body>
+</html>

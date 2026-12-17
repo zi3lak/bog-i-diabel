@@ -146,6 +146,14 @@ body {
 .status.bog b { color: var(--bog); }
 .status.diabel b { color: var(--diabel); }
 
+.link-opis { margin: 20px 0 0; }
+.link-opis a {
+  font-family: var(--font-ui); font-size: .74rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--tekst-cichy); text-decoration: none; border-bottom: 1px solid var(--kreska);
+  padding-bottom: 3px; transition: color .3s ease, border-color .3s ease;
+}
+.link-opis a:hover { color: var(--zloto); border-color: var(--zloto); }
+
 /* ---------- układ ---------- */
 #tresc {
   position: relative;

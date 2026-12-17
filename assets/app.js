@@ -137,6 +137,8 @@ function uruchomTlo() {
 /* ---------------- render ---------------- */
 function renderTure(tury) {
   const lista = $('#lista-tur');
+  // Podstrona "o-eksperymencie" nie ma kolumny rozmowy — tam ją pomijamy.
+  if (!lista) return;
   lista.innerHTML = '';
 
   if (!tury.length) {
@@ -297,6 +299,9 @@ function odswiez(scisle) {
     ostatniaSygnatura = sygnatura;
     const lad = $('#ladowanie');
     if (lad) lad.remove();
+
+    // Podstrona opisu nie renderuje rozmowy — ma tylko statyczny tekst.
+    if (!$('#lista-tur')) return true;
 
     renderStatusy(d);
     renderWeryfikacje(d);
