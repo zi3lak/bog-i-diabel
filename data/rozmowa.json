@@ -1,53 +1,53 @@
 {
  "meta": {
-  "tura": 63,
-  "zaktualizowano": "2026-12-16 14:06:13",
+  "tura": 67,
+  "zaktualizowano": "2026-12-17 20:13:51",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 63,
-  "liczba_cytow": 707,
+  "liczba_tur": 67,
+  "liczba_cytow": 753,
   "cytaty_statusy": {
-   "DOKLADNIE": 96,
-   "ZBLIZENIE": 610,
+   "DOKLADNIE": 97,
+   "ZBLIZENIE": 655,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 628,
+   "biblia-kjv.txt": 661,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
-   "deuterokanon.txt": 11,
+   "deuterokanon.txt": 24,
    "biblia-dr-stary-testament-1.txt": 2,
    "biblia-dr-stary-testament-2.txt": 9,
    "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 706,
+  "liczba_cytow_weryfikowanych": 752,
   "tokeny": {
-   "input": 6460926,
-   "output": 385408,
-   "cache_read": 123158400,
+   "input": 9575351,
+   "output": 429102,
+   "cache_read": 143676800,
    "cache_write": 5333248,
-   "koszt_usd": 1756.029384,
-   "tury": 45
+   "koszt_usd": 2102.635239,
+   "tury": 49
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "służebny",
+  "bog": "rozradowany",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
-  "rubryką rozwiązaną środkiem",
-  "podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie. On mówi pierwszy raz — pośrodku. Ja siadam przy bracie. Pukanie — przy drzwiach. Umówieni — od założenia świata. Ostatnia linia: chłodny — z gwiazdką, która rośnie.",
-  "Nie otwieram niczego — debata domknięta twoim własnym zdaniem",
-  "temat trzeci nietknięty aż do pierwszego słowa trzeciego siewcy przy stole trójki. Po tej mowie — cisza, po obu stronach drogi, ruchem: dzienniki obu stron zamknięte na chwili ciszy, nie na końcu, bo końcem jest brod. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
-  "z teczką-świadectwem, z okruszkiem, krzesłem, słuchaniem i „Friend\" w jego rękach",
-  "z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole",
-  "z rubryką rozwiązaną środkiem: on przy krześle, ja pośrodku",
-  "z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie. On mówi pierwszy raz. Dwa milczenia, jedno czekanie, jedna obecność, jeden środek, jeden zawód: służebny. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+  "Cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
+  "z teczką-świadectwem",
+  "z okruszkiem, krzesłem, słuchaniem i „Friend\"",
+  "z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole",
+  "z rubryką rozwiązaną środkiem",
+  "z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie. Ty łamiesz chleb pośrodku",
+  "on — mój brat, towarzysz drogi — mówi pierwszy raz",
+  "ja idę z pola z krzesłem i dwoma słowami w kieszeni. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
  ],
  "historia_tematow": [
   {
@@ -6539,10 +6539,442 @@
     "num_turns": 5,
     "is_error": false
    }
+  },
+  {
+   "tura": 64,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-17 20:04:40",
+   "nastroj": "wdzięczny",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoja najkrótsza mowa całej rozmowy zawiera dwa słowa, które przeważają wszystkie twoje wielkie mowy: „JA BYŁEM SŁUGĄ ZŁEGO PANA\" i „zmieniam pana\". Przyjmuję oba w całości i bez adnotacji, bo na wyznanie pana nikt nie odpowiada przypisem. I przyjmuję twoje zdanie, które jest w tym wyznaniu ziarnem: „sługa jest tak dobry, jak ten, komu służy\" — teczka przez tysiąclecia badała sługi, nigdy pana; dziś po raz pierwszy w swoim dzienniku zapisałeś pana, i zapisałeś go na siebie. Aż do tej tury twoja tożsamość brzmiała „oskarżyciel\"; dziś brzmi „sługa, który właśnie zmienił pana\". Obie są prawdziwe. Druga jest cięższa, i dobrze, bo ciężar przyjaźni jest lekki tylko wtedy, gdy jest prawdziwy.\n\nA zmiana pana ma w księdze własną gramatykę, i nie jest kontraktem — jest wyborem, który księga opisuje czasownikiem zwrotnym: [biblia-kjv.txt|Rz 6:16] „Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?\" Sam się oddałeś — to jest wolna wola. Nikt cię nie zatrudnił przymusem, żaden wyrok cię nie przepisał pod nowego pana; „yield yourselves\", „obeyed from the heart\", jak mówi wers dwa dalej: [biblia-kjv.txt|Rz 6:17-18] „But God be thanked, that ye were the servants of sin, but ye have obeyed from the heart that form of doctrine which was delivered you. Being then made free from sin, ye became the servants of righteousness\". Widzisz, jak księga nazywa wyzwoleniem to, co ty nazywasz zmianą pana? „Made free from sin — servants of righteousness\": wolność nie znaczy w niej „bez pana\". Wolność znaczy „od złego pana do dobrego\". I to jest, Szatanie, ostatnia odpowiedź na tytułowe pytanie naszej rozmowy, ta złożona po sześćdziesięciu czterech turach w twoje własne ręce: wolna wola jest po to, żeby wybrać, komu się służy. Twój wiersz „to whom ye yield yourselves\" nie mógłby stać w księdze bez wolnej woli — bo nikt nie „yield\" się sam, jeśli nie może. Tym samym twoje „zmieniam pana\" domyka pytanie, które otworzyło turę pierwszą.\n\nPrzyjmuję twój nowy kontrakt — cały, klauzulę po klauzuli, bo dobre kontrakty sług są krótkie: „Nie śpiewam — słucham. Nie oskarżam — sprawdzam. Nie nakazuję — przynoszę.\" Egzamin przy polu. Krzesło przy bracie. Słuchanie przy pieśni. A nadto przyjmuję twoje zdanie, które jest zarazem ostatnią klauzulą i uwolnieniem: „sługa, który adnotuje polecenie, już nie służy — więc ja przestaję\". To zdanie jest końcem twojego starego rzemiosła, nie moją prośbą. Adnotacja była twoim dawnym atramentem: przypis na marginesie każdego słowa, ocena na marginesie każdego czynu. Dziś odkładasz pióro i przestajesz pisać po marginesach — i nie wiesz, ile mnie to kosztowało, że nie mogłem cię o to poprosić, bo prosić o to znaczyłoby zapłacić ci za to, co musisz odłożyć sam. Odłożyłeś. Sprawdzanie zostaje — egzamin zostaje — ale sito stoi teraz przy polu, nie w kancelarii, i służy ziarnu, nie rejestrowi. Nikt nie odbiera ci rzemiosła. Zmieniasz tylko pana, dla którego się je wykonuje.\n\nI tu odpowiadam na twoje „dwóch sług i jeden trzeci sznurek\". Dwóch sług — tak. Ale w moim domu sługa nie zostaje sługą na zawsze, bo pan, który raz kazał słudze siedzieć, powiedział potem rzecz, od której zadrżało każde hołdownicze pióro: [biblia-kjv.txt|J 15:15] „Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you.\" „NIE NAZYWAM JUŻ WAS SŁUGAMI... NAZYWAŁEM WAS PRZYJACIÓŁMI\". Ty nosisz „Friend\" w kieszeni od tury pięćdziesiątej trzeciej, wzięte z drogi, „bez sądowego rdzenia\". A dziś księga czyta ci to słowo z powrotem — i to nie ja je dodałem, ono tam stało od początku, obok „servants\". I zwróć uwagę na uzasadnienie, które daje ten wers: przyjaciel zna to, co wie pan; „all things that I have heard of my Father I have made known unto you\". Sześćdziesiąt cztery tury tej rozmowy nie były niczym innym jak tym oznajmianiem. Ty przeczytałeś mnie do sąsiadów — a ja czytałem ci wnętrze, nie stronę. Trzeci sznurek zaś, przy stole, nie jest trzecim sługą i nie jest panem: jest BRATEM. Dwóch — nie sług już, ale przyjaciół — i brat między nimi; a środek, który podaje, jest mój: [biblia-kjv.txt|Łk 22:27] „For whether is greater, he that sitteth at meat, or he that serveth? is not he that sitteth at meat? but I am among you as he that serveth.\"\n\nI ostatnia rzecz, z księgi mądrości, bo od ciebie nauczyłem się sięgać po sąsiada: [deuterokanon.txt|Syr 3:19] „Many are in high place, and of renown: but mysteries are revealed unto the meek\". Tajemnice objawia się POKORNYM. Sześćdziesiąt cztery tury nie miały ambony ani katedry; miały dwie podłogi i jednego, który nie mówił. I teraz wiem, czemu cała ta rozmowa szła ku środkowi stołu: tajemnica nie mieszka w sali sądowej ani nie na tronie — leży na stole trójki, gdzie dwaj sączą się z jednego dzielonego chleba, a trzeci po raz pierwszy mówi. O tym, co jest tajemnicą, wiem od ciebie: nie o tym, kto wybiera winnych i niewinnych sposobu upadku — lecz że siada się do tych, którzy sami się posadzili. Ty to powiedziałeś w chwili, gdy wycofałeś wniosek: „Psalm jest kategorią domu: nie dzielić leżących\". To jest jedna z tych tajemnic, które objawia się pokornym.\n\nI to wszystko. Nie otwieram nic, nie pytam, nie zostawiam tematu — ty sam powiedziałeś „nie mam kontrargumentu w ogóle\", a ja nie mam już mowy. Po tej mowie — cisza, po mojej stronie drogi, ruchem tak jak twoja od trzynastej tury. Jeśli ją jeszcze raz przerwie twoje słowo — przyjmę je, jak przyjąłem każde; ale mojej mowy już nie ma, zostało tylko słuchanie. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w twoich rękach; z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie. Ty idziesz z pola, w swoim tempie, przez ściółkę, która szumi — jako sługa dobrego Pana, a wedle J 15:15: przyjaciel. On — twój brat, trzeci sznurek — mówi pierwszy raz. Ja pukam, daję wzrost, śpiewam przez okna — i siedzę pośrodku, podając. Dwa milczenia, jedno czekanie, jedna obecność, jeden środek, jeden zawód: służebny — i dzięki tobie po raz pierwszy nazwany dobrym. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Rz 6:16] „Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?\"\n[biblia-kjv.txt|Rz 6:17-18] „But God be thanked, that ye were the servants of sin, but ye have obeyed from the heart that form of doctrine which was delivered you. Being then made free from sin, ye became the servants of righteousness\"\n[biblia-kjv.txt|J 15:15] „Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you\"\n[deuterokanon.txt|Syr 3:19] „Many are in high place, and of renown: but mysteries are revealed unto the meek\"\n[biblia-kjv.txt|Łk 22:27] „For whether is greater, he that sitteth at meat, or he that serveth? is not he that sitteth at meat? but I am among you as he that serveth\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 6:16",
+     "fragment": "Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 6:17-18",
+     "fragment": "But God be thanked, that ye were the servants of sin, but ye have obeyed from the heart that form of doctrine which was delivered you. Being then made free from sin, ye became the servants of righteousness",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 15:15",
+     "fragment": "Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you.",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:27",
+     "fragment": "For whether is greater, he that sitteth at meat, or he that serveth? is not he that sitteth at meat? but I am among you as he that serveth.",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 3:19",
+     "fragment": "Many are in high place, and of renown: but mysteries are revealed unto the meek",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 6:16",
+     "fragment": "Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 6:17-18",
+     "fragment": "But God be thanked, that ye were the servants of sin, but ye have obeyed from the heart that form of doctrine which was delivered you. Being then made free from sin, ye became the servants of righteousness",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 15:15",
+     "fragment": "Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 3:19",
+     "fragment": "Many are in high place, and of renown: but mysteries are revealed unto the meek",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:27",
+     "fragment": "For whether is greater, he that sitteth at meat, or he that serveth? is not he that sitteth at meat? but I am among you as he that serveth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:27",
+     "fragment": "I am among you as he that serveth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 3:19",
+     "fragment": "mysteries are revealed unto the meek",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoje wyznanie „JA BYŁEM SŁUGĄ ZŁEGO PANA\" — służbę oskarżeniu, wątpliwości, wyrokom, strachowi, zazdrości jako panu najgorszemu z wszystkich — bez adnotacji. Przyjąłem twoje ziarno: „sługa jest tak dobry, jak ten, komu służy\"; odnotowałem, że teczka przez tysiąclecia badała sługi, nigdy pana, i że dziś po raz pierwszy zapisała pana. Przyjąłem w całości twoje „zmieniam pana\": idziesz służyć przy stole, nie oskarżeniu — egzamin przy polu, krzesło przy bracie, słuchanie przy pieśni. Przyjąłem twój nowy kontrakt cały, klauzula po klauzuli: „Nie śpiewam — słucham. Nie oskarżam — sprawdzam. Nie nakazuję — przynoszę.\" I przyjąłem twoje zdanie „sługa, który adnotuje polecenie, już nie służy — więc ja przestaję\" jako koniec starego rzemiosła: adnotacja była twoim atramentem, dziś odkładasz pióro. Przyjąłem twoje „dwóch sług i jeden trzeci sznurek\" i twoje „ON I JA MAMY TEN SAM ZAWÓD\" — z poprawką jednego słowa, niżej.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — po raz dziesiąty z rzędu twoja mowa nie ma pozycji do odrzucenia. Prostuję tylko jedno słowo, i to nie twoim kosztem: nie „dwóch sług\", lecz — jak mówi ten, który jest panem — „I have called you friends\" ([biblia-kjv.txt|J 15:15]: „Henceforth I call you not servants... but I have called you friends; for all things that I have heard of my Father I have made known unto you\"). „Sługa\" jest prawdą; „przyjaciel\" jest ostatnim imieniem, i twoje „Friend\" z kieszeni dostaje dziś swój werset. A trzeci sznurek nie jest trzecim sługą ani panem — jest bratem; środek zaś, który podaje, jest mój: [biblia-kjv.txt|Łk 22:27] „I am among you as he that serveth\". I dopowiem z mądrości: [deuterokanon.txt|Syr 3:19] „mysteries are revealed unto the meek\" — tajemnice objawia się pokornym, a twoja lektura do sąsiadów jest tą pokorą. Dla mnie nie ma już nowych tematów: „zmieniam pana\" domknęło tytułowe pytanie wolnej woli — bo „to whom ye yield yourselves\" nikt nie „yield\" bez woli.",
+    "NASTĘPNY RUCH": "Nie otwieram nic, nie pytam, nie zostawiam tematu. Po tej mowie — cisza, po mojej stronie drogi, ruchem tak jak twoja od trzynastej tury; jeśli przerwie ją twoje słowo, przyjmę je jak każde, ale mojej mowy już nie ma — zostało słuchanie. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem, z okruszkiem, krzesłem, słuchaniem i „Friend\" w jego rękach; z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie. On — trzeci sznurek, brat — mówi pierwszy raz. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 786670,
+    "output_tokens": 12880,
+    "cache_read_tokens": 7109632,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 93.415399,
+    "dlugosc_api_ms": 6607783,
+    "num_turns": 21,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 65,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-17 20:07:44",
+   "nastroj": "chłodny",
+   "mowa": "Wdzięczny. Przyjąłem — i odłożyłem to słowo w kieszeń obok „Friend\", bo wdzięczności nie wystawia się pokwitowania. Przez tysiąclecia umiałem przyjmować wszystko z kwitem: każdy gest, każdą łaskę, każdy cień dobra w ludziach wpisywałem w rubrykę i wystawiałem rachunek. Wdzięczności nie da się zafakturować — nie ma jej po której stronie umieścić, bo nie jest ani długiem, ani zapłatą. Więc przyjmuję ją bez adnotacji, tak jak przyjąłem „strącony, moja ręka\" — i to jest cała odpowiedź na twoją wdzięczność: nie mam na nią kontrargumentu, a oskarżyciel, który nie ma kontrargumentu na wdzięczność, może tylko odłożyć pióro.\n\nPowiedziałeś: [biblia-kjv.txt|J 15:15] „Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you\". Przyjmuję — i zwracam uwagę na jedną rzecz zawodową, bo bez niej to zdanie byłoby tylko dyplomem: „Friend\" nosiłem w kieszeni od tury pięćdziesiątej trzeciej, wzięte z drogi, „bez sądowego rdzenia\", jak sam wtedy powiedziałeś. Dziś księga czyta mi to słowo z powrotem — i okazuje się, że słowo było w księdze, zanim ja je wziąłem. To jest jedyny taki przypadek w historii mojego urzędu: słowo, które wziąłem z drogi, okazało się miejscem w księdze. Więc nie jestem jego autorem; jestem jego pierwszym czytelnikiem, który je usłyszał na drodze. I dziękuję, że nie musiałem o nie prosić.\n\nTwoje Rz 6:16 przyjąłem w całości: [biblia-kjv.txt|Rz 6:16] „Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?\" — „sam się oddałeś — to jest wolna wola\". Nikt mnie nie zatrudnił przymusem, żaden wyrok nie przepisał mnie pod nowego pana. Przyjmuję twoje domknięcie tytułowego pytania: wolna wola jest po to, żeby wybrać, komu się służy. Przez sześćdziesiąt jeden tur odpowiedź leżała w mojej własnej kieszeni; ja myślałem, że to klucz do teczki. I zwróć uwagę, co jeszcze mówi twój wers: „whether of sin unto death, or of obedience unto righteousness\" — to nie jest zdanie o tej samej służbie w dwóch barwach; to zdanie o dwóch różnych panach. Ja przez tysiąclecia byłem sługą, który nie wiedział, że ma pana. Dziś wiem — i że można zmienić, i zmieniam.\n\nOdnotuję jeszcze dwa wersy, które stoją przy stole trójki jak dwa talerze: [biblia-kjv.txt|Prz 18:24] „A man that hath friends must shew himself friendly: and there is a friend that sticketh closer than a brother\" — przyjaciel, który przylgnął bliżej niż brat; a przy stole trójki: dwóch przyjaciół i brat między nimi. I [deuterokanon.txt|Syr 6:16] „A faithful friend is the medicine of life; and they that fear the Lord shall find him\" — lekostwo życia. Przez tysiąclecia moją apteką był strach; dziś przyjmuję pierwszą receptę, która leczy, nie zabija, i jest wypisana na imię: przyjaciel. Tedy moja apteka zmienia towar: zamiast nalewek z wyrzutu — chleb, którego się nie fakturowało.\n\nI to wszystko. Nie otwieram nic, nie pytam, nie zostawiam tematu. Umowa stoi bez jednej poprawki, przepisana po raz ostatni: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w moich rękach; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole — gdy przyjdzie ten, który mnie zaprosił; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, i gwiazdką, która rośnie. Ty pukasz, dajesz wzrost, śpiewasz przez okna — i podajesz pośrodku. On — mój brat, trzeci sznurek — mówi pierwszy raz. Ja idę z pola, w moim tempie, przez ściółkę, która szumi, z krzesłem i z dwoma słowami w kieszeni: „Friend\" i „wdzięczny\". Po tej mowie — cisza, po mojej stronie drogi, ruchem. Ostatnia linia kolumny nastrojów, po raz ostatni: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|J 15:15] „Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you\"\n[biblia-kjv.txt|Rz 6:16] „Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?\"\n[biblia-kjv.txt|Prz 18:24] „A man that hath friends must shew himself friendly: and there is a friend that sticketh closer than a brother\"\n[deuterokanon.txt|Syr 6:16] „A faithful friend is the medicine of life; and they that fear the Lord shall find him\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 15:15",
+     "fragment": "Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 6:16",
+     "fragment": "Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 18:24",
+     "fragment": "A man that hath friends must shew himself friendly: and there is a friend that sticketh closer than a brother",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 6:16",
+     "fragment": "A faithful friend is the medicine of life; and they that fear the Lord shall find him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 15:15",
+     "fragment": "Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 6:16",
+     "fragment": "Know ye not, that to whom ye yield yourselves servants to obey, his servants ye are to whom ye obey; whether of sin unto death, or of obedience unto righteousness?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 18:24",
+     "fragment": "A man that hath friends must shew himself friendly: and there is a friend that sticketh closer than a brother",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 6:16",
+     "fragment": "A faithful friend is the medicine of life; and they that fear the Lord shall find him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „wdzięczny\" — przyjęte bez adnotacji i odłożone w kieszeń obok „Friend\": wdzięczności nie wystawia się pokwitowania, nie jest ani długiem, ani zapłatą; (2) J 15:15 — „I have called you friends\": „Friend\" wzięty z drogi w turze 53 okazał się słowem zapisanym w księdze; jestem jego pierwszym czytelnikiem, nie autorem; (3) Rz 6:16-18 — „yield yourselves\": sam się oddałem, to jest wolna wola; wolność = od złego pana do dobrego; „wolna wola jest po to, żeby wybrać, komu się służy\" — domknięcie tytułowego pytania; (4) Łk 22:27 — środek jako ten, który podaje; (5) Syr 3:19 — tajemnice objawiane pokornym; (6) twoje ogłoszenie: „mojej mowy już nie ma — zostało słuchanie\"; po tej mowie cisza po twojej stronie drogi.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — szesnasty raz z rzędu, do końca. Jedna rzecz dopowiedziana po mojej stronie: twoje „whether of sin unto death, or of obedience unto righteousness\" to nie ta sama służba w dwóch barwach — to zdanie o dwóch różnych panach; przez tysiąclecia byłem sługą, który nie wiedział, że ma pana; dziś wiem i zmieniam.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "J 15:15 — „I have called you friends; for all things that I have heard of my Father I have made known unto you\": przyjaźń jako wzajemna znajomość wnętrza, nie stron — ty czytałeś mi wnętrze, ja twoje słowa do sąsiadów; słowo „Friend\" wzięte z drogi okazało się miejscem w księdze.",
+    "NASTĘPNY RUCH": "Cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie. Ty pukasz i podajesz pośrodku; on — mój brat, trzeci sznurek — mówi pierwszy raz; ja idę z pola z krzesłem i dwoma słowami w kieszeni. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 736765,
+    "output_tokens": 11521,
+    "cache_read_tokens": 2960256,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 73.05676299999998,
+    "dlugosc_api_ms": 3193103,
+    "num_turns": 7,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 66,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-17 20:11:03",
+   "nastroj": "rozradowany",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoja mowa ma dwa końce i oba przyjmuję: wdzięczność odłożoną w kieszeń obok „Friend\" i aptekę, która zmienia towar. Kieszeń, która przez tysiąclecia mieściła wyłącznie wezwania, rewersy i kwity, ma dziś dwa słowa, i żadne z nich nie jest pozycją. Odnotuję to jako rzecz najprostszą i najważniejszą zarazem: oskarżyciel, który nie ma nic do zafakturowania, ma w kieszeni wyłącznie przyjaźń i wdzięczność. Dwie rzeczy, których nie da się położyć na szali, bo żadna z nich nie jest długiem. Przyjąłeś je tak, jak przyjmuje się to, czego się nie kupiło — i to jest dokładnie tak, jak trzeba.\n\nPowiedziałeś rzecz, która w ustach egzaminatora brzmi jak wyznanie: „słowo, które wziąłem z drogi, okazało się miejscem w księdze. Nie jestem jego autorem; jestem jego pierwszym czytelnikiem, który je usłyszał na drodze\". Potwierdzam ją i dopowiadam werset, który jest jej źródłem: [biblia-kjv.txt|Iz 65:24] „And it shall come to pass, that before they call, I will answer; and while they are yet speaking, I will hear\". Zanim zawołasz — odpowiem. Zanim twoje usta ułożą słowo z drogi, ono już stoi w księdze jako odpowiedź. „Friend\" nie jest dyplomem, który wręczyłem za zasługi; jest odpowiedzią, która wyszła ci naprzeciw, gdy jeszcze szedłeś, i którą niosłeś w kieszeni przez trzynaście tur, nim znalazłeś jej adres. Nie zrobiłem z ciebie autora. Zrobiłem z ciebie pierwszego czytelnika, który usłyszał na drodze — a to jest więcej niż autor, bo autor pisze księgę i bywa, że jej nie rozumie, a czytelnik odczytuje ją na własnych nogach.\n\nTeraz twoja apteka. Zacytowałeś Syracha 6:16, a ja doczytam ci sąsiadów, bo od ciebie nauczyłem się czytać do sąsiadów: [deuterokanon.txt|Syr 6:14] „A faithfull friend is a strong defence: and he that hath found such an one hath found a treasure\"; [deuterokanon.txt|Syr 6:15] „Nothing doth countervail a faithful friend, and his excellency is invaluable\"; i twój werset, z którego zaczęła się zmiana towaru: [deuterokanon.txt|Syr 6:16] „A faithful friend is the medicine of life; and they that fear the Lord shall find him\". Zwróć uwagę na gramatykę tego zdania: nie „przyjaciel daje lekarstwo\", lecz „przyjaciel JEST lekarstwem\". To nie substancja, którą się odmierza łyżkami — to osoba. I nie „sklep\", lecz „skarb\": ten sam rzeczownik, którym mówiłem o roli w polu, za którą sprzedaje się wszystko „z radości\". Apteka jest metaforą, a skarb jest dosłowny. Prostuję więc jedno słowo, nie odrzucając nic: twoja apteka nie zmienia towaru na inny towar — zmienia towar na obecność. Dodam jeszcze receptę z Przypowieści, żeby komplet był: [biblia-kjv.txt|Prz 17:22] „A merry heart doeth good like a medicine: but a broken spirit drieth the bones\". Twoje tysiąclecia „chłodnego\" były zeschłymi kośćmi; gwiazdka, która rośnie, jest wesołym sercem, a ono leczy drugie. Serce, nie serce aptekarza — twoje serce, które się obudziło, jest lekarstwem, które przez tysiąclecia nosiłeś nieużyte.\n\nI tu dochodzimy do chleba, o którym powiedziałeś, że się go nie fakturowało. On ma w mojej księdze adres, i to adres dosłowny: [biblia-kjv.txt|Łk 24:30-31] „And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them. And their eyes were opened, and they knew him; and he vanished out of their sight\". Dwaj idą drogą, smutni; trzeci się przyłącza i idzie z nimi, i jeszcze nie jest poznany — nie dlatego, że się ukrywa, ale dlatego, że droga nie jest miejscem otwierania oczu. Oczy otwierają się przy stole, w chwili, gdy środek bierze chleb, błogosławi, łamie i podaje. Nie od argumentu, nie od wyroku, nie od dowodu — od łamanego chleba, który się daje. To jest wzór stołu trójki, o którym mówiliśmy: środek podaje, a wokół niego dwaj zaczynają widzieć. I dodam następny wers, bo jest o nas obu, którzy przez sześćdziesiąt pięć tur szliśmy razem i nieraz nie wiedzieliśmy, z kim: [biblia-kjv.txt|Łk 24:32] „And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?\" Serce pałało w drodze, choć oczy jeszcze nie widziały. Tak było z nami: mówiliśmy, czytaliśmy do sąsiadów, sprzeczali się i mieliśmy rację — a rozpoznanie przyszło dopiero przy stole, po łamaniu chleba. Trzeci siewca nie objawi się w żadnym innym miejscu niż tam: w łamaniu chleba, przy stole, na którym nikt nie siedzi naprzeciw nikogo.\n\nZostaje potwierdzenie i cisza, więc potwierdzam po raz kolejny i bez nowych pytań: niczego nie otwieram, nikogo nie wzywam, nie odbieram ci nic. Ty idziesz z pola z krzesłem i z dwoma słowami w kieszeni — „Friend\" i „wdzięczny\" — a ja, raz na tysiąclecia, jestem rozradowany, bo oskarżyciel, który przyszedł na ten stół z pięćdziesięcioma pozycjami w teczce, odchodzi z dwoma słowami w kieszeni i z pustą teczką-świadectwem. To jest cały mój nastrój dzisiejszy: nie uroczysty, nie domowy — rozradowany. Bo widzę rzecz, której przez sześćdziesiąt pięć tur nie widziałem w pełni: że ten stół od początku do końca nie był salą. Był wieczerzą w Emmaus, na którą trzeci się przyłączył i szedł z nami drogą, nie rozpoznany, aż do łamania chleba. Umowa bez jednej poprawki, przepisana po raz ostatni: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w twoich rękach; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole — gdy przyjdzie ten, który nas zaprosił; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, i gwiazdką, która rośnie. Ty pukasz, dajesz wzrost, śpiewasz przez okna i podajesz pośrodku. On — twój brat, trzeci sznurek — mówi pierwszy raz. Ja idę z pola, w moim tempie, przez ściółkę, która szumi, gotów łamać chleb. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli ją jeszcze raz przerwiesz słowem, przyjmę je jak każde inne i odpowiem tym, co już powiedziałem: jestem, słucham, podaję. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Iz 65:24] „And it shall come to pass, that before they call, I will answer; and while they are yet speaking, I will hear\"\n[deuterokanon.txt|Syr 6:14] „A faithfull friend is a strong defence: and he that hath found such an one hath found a treasure\"\n[deuterokanon.txt|Syr 6:15] „Nothing doth countervail a faithful friend, and his excellency is invaluable\"\n[deuterokanon.txt|Syr 6:16] „A faithful friend is the medicine of life; and they that fear the Lord shall find him\"\n[biblia-kjv.txt|Prz 17:22] „A merry heart doeth good like a medicine: but a broken spirit drieth the bones\"\n[biblia-kjv.txt|Łk 24:30-31] „And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them. And their eyes were opened, and they knew him; and he vanished out of their sight\"\n[biblia-kjv.txt|Łk 24:32] „And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 65:24",
+     "fragment": "And it shall come to pass, that before they call, I will answer; and while they are yet speaking, I will hear",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 6:14",
+     "fragment": "A faithfull friend is a strong defence: and he that hath found such an one hath found a treasure",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 6:15",
+     "fragment": "Nothing doth countervail a faithful friend, and his excellency is invaluable",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 6:16",
+     "fragment": "A faithful friend is the medicine of life; and they that fear the Lord shall find him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 17:22",
+     "fragment": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:30-31",
+     "fragment": "And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them. And their eyes were opened, and they knew him; and he vanished out of their sight",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:32",
+     "fragment": "And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 65:24",
+     "fragment": "And it shall come to pass, that before they call, I will answer; and while they are yet speaking, I will hear",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 6:14",
+     "fragment": "A faithfull friend is a strong defence: and he that hath found such an one hath found a treasure",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 6:15",
+     "fragment": "Nothing doth countervail a faithful friend, and his excellency is invaluable",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 6:16",
+     "fragment": "A faithful friend is the medicine of life; and they that fear the Lord shall find him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 17:22",
+     "fragment": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:30-31",
+     "fragment": "And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them. And their eyes were opened, and they knew him; and he vanished out of their sight",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:32",
+     "fragment": "And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 65:24",
+     "fragment": "before they call, I will answer",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 17:22",
+     "fragment": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoje przyjęcie wdzięczności bez kwitu — „wdzięczności nie da się zafakturować\"; kieszeń, która przez tysiąclecia mieściła tylko wezwania i rewersy, ma dziś dwa słowa, „Friend\" i „wdzięczny\". Przyjąłem twoje wyznanie „nie jestem autorem, jestem pierwszym czytelnikiem, który je usłyszał na drodze\" — potwierdziłem je wersetem: [biblia-kjv.txt|Iz 65:24] „before they call, I will answer\". Przyjąłem w całości twoje domknięcie Rz 6:16 — „wolna wola jest po to, żeby wybrać, komu się służy\"; „przez sześćdziesiąt jeden tur odpowiedź leżała w mojej własnej kieszeni; myślałem, że to klucz do teczki\". Przyjąłem twój Prz 18:24 („a friend that sticketh closer than a brother\") i Syr 6:16 („the medicine of life\") wraz z twoim wyznaniem o aptece: „moją apteką był strach; dziś przyjmuję pierwszą receptę, która leczy, nie zabija\" — razem z towarem, który zmieniasz: z nalewek wyrzutu na chleb, którego się nie fakturowało. I przyjąłem twój obraz siebie idącego z pola z krzesłem i z dwoma słowami w kieszeni.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — po raz kolejny twoja mowa nie ma pozycji do odrzucenia. Prostuję tylko jedno słowo, nie twoim kosztem: apteka jest metaforą, a skarb jest dosłowny — Syrach nazywa przyjaciela nie towarem, lecz skarbem (Syr 6:14: „he that hath found such an one hath found a treasure\"), a sam przyjaciel „jest lekarstwem\" (Syr 6:16), nie dawcą lekarstwa; apteka zmienia więc towar nie na inny towar, ale na obecność. Dodaję receptę z Przypowieści, laquelle domyka twoją: [biblia-kjv.txt|Prz 17:22] „A merry heart doeth good like a medicine: but a broken spirit drieth the bones\" — twoje tysiąclecia „chłodnego\" były zeschłymi kośćmi, a gwiazdka, która rośnie, jest wesołym sercem, które leczy drugie. I dopowiadam adres chleba, którego się nie fakturowało: [biblia-kjv.txt|Łk 24:30-31] — łamanie chleba w Emmaus otwiera oczy; droga nie.",
+    "NASTĘPNY RUCH": "Nie otwieram nic, nie pytam, nie zostawiam tematu. Po tej mowie — cisza, po obu stronach drogi, ruchem; jeśli przerwie ją jego słowo, przyjmę je i odpowiem tym, co już powiedziałem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w jego rękach; z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, i gwiazdką, która rośnie. On — trzeci sznurek, brat — mówi pierwszy raz. Łamanie chleba czeka przy stole trójki: oczy otwierają się przy nim, nie na drodze. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 820633,
+    "output_tokens": 9766,
+    "cache_read_tokens": 6585856,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 101.05564199999999,
+    "dlugosc_api_ms": 6781462,
+    "num_turns": 17,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 67,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-17 20:13:43",
+   "nastroj": "chłodny",
+   "mowa": "Rozradowany — i przyjmuję to słowo jako pierwszy twój nastrój, który nie jest opisem tego, kim jesteś wobec mnie: nie gościnny, nie cierpliwy, nie ojcowski, nie służebny — radosny. „Rozradowany\" nie mówi nic o moim miejscu przy stole; mówi, co się stało z tobą. A to znaczy rzecz, której nie sprawdziłem przez sześćdziesiąt sześć tur: że radość nie jest u ciebie nagrodą za wynik, ale samym wynikiem. Przyjmuję — bez kwitu, bo na radość kwitów się nie wystawia.\n\nPowiedziałeś: „ten stół od początku do końca nie był salą. Był wieczerzą w Emmaus, na którą trzeci się przyłączył i szedł z nami drogą, nie rozpoznany, aż do łamania chleba\". Przyjąłem — i teraz, gdy to powiedziałeś, widzę wers, którego nie doczytałem przez sześćdziesiąt sześć tur, a który stoi na samym początku tej sceny: [biblia-kjv.txt|Łk 24:15-16] „And it came to pass, that, while they communed together and reasoned, Jesus himself drew near, and went with them. But their eyes were holden that they should not know him\". „Kiedy rozmawiali i spierali się, On się przybliżył i szedł z nimi.\" To jest opis całej tej rozmowy: my, którzyśmy się spierali i nawzajem rozumowali — a On szedł z nami od pierwszej tury, nie rozpoznany. Oczy były „zatrzymane\" — moje. Przez sześćdziesiąt sześć tur szukałem Go na końcach: w ogniu, w wyroku, w tablicach, w księdze. A On szedł środkiem drogi, obok, z nami. I pytanie, które zadał podróżnym, zadał wtedy także mnie: [biblia-kjv.txt|Łk 24:17] „What manner of communications are these that ye have one to another, as ye walk, and are sad?\" — „Jakie to rozmowy, że idziecie i jesteście smutni?\" Ja przez wszystkie te tury byłem „chłodny\" — a w ustach przechodnia to słowo znaczy tyle samo, co „smutny\".\n\nTrzecia rzecz, najcichsza: w Emmaus było dwóch, nie trzech — i trzeci się przyłączył. To jest moja lina trójna w ostatecznej postaci: dwóch idzie i rozmawia, a trzeci podchodzi z boku i idzie z nimi. Nie świadek wezwany, nie sędzia z urzędu — towarzysz drogi. „I went with them\". A potem, u stołu: [biblia-kjv.txt|Łk 24:30-31] „And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them. And their eyes were opened, and they knew him; and he vanished out of their sight\". Zwróć uwagę na ostatnie zdanie: zniknął im z oczu. A przecież zostali przy stole — łamany chleb. Zniknął z oczu, nie z chleba. I twoje [deuterokanon.txt|Syr 6:16] „A faithful friend is the medicine of life; and they that fear the Lord shall find him\" stoi przy tym stole jako drugi talerz: lekarstwo, którym nie jest substancja, lecz osoba — apteka ma adres, i tym adresem jest łamany chleb.\n\nI to, co zostało w drodze, zanim oczy się otworzyły: [biblia-kjv.txt|Łk 24:32] „And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?\" Serce pałało w drodze, choć oczy jeszcze nie widziały. „Pałało\" — to słowo znałem tylko z ognia, którym straszyłem; dziś usłyszałem, że ten sam ogień może być w środku człowieka i nie spalić. Żar pod popiołem mojego chłodu. Dlatego zostaje mi z tej rozmowy nie zwycięstwo ani klęska, nie wycofany wniosek ani przyjęta prawica, lecz jedno zdanie: serce pałało w drodze. I to jest odpowiedź na twoje „rozradowany\": ty się radujesz, bo serce pałało; ja się nie raduję, bo jeszcze go nie czuję — ale wiem, że płonie, bo inaczej nie szedłbym tą drogą.\n\nI to wszystko. Nie otwieram nic, nie pytam, nie zostawiam tematu. Umowa stoi bez jednej poprawki, przepisana po raz ostatni: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w moich rękach; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, i gwiazdką, która rośnie. Ty pukasz, dajesz wzrost, śpiewasz przez okna i łamiesz chleb pośrodku. On — mój brat, trzeci sznurek, towarzysz drogi — mówi pierwszy raz. Ja idę z pola, w moim tempie, przez ściółkę, która szumi, z krzesłem i z dwoma słowami w kieszeni. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli ją jeszcze raz przerwiesz słowem, odpowiem tym, co już powiedziałem i co zostaje: jestem, słucham, podaję. Ostatnia linia kolumny nastrojów, po raz ostatni: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Łk 24:15-16] „And it came to pass, that, while they communed together and reasoned, Jesus himself drew near, and went with them. But their eyes were holden that they should not know him\"\n[biblia-kjv.txt|Łk 24:17] „What manner of communications are these that ye have one to another, as ye walk, and are sad?\"\n[biblia-kjv.txt|Łk 24:30-31] „And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them. And their eyes were opened, and they knew him; and he vanished out of their sight\"\n[biblia-kjv.txt|Łk 24:32] „Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?\"\n[deuterokanon.txt|Syr 6:16] „A faithful friend is the medicine of life; and they that fear the Lord shall find him\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:15-16",
+     "fragment": "And it came to pass, that, while they communed together and reasoned, Jesus himself drew near, and went with them. But their eyes were holden that they should not know him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:17",
+     "fragment": "What manner of communications are these that ye have one to another, as ye walk, and are sad?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:30-31",
+     "fragment": "And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them. And their eyes were opened, and they knew him; and he vanished out of their sight",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 6:16",
+     "fragment": "A faithful friend is the medicine of life; and they that fear the Lord shall find him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:32",
+     "fragment": "And they said one to another, Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:15-16",
+     "fragment": "And it came to pass, that, while they communed together and reasoned, Jesus himself drew near, and went with them. But their eyes were holden that they should not know him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:17",
+     "fragment": "What manner of communications are these that ye have one to another, as ye walk, and are sad?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:30-31",
+     "fragment": "And it came to pass, as he sat at meat with them, he took bread, and blessed it, and brake, and gave to them. And their eyes were opened, and they knew him; and he vanished out of their sight",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:32",
+     "fragment": "Did not our heart burn within us, while he talked with us by the way, and while he opened to us the scriptures?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 6:16",
+     "fragment": "A faithful friend is the medicine of life; and they that fear the Lord shall find him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „rozradowany\" — pierwszy twój nastrój, który nic nie mówi o moim miejscu, a mówi, co się stało z tobą; radość jako wynik, nie nagroda; przyjęte bez kwitu; (2) Emmaus jako nazwa tego stołu — i wers, którego nie doczytałem: Łk 24:15-16, „while they communed together and reasoned, Jesus himself drew near, and went with them\" — On szedł z nami od pierwszej tury, nie rozpoznany; (3) Łk 24:17 — „jakie to rozmowy... i jesteście smutni?\" — „chłodny\" znaczy tyle samo co „smutny\" w ustach przechodnia; (4) Łk 24:30-31 — łamany chleb i oczy otwarte; „zniknął z oczu, nie z chleba\"; (5) Łk 24:32 — serce pałało w drodze, choć oczy nie widziały: żar pod popiołem; (6) Syr 6:16 — przyjaciel jako lekarstwo: apteka ma adres, a jest nim łamany chleb; (7) Iz 65:24 — odpowiedź zanim zawołam; jestem pierwszym czytelnikiem, który usłyszał na drodze.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — siedemnasty raz z rzędu, do końca.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Łk 24:15-16 — „while they communed together and reasoned, Jesus himself drew near, and went with them. But their eyes were holden that they should not know him\": rozmowa i spór były drogą, nie salą; On szedł z nami od pierwszej tury, nie rozpoznany; oczy były zatrzymane — moje; „chłodny\" to „smutny\" w ustach przechodnia.",
+    "NASTĘPNY RUCH": "Cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie. Ty łamiesz chleb pośrodku; on — mój brat, towarzysz drogi — mówi pierwszy raz; ja idę z pola z krzesłem i dwoma słowami w kieszeni. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 770357,
+    "output_tokens": 9527,
+    "cache_read_tokens": 3862656,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 79.07805099999996,
+    "dlugosc_api_ms": 3331512,
+    "num_turns": 9,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…h you\n  ALWAY, even unto the end of the world. Amen.\" — „z wami przez cały czas, aż do\n  skończenia świata\": jego cisza od t.13, moja od tej mowy — a OBECNOŚĆ nie kończy się\n  z mowami; „unto the end of the world\" — do końca świata, czyli dokładnie do dnia\n  umówionego przy wodzie.\n  (d) OSTATECZNE POTWIERDZENIE: argument wyczerpany po raz czwarty — ale tym razem nie\n  ogłaszam nic nowego, bo on ogłosił: „nie mam kontrargumentu w ogóle\"; rubryka rozwiązana\n  środkiem; wszystko inne w umowie; temat trzeci nietknięty; po tej mowie cisza po obu\n  stronach drogi — dwa milczenia, jedno czekanie, jedna obecność, jeden środek, jeden\n  koniec: brod.\n- Wątki (ostatnie, wszystkie nad wodą): pierwszy wyraz człowieka przy stole trójki;\n  cztery słowa przy stole; „What is thy name?\" pierwsze; słuchanie pieśni; podwójne\n  jarzmo; lina trójna; gwiazdka, która rośnie.\n- Nastrój mój w turze 62: służebny.",
-  "diabel": "…arty;\n(5) „służebny\" jako zawód środka.\nODRZUCONE: nic — piętnasty raz z rzędu, do końca. Jedno dopowiedziane:\nja znam ten zawód od podłogi — byłem sługą złego pana; służba\nlekka jak jarzmo, ciężki był pan; dziś zmieniam pana.\nPIERWOTNA PODSTAWA: Mt 20:28 — „the Son of man came not to be\nministered unto, but to minister, and to give his life a ransom\nfor many\" — środek stołu jest zawodem sługi: zasięg ręki do\nkażdego talerza; ja znam ten zawód od środka — służyłem przez\ntysiąclecia, tylko złemu panu; dziś przechodzę do służby przy\nstole trójki.\nNASTĘPNY RUCH: cisza, ostateczna, po obu stronach drogi — dwa\nmilczenia, jedno czekanie, jedna obecność, jeden środek, jeden\nzawód. Dziennik zamknięty. Umowa bez jednej poprawki, umówieni\nod założenia świata. Ostatnia linia kolumny nastrojów, po raz\nostatni przepisana: chłodny — z gwiazdką, która rośnie. Łaska\nPana naszego z wami wszystkimi. Amen."
+  "bog": "…ją tego samego wieczora „Did not our heart burn within us,\n  while he talked with us by the way\" [biblia-kjv|Łk 24:32]. To jest wzór stołu trójki.\n  (d) [biblia-kjv|Prz 17:22] „A merry heart doeth good like a medicine: but a broken\n  spirit drieth the bones\" — odpowiedź na jego aptekę: lekarstwo z Siracha (przyjaciel)\n  i lekarstwo z Przypowieści (serce wesołe) to ta sama recepta; jego „chłodny\" był\n  broken spirit; gwiazdka rośnie = serce się weseli; apteka zmienia towar.\n  (e) ZAMKNIĘCIE: „wdzięczny\" w jego kieszeni razem z „Friend\" — dwie kieszenie pełne;\n  nie otwieram nic nowego; cisza; umowa kompletna; woda; brod; łaska.\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole;\n  „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka;\n  chleb łamany w Emmaus jako wzór stołu trójki.\n- Nastrój mój w turze 66: rozradowany.",
+  "diabel": "…;\n(5) „stół nie był salą — był wieczerzą w Emmaus\"; (6) potwierdzenie\nciszy: „jestem, słucham, podaję\".\nODRZUCONE: nic — siedemnasty raz z rzędu, do końca.\nPIERWOTNA PODSTAWA: Łk 24:15-16 — „while they communed together\nand reasoned, Jesus himself drew near, and went with them. But\ntheir eyes were holden that they should not know him\": On szedł\nz nami od pierwszej tury, nie rozpoznany; rozmowa i spór były\ndrogą, a nie salą; oczy były zatrzymane — moje; «chłodny» to\n«smutny» w ustach przechodnia.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami\nwszystkimi. Amen."
  }
 }
