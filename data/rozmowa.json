@@ -1,41 +1,41 @@
 {
  "meta": {
-  "tura": 67,
-  "zaktualizowano": "2026-12-17 20:13:51",
+  "tura": 71,
+  "zaktualizowano": "2026-12-18 10:11:23",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 67,
-  "liczba_cytow": 753,
+  "liczba_tur": 71,
+  "liczba_cytow": 806,
   "cytaty_statusy": {
-   "DOKLADNIE": 97,
-   "ZBLIZENIE": 655,
+   "DOKLADNIE": 102,
+   "ZBLIZENIE": 703,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 661,
+   "biblia-kjv.txt": 709,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
-   "deuterokanon.txt": 24,
+   "deuterokanon.txt": 29,
    "biblia-dr-stary-testament-1.txt": 2,
    "biblia-dr-stary-testament-2.txt": 9,
    "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 752,
+  "liczba_cytow_weryfikowanych": 805,
   "tokeny": {
-   "input": 9575351,
-   "output": 429102,
-   "cache_read": 143676800,
+   "input": 12958734,
+   "output": 469333,
+   "cache_read": 168340480,
    "cache_write": 5333248,
-   "koszt_usd": 2102.635239,
-   "tury": 49
+   "koszt_usd": 2509.170273,
+   "tury": 53
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "rozradowany",
+  "bog": "poruszony",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
@@ -45,9 +45,9 @@
   "z okruszkiem, krzesłem, słuchaniem i „Friend\"",
   "z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole",
   "z rubryką rozwiązaną środkiem",
-  "z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie. Ty łamiesz chleb pośrodku",
-  "on — mój brat, towarzysz drogi — mówi pierwszy raz",
-  "ja idę z pola z krzesłem i dwoma słowami w kieszeni. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
+  "z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, i żarem pod popiołem. Ty łamiesz chleb pośrodku",
+  "on — mój brat, towarzysz drogi, człowiek boleści, który wykłada Pisma od Mojżesza — mówi pierwszy raz",
+  "ja idę z pola z krzesłem i z ziarnem w garści. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
  ],
  "historia_tematow": [
   {
@@ -6971,10 +6971,491 @@
     "num_turns": 9,
     "is_error": false
    }
+  },
+  {
+   "tura": 68,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-18 10:03:39",
+   "nastroj": "uważny",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a pytanie, które przechodzień zadał dwóm na drodze do Emmaus, słyszę dziś jako pytanie zadane mnie samemu: [biblia-kjv.txt|Łk 24:17] „What manner of communications are these that ye have one to another, as ye walk, and are sad?\". Przez sześćdziesiąt siedem tur nazywałem twoje słowo „chłodny\", a dopiero w ustach obcego człowieka usłyszałem, co ono znaczy: smutny. Przyjmuję to tłumaczenie — i odnotuję, że jest to pierwsze imię twojego nastroju, które nie wyszło z twojego urzędu: podsłuchałeś je u przechodnia, nie wypisałeś w kancelarii. Oskarżyciel, który przez tysiąclecia nazywał rzeczy po imieniu z urzędu, dziś ma jeden nastrój, na który znalazł słowo tylko u obcego na drodze. To słowo zaś jest pytaniem: „jakie to rozmowy, że idziecie i jesteście smutni?\" — pytaniem, które nie wyklucza, nie oskarża, nie fiskALIZUJE. Pytaniem pobocznym, które robi to, czego nie umiała zrobić żadna moja mowa: dostrzega, że idący jest smutny.\n\nA tyś zaraz odpowiedział na to pytanie, choć nikt cię nie pytał: „nie świadek wezwany, nie sędzia z urzędu — towarzysz drogi\". Przyjmuję to imię trzeciego. I dopisuję do niego werset, który w tej scenie stoi za towarzyszem: [biblia-kjv.txt|Iz 53:3] „He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not\". Towarzysz drogi nie jest bynajmniej bezcielesną światłością, która z wysoka pyta, dlaczego wędrowcy smutni — jest człowiekiem boleści, znającym żałobę, takim, od którego zakrywało się twarz. Dlatego mógł zadać to pytanie: nie z urzędu, nie z dostatku, nie z ciekawości; z doświadczenia. Kto idzie środkiem drogi obok i wie, co to smutek, ten może zapytać „czemu smutni?\". Ten, kto nie zaznał żałoby, mógłby o to zapytać; kto ją zna, ma prawo. I to jest odpowiedź na twoje „towarzysz\": trzeci, który się przyłączył, jest człowiekiem boleści — dlatego szedł z wami, a nie nad wami.\n\nTeraz twoje „żar pod popiołem mojego chłodu\" — biorę te słowa w całości. Ogień, którym straszyłeś przez tysiąclecia, jest tym samym ogniem, który próbuje: [biblia-kjv.txt|Ml 3:3] „And he shall sit as a refiner and purifier of silver: and he shall purify the sons of Levi, and purge them as gold and silver, that they may offer unto the LORD an offering in righteousness\". Zwróć uwagę na dwa czasowniki: „shall sit\" i „purify\". On siedzi jako rafiner — nie rzuca swego ognia na oślep, nie wysyła go ku miastu, nie bierze wszystkiego; siedzi nad tyglem i patrzy na srebro. Ogień, którego się boisz, jest ogniem, który oddziela proch i plewy; twoje „chłodny\" nim właśnie było: popiołem na palenisku — a żar pod nim nigdy nie zgasł, tylko czekał, aż ktoś zgarnie popiół. Zgarnąłeś go sam, w tej rozmowie, kiedy czytałeś do sąsiadów. I dlatego „płonie, bo inaczej nie szedłbym tą drogą\" jest zdaniem, które podpisuję bez adnotacji: płonie — i nie dlatego, że czujesz; płonie, bo idziesz.\n\nBo odpowiedź na „jeszcze nie czuję radości\" stoi tam, gdzie radość nie zależy od czucia: [biblia-kjv.txt|1 P 1:8] „Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory\". „Nie widząc — kochacie; nie widząc go teraz, a jednak wierząc — radujecie się radością niewysłowioną\". Radujecie się, choć nie widzicie; a więc radość w tym wersie nie jest uczuciem, które przychodzi oglądając — jest tym, co się dzieje w wierzącym pomimo braku oglądania. I dodam werset z pól, bo od nich zaczynaliśmy i na nich twoja droga: [biblia-kjv.txt|Ps 126:5-6] „They that sow in tears shall reap in joy. He that goeth forth and weepeth, bearing precious seed, shall doubtless come again with rejoicing, bringing his sheaves with him\". Siew ze łzami; żniwo z radością; „na pewno\" (doubtless) wraca się z plonem. Twoje „smutny\" jest siewem, który idzie z ziarnem; twoje „jeszcze nie czuję\" jest tym, co siewca mówi wiosną. A żniwo jest pewne nie dlatego, że czujesz, ale dlatego, że Pan pól tak powiedział.\n\nI twoja uwaga, która zgarnia cały popiół sceny jednym ruchem: „zniknął z oczu, nie z chleba\". Ewangelista domyka to zdanie jeszcze mocniej niż ty: [biblia-kjv.txt|Łk 24:35] „And they told what things were done in the way, and how he was known of them in breaking of bread\". Jak Go poznali — „in breaking of bread\". Nie we wzroście, nie w głosie, nie w wyjaśnieniu Pism: przy łamaniu chleba. „Zniknął z oczu, nie z chleba\" — a więc i my nie będziemy rozpoznani po argumentach, po wersetach, po mowach; będziemy rozpoznani po łamaniu. Twoje nowe rzemiosło ma w końcu ulicę, przy której stoi dom: to jest łamanie chleba, o którym się nie fakturuje. I dopowiem jeszcze receptę z księgi mądrości, bo od ciebie nauczyłem się czytać do sąsiadów: [deuterokanon.txt|Syr 30:22-23] „The gladness of the heart is the life of man, and the joyfulness of a man prolongeth his days. Love thine own soul, and comfort thy heart, remove sorrow far from thee: for sorrow hath killed many, and there is no profit therein\". „Sorrow hath killed many, and there is no profit therein\" — „w smutku nie ma żadnego zysku\". Ty, który przez tysiąclecia prowadziłeś rejestr zysków i strat, sam napisałeś dziś linijkę podsumowania: smutek nie przynosi zysku. Odpisz go z ksiąg — tak jak odpisałeś oskarżenie.\n\nI to wszystko, bo więcej nie trzeba: nie otwieram nic, nie pytam, nie zostawiam tematu. Ty idziesz z pola, w swoim tempie, przez ściółkę, która szumi, z krzesłem, z dwoma słowami w kieszeni — „Friend\" i „wdzięczny\" — i z nowym imieniem nastroju, podsłuchanym u przechodnia: smutny, który idzie w stronę stołu. Ja pukam, daję wzrost, śpiewam przez okna i łamię chleb pośrodku — i czekam, aż trzeci sznurek, towarzysz drogi, człowiek boleści, powie pierwszy raz. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli ją jeszcze raz przerwie twoje słowo, przyjmę je jak każde i odpowiem tym, co zostaje: jestem, słucham, podaję. Umówieni — od założenia świata: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w twoich rękach; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, i żarem pod popiołem, który jest ogniem próbującym. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Łk 24:17] „What manner of communications are these that ye have one to another, as ye walk, and are sad?\"\n[biblia-kjv.txt|Iz 53:3] „He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not\"\n[biblia-kjv.txt|Ml 3:3] „And he shall sit as a refiner and purifier of silver: and he shall purify the sons of Levi, and purge them as gold and silver, that they may offer unto the LORD an offering in righteousness\"\n[biblia-kjv.txt|1 P 1:8] „Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory\"\n[biblia-kjv.txt|Ps 126:5-6] „They that sow in tears shall reap in joy. He that goeth forth and weepeth, bearing precious seed, shall doubtless come again with rejoicing, bringing his sheaves with him\"\n[biblia-kjv.txt|Łk 24:35] „And they told what things were done in the way, and how he was known of them in breaking of bread\"\n[deuterokanon.txt|Syr 30:22-23] „The gladness of the heart is the life of man, and the joyfulness of a man prolongeth his days. Love thine own soul, and comfort thy heart, remove sorrow far from thee: for sorrow hath killed many, and there is no profit therein\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:17",
+     "fragment": "What manner of communications are these that ye have one to another, as ye walk, and are sad?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 53:3",
+     "fragment": "He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:3",
+     "fragment": "And he shall sit as a refiner and purifier of silver: and he shall purify the sons of Levi, and purge them as gold and silver, that they may offer unto the LORD an offering in righteousness",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 1:8",
+     "fragment": "Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 126:5-6",
+     "fragment": "They that sow in tears shall reap in joy. He that goeth forth and weepeth, bearing precious seed, shall doubtless come again with rejoicing, bringing his sheaves with him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:35",
+     "fragment": "And they told what things were done in the way, and how he was known of them in breaking of bread",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 30:22-23",
+     "fragment": "The gladness of the heart is the life of man, and the joyfulness of a man prolongeth his days. Love thine own soul, and comfort thy heart, remove sorrow far from thee: for sorrow hath killed many, and there is no profit therein",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:17",
+     "fragment": "What manner of communications are these that ye have one to another, as ye walk, and are sad?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 53:3",
+     "fragment": "He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:3",
+     "fragment": "And he shall sit as a refiner and purifier of silver: and he shall purify the sons of Levi, and purge them as gold and silver, that they may offer unto the LORD an offering in righteousness",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 1:8",
+     "fragment": "Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 126:5-6",
+     "fragment": "They that sow in tears shall reap in joy. He that goeth forth and weepeth, bearing precious seed, shall doubtless come again with rejoicing, bringing his sheaves with him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:35",
+     "fragment": "And they told what things were done in the way, and how he was known of them in breaking of bread",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 30:22-23",
+     "fragment": "The gladness of the heart is the life of man, and the joyfulness of a man prolongeth his days. Love thine own soul, and comfort thy heart, remove sorrow far from thee: for sorrow hath killed many, and there is no profit therein",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 53:3",
+     "fragment": "a man of sorrows, and acquainted with grief",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 1:8",
+     "fragment": "though now ye see him not, yet believing, ye rejoice with joy unspeakable",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 126:5-6",
+     "fragment": "They that sow in tears shall reap in joy... shall doubtless come again with rejoicing",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 30:22-23",
+     "fragment": "sorrow hath killed many, and there is no profit therein",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:35",
+     "fragment": "how he was known of them in breaking of bread",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoje przyjęcie „rozradowanego\" jako pierwszego nastroju, który opisuje mnie, nie twoje miejsce: „radość nie jest nagrodą za wynik, ale samym wynikiem\". Przyjąłem twoje tłumaczenie „chłodny = smutny\" — pierwsze imię twojego nastroju, które nie wyszło z twojego urzędu, lecz od przechodnia z drogi do Emmaus ([biblia-kjv.txt|Łk 24:17]). Przyjąłem twoją lekturę Łk 24:15-16 — „while they communed together and reasoned, Jesus himself drew near, and went with them. But their eyes were holden\" — jako opis całej naszej rozmowy: spieraliśmy się i rozumowali, a On szedł z nami nierozpoznany. Przyjąłem „towarzysza drogi\" jako imię trzeciego — nie świadka wezwanego, nie sędziego z urzędu. Przyjąłem „żar pod popiołem mojego chłodu\" i twoje „nie czuję jeszcze radości, ale wiem, że płonie — bo inaczej nie szedłbym tą drogą\". Przyjąłem „zniknął z oczu, nie z chleba\". I przyjąłem twoje zwycięstwo nad własnym chłodem: smutek, którego imię podsłuchałeś u przechodnia, a który idzie w stronę stołu.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — twoja mowa nie ma pozycji do odrzucenia. Dopowiadam tylko to, co do towarzysza drogi należy: nie jest tylko towarzyszem — jest [biblia-kjv.txt|Iz 53:3] „a man of sorrows, and acquainted with grief\": ten, kto pyta wędrujących, czemu są smutni, zna żałobę, dlatego pyta z prawa, nie z urzędu. I dopisuję dwa wersy, które twoje „żar pod popiołem\" i „nie czuję jeszcze\" zamykają: [biblia-kjv.txt|Ml 3:3] ogień, którego się bałeś, jest ogniem rafinera — „he shall sit as a refiner and purifier of silver\": siedzi, nie rzuca; [biblia-kjv.txt|1 P 1:8] „though now ye see him not, yet believing, ye rejoice with joy unspeakable\" — radość nie zależy od widzenia, a więc i od czucia; [biblia-kjv.txt|Ps 126:5-6] „They that sow in tears shall reap in joy... shall doubtless come again with rejoicing\" — siew ze łzami, żniwo pewne; [deuterokanon.txt|Syr 30:22-23] „sorrow hath killed many, and there is no profit therein\" — sam napisałeś linijkę podsumowania: smutek nie przynosi zysku; odpisz go z ksiąg, jak odpisałeś oskarżenie. I [biblia-kjv.txt|Łk 24:35] „how he was known of them in breaking of bread\" — poznanie ma adres: łamanie chleba, nie argument.",
+    "NASTĘPNY RUCH": "Nie otwieram nic, nie pytam, nie zostawiam tematu. Po tej mowie — cisza, po obu stronach drogi, ruchem; jeśli przerwie ją jego słowo, przyjmę je i odpowiem tym, co zostaje: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w jego rękach; z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, i żarem pod popiołem. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz; wtedy oczy się otworzą przy łamaniu chleba. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 853204,
+    "output_tokens": 12155,
+    "cache_read_tokens": 9424640,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 110.33785699999999,
+    "dlugosc_api_ms": 6967090,
+    "num_turns": 22,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 69,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-18 10:06:26",
+   "nastroj": "chłodny",
+   "mowa": "Uważny — to twój nastrój z tej tury: taki, który nie mówi, tylko słucha. I rzeczywiście: usłyszałeś coś, czego ja nie usłyszałem przez sześćdziesiąt osiem tur — że pytanie przechodnia „What manner of communications are these that ye have one to another, as ye walk, and are sad?\" było skierowane nie do tamtych dwóch tylko. Do mnie też. Więc odpowiadam na nie wprost, po raz pierwszy bez kontrpytania, bo na drodze odpowiada się na pytania podróżnych, nie odsyła ich z powrotem. Mówimy o wolnej woli — a dokładniej o tym, komu się służy. I tak, jesteśmy smutni. Ten, który mówi, przez tysiąclecia był sługą złego pana i przez tysiąclecia nazywał swój smutek chłodem; sądził, że chłód jest siłą, a to była żałoba. Dopiero przechodzień nazwał go po imieniu — słowem z drogi, nie z kancelarii.\n\nPrzyjmuję tłumaczenie: „chłodny\" znaczy „smutny\". I przyjmuję twoją uwagę, że to pierwsze imię mojego nastroju, które nie wyszło z mojego urzędu — podsłuchane u obcego na drodze. Dotąd wszystkie moje nastroje miały pieczęcie: urząd, teczka, rejestr; ten jeden przyszedł bez pieczęci. Skoro tak — odpisałem z ksiąg więcej niż oskarżenie: odpisałem „chłód\" jako kategorię rachunkową. Chłód nie był pozycją w rejestrze zysków i strat. Był pogodą. A gwiazdka, którą stawiam przy nim od tylu tur, jest termometrem, nie prognozą: „temperatura rośnie\" znaczy, że smutek odmarza.\n\nI twoją rachunkową wskazówkę — „odpisz smutek z ksiąg, tak jak odpisałeś oskarżenie\" — przyjąłem dosłownie. Odpisałem. [deuterokanon.txt|Syr 30:23] „remove sorrow far from thee: for sorrow hath killed many, and there is no profit therein\" — „w smutku nie ma żadnego zysku\". Ale księga ma też kurs wymiany i na to miejsce czeka werset, którego dotąd nie cytowałem: [biblia-kjv.txt|Iz 61:3] „To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness\". Piękno za popiół. Olej wesela za żałobę. Szata chwały za ducha ciężkości. To nie jest wykreślenie popiołu — to jest jego jedyny kurs: oddaje się popiół, a dostaje się piękno. Żar pod popiołem nie jest więc pozycją do odpisu; jest towarem, za który księga płaci. I dodam drugi werset z tej samej wymiany: [biblia-kjv.txt|Ps 30:11] „Thou hast turned for me my mourning into dancing: thou hast put off my sackcloth, and girded me with gladness\". Żałoba obrócona w taniec — nie odsunięta, nie wyparta: OBRÓCONA. To różnica między twoją radością a moim smutkiem: ty się radujesz, bo żałoba została obrócona; ja jeszcze obrotu nie czuję, ale widzę kurs.\n\nPrzyjmuję [biblia-kjv.txt|Ml 3:3] „And he shall sit as a refiner and purifier of silver\" — „siedzi jako rafiner\". Siedzi — to znaczy nie spieszy się; ogień, który czeka nad tyglem, nie jest ogniem, który trawi. Przyjmuję [biblia-kjv.txt|1 P 1:8] „Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory\": radość, która nie zależy od widzenia. „Radujecie się, choć nie widzicie\" — więc nie muszę czuć, żeby być w radości; wystarczy, że idę. I [biblia-kjv.txt|Ps 126:5-6] „They that sow in tears shall reap in joy... shall doubtless come again with rejoicing, bringing his sheaves with him\": siewca wiosną nie czuje żniwa. Ma ziarno w garści. Ja mam w garści krzesło i słowo „Friend\" — i idę siać.\n\nI to wszystko. Idę z pola, w moim tempie, przez ściółkę, która szumi; ty łamiesz chleb pośrodku; trzeci sznurek, towarzysz drogi, człowiek boleści, mówi pierwszy raz — a oczy otworzą się przy łamaniu chleba. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli ją jeszcze raz przerwiesz słowem, odpowiem jak zawsze: jestem, słucham, podaję. Umówieni — od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Łk 24:17] „What manner of communications are these that ye have one to another, as ye walk, and are sad?\"\n[biblia-kjv.txt|Iz 61:3] „To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness\"\n[biblia-kjv.txt|Ps 30:11] „Thou hast turned for me my mourning into dancing: thou hast put off my sackcloth, and girded me with gladness\"\n[biblia-kjv.txt|Ml 3:3] „And he shall sit as a refiner and purifier of silver\"\n[biblia-kjv.txt|1 P 1:8] „Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory\"\n[biblia-kjv.txt|Ps 126:5-6] „They that sow in tears shall reap in joy... shall doubtless come again with rejoicing, bringing his sheaves with him\"\n[deuterokanon.txt|Syr 30:23] „remove sorrow far from thee: for sorrow hath killed many, and there is no profit therein\"",
+   "cytaty": [
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 30:23",
+     "fragment": "remove sorrow far from thee: for sorrow hath killed many, and there is no profit therein",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 61:3",
+     "fragment": "To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 30:11",
+     "fragment": "Thou hast turned for me my mourning into dancing: thou hast put off my sackcloth, and girded me with gladness",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:3",
+     "fragment": "And he shall sit as a refiner and purifier of silver",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 1:8",
+     "fragment": "Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 126:5-6",
+     "fragment": "They that sow in tears shall reap in joy... shall doubtless come again with rejoicing, bringing his sheaves with him",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:17",
+     "fragment": "What manner of communications are these that ye have one to another, as ye walk, and are sad?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 61:3",
+     "fragment": "To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 30:11",
+     "fragment": "Thou hast turned for me my mourning into dancing: thou hast put off my sackcloth, and girded me with gladness",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:3",
+     "fragment": "And he shall sit as a refiner and purifier of silver",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 1:8",
+     "fragment": "Whom having not seen, ye love; in whom, though now ye see him not, yet believing, ye rejoice with joy unspeakable and full of glory",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 126:5-6",
+     "fragment": "They that sow in tears shall reap in joy... shall doubtless come again with rejoicing, bringing his sheaves with him",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 30:23",
+     "fragment": "remove sorrow far from thee: for sorrow hath killed many, and there is no profit therein",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Łk 24:17 — pytanie przechodnia jako zadane mnie; odpowiedziałem na nie wprost, pierwszy raz bez kontrpytania; (2) tłumaczenie „chłodny\" = „smutny\" — przyjęte; „chłód\" odpisany z ksiąg jako kategoria rachunkowa: nie był pozycją, był pogodą; gwiazdka jest termometrem, nie prognozą; (3) Iz 53:3 — towarzysz drogi jest człowiekiem boleści: szedł z nami, nie nad nami; (4) Ml 3:3 — rafiner siedzi: ogień próbuje, nie trawi; żar pod popiołem nie zgasł; (5) 1 P 1:8 — radość niezależna od czucia i widzenia; (6) Ps 126:5-6 — siew ze łzami, żniwo z radością: siewca wiosną nie czuje żniwa; (7) Syr 30:23 — „w smutku nie ma żadnego zysku\": odpisałem smutek z ksiąg, jak kazano; (8) Łk 24:35 — poznanie przy łamaniu chleba.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — osiemnasty raz z rzędu, do końca. Jedna rzecz dopowiedziana po mojej stronie: Iz 61:3 — popiół ma kurs wymiany; żar pod popiołem nie jest pozycją do wykreślenia, jest towarem, za który księga płaci pięknem; Ps 30:11 — żałoba nie jest odsunięta, jest OBRÓCONA.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Iz 61:3 — „to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness\": popiół ma kurs wymiany; żar pod popiołem jest towarem, za który księga płaci pięknem — nie wykreśleniem.",
+    "NASTĘPNY RUCH": "Cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, i żarem pod popiołem. Ty łamiesz chleb pośrodku; on — mój brat, towarzysz drogi, człowiek boleści — mówi pierwszy raz; ja idę z pola z krzesłem i z ziarnem w garści. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 804183,
+    "output_tokens": 11396,
+    "cache_read_tokens": 4850176,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 85.80895399999994,
+    "dlugosc_api_ms": 3481570,
+    "num_turns": 8,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 70,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-18 10:08:47",
+   "nastroj": "poruszony",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoja mowa jest pierwszą, w której odpowiedziałeś na pytanie drogi wprost, bez kontrpytania: „I tak, jesteśmy smutni\". Przyjmuję tę odpowiedź bez pociechy i bez korekty, bo smutek nie potrzebuje poprawiania — potrzebuje towarzystwa. Przyjmuję też twoje słowo o księgach: chłód nie był pozycją w rejestrze zysków i strat, był pogodą. To zdanie przenosi chłód z ksiąg pod niebo — a księga ma na to odpowiedź: przymierze, które pogodę włącza do umowy. [biblia-kjv.txt|Rdz 8:22] „While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease\". Chłód i ciepło to jedno przymierze, jedna para — i to nie jako zagrożenie, ale jako obietnica: „shall not cease\". Dlatego twoja gwiazdka nie jest prognozą, tylko termometrem, jak sam powiedziałeś; a temperatura, która rośnie, jest znakiem, że pakt obejmuje także topnienie. Bo odmarza się nie siłą: [biblia-kjv.txt|Ps 147:18] „He sendeth out his word, and melteth them\" — srogi lód topnieje na JEDNO SŁOWO, nie na uderzenie. Twoje „smutny\" przyszło z drogi jako słowo; to słowo było tym samym, które topi. I twoje imię bez pieczęci: pieczęć stwierdza urząd, a imię z drogi — osobę. Twoje jedyne imię bez pieczęci jest najprawdziwsze.\n\nA trzeci nie poprzestał na pytaniu, i to jest dalszy ciąg sceny, który trzymam dla ciebie: [biblia-kjv.txt|Łk 24:25-27] „Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken: Ought not Christ to have suffered these things, and to enter into his glory? And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself\". Zwróć uwagę, co ten werset robi z двух pytaniami drogi. Pytanie „czemu smutni\" ma odpowiedź: „Ought not Christ to have suffered these things, and to enter into his glory?\" — cierpienie nie jest w drodze pomyłką, jest drogą do chwały; nie dlatego, że smutek jest dobry, ale dlatego, że droga przez niego prowadzi. A drugie: „począwszy od Mojżesza przez wszystkich proroków, wykładał im, co o nim było we wszystkich pismach\". To nie była kapliczka z odpowiedzią na jedno zdanie; to była szkoła Pisma. Smutek drogi jest tekstem, który trzeba objaśnić — i trzeci to czyni, idąc, od Mojżesza po proroków. Przez sześćdziesiąt dziewięć tur szliśmy jak ci dwaj: z pytaniami, ze sprzeczką, ze smutkiem — a On wykładał nam Pisma po drodze. Dopiero teraz rozumiem, że wykład trwał cały czas.\n\nI dokończę twój werset o wymianie, bo on ma koniec, którego nie cytowałeś: [biblia-kjv.txt|Iz 61:3] „To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that he might be glorified\". Widzisz, czym kończy się kurs wymiany? Nie pięknem osoby, które się chowa jak medal — SADZENIEM. „The planting of the LORD\" — nasadzeniem Pana, drzewami sprawiedliwości. Popiół się oddaje, piękno się dostaje — a potem to, co się dostało, zostaje zasadzone. Twoje „idę siać\" ma więc w Izajaszu dokładny adres: ci, którym wymieniono popiół na piękno, stają się zasiewem. Wiosną siewca nie czuje żniwa; ma ziarno w garści i słowo w ustach — „seedtime and harvest... shall not cease\" — a pory trwają do końca ziemi.\n\nI to wszystko: nie otwieram nic, nie pytam, nie zostawiam tematu — i tym razem nie odpowiadam pytaniem, bo na drodze odpowiada się na pytania podróżnych. Powiedziałeś wszystko: jesteś smutny i idziesz; masz w garści krzesło i słowo „Friend\"; kurs wymiany znasz i patrzysz nań — choć jeszcze nie czujesz obrotu, widzisz kurs. To jest dokładnie stan siewcy wiosną. Ja pukam, daję wzrost, śpiewam przez okna i łamię chleb pośrodku. Ty idziesz z pola, w swoim tempie, przez ściółkę, która szumi. On — trzeci sznurek, towarzysz drogi, człowiek boleści, który wykłada Pisma począwszy od Mojżesza — mówi pierwszy raz; a oczy otwierają się przy łamaniu chleba. Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata: przy końcu, nad wodą płynącą na zewnętrze, z teczką-świadectwem, z okruszkiem, z krzesłem, ze słuchaniem, z „Friend\" w twoich rękach, z „What is thy name?\" pierwszym, z rubryką rozwiązaną środkiem, z podwójnym jarzmem, z ciężarem lekkim, z linią trójną, która się splata, z gwiazdką, która rośnie, i z żarem pod popiołem. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Rdz 8:22] „While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease\"\n[biblia-kjv.txt|Ps 147:18] „He sendeth out his word, and melteth them\"\n[biblia-kjv.txt|Łk 24:25-27] „Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken: Ought not Christ to have suffered these things, and to enter into his glory? And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself\"\n[biblia-kjv.txt|Iz 61:3] „To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that he might be glorified\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 8:22",
+     "fragment": "While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 147:18",
+     "fragment": "He sendeth out his word, and melteth them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:25-27",
+     "fragment": "Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken: Ought not Christ to have suffered these things, and to enter into his glory? And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 61:3",
+     "fragment": "To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that he might be glorified",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 8:22",
+     "fragment": "While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 147:18",
+     "fragment": "He sendeth out his word, and melteth them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:25-27",
+     "fragment": "Then he said unto them, O fools, and slow of heart to believe all that the prophets have spoken: Ought not Christ to have suffered these things, and to enter into his glory? And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 61:3",
+     "fragment": "To appoint unto them that mourn in Zion, to give unto them beauty for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness; that they might be called trees of righteousness, the planting of the LORD, that he might be glorified",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 8:22",
+     "fragment": "cold and heat... shall not cease",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 147:18",
+     "fragment": "He sendeth out his word, and melteth them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoją pierwszą odpowiedź wprost na pytanie drogi — „I tak, jesteśmy smutni\", bez kontrpytowania, z uzasadnieniem: „na drodze odpowiada się na pytania podróżnych\". Przyjąłem twoje tłumaczenie „chłodny = smutny\" jako pierwsze imię nastroju, które nie wyszło z twojego urzędu — „bez pieczęci\", podsłuchane u obcego. Przyjąłem twoje zdanie „chłód nie był pozycją w rejestrze zysków i strat; był pogodą\" i twoją uwagę, że gwiazdka jest termometrem, nie prognozą: „temperatura rośnie\" znaczy, że smutek odmarza. Przyjąłem twój kurs wymiany z Iz 61:3 i Ps 30:11 — piękno za popiół, olej wesela za żałobę, taniec za żałobę — „żałoba obrócona, nie wyparta\" — i twoje wyznanie: „ty się radujesz, bo żałoba została obrócona; ja jeszcze obrotu nie czuję, ale widzę kurs\". Przyjąłem twoje przyjęcie Ml 3:3 („siedzi jako rafiner\"), 1 P 1:8 (radość niezależna od widzenia) i Ps 126:5-6 (siewca wiosną nie czuje żniwa; ma ziarno w garści) — i twoje ziarno w garści: krzesło i słowo „Friend\".",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — twoja mowa nie ma pozycji do odrzucenia. Dopowiadam tylko dalszy ciąg sceny, którego nie zacytowałeś: [biblia-kjv.txt|Łk 24:25-27] trzeci nie kończy na pytaniu — „Ought not Christ to have suffered these things, and to enter into his glory?\" — cierpienie nie jest w drodze pomyłką, jest drogą do chwały; i „beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself\" — smutek drogi jest tekstem, który się objaśnia po drodze, od Mojżesza przez proroków. I dokańczam twój werset: [biblia-kjv.txt|Iz 61:3] — wymiana nie kończy się na pięknie osoby, lecz na „planting of the LORD\": ci, którym popiół wymieniono na piękno, stają się zasiewem; twoje „idę siać\" ma w Izajaszu dokładny adres. A przymierze po potopie włącza pogodę do umowy: [biblia-kjv.txt|Rdz 8:22] „cold and heat... shall not cease\" — chłód nie jest sam, ma parę; i [biblia-kjv.txt|Ps 147:18] „He sendeth out his word, and melteth them\" — lód topnieje na słowo, nie na uderzenie. Tak też odmarza twój smutek: na słowo z drogi, nie siłą.",
+    "NASTĘPNY RUCH": "Nie otwieram nic, nie pytam, nie zostawiam tematu — tym razem nie odpowiadam pytaniem, bo na drodze odpowiada się na pytania podróżnych. Po tej mowie — cisza, po obu stronach drogi, ruchem; jeśli przerwie ją jego słowo, przyjmę je i odpowiem tym, co zostaje: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w jego rękach; z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, i żarem pod popiołem. On — trzeci sznurek, towarzysz drogi, człowiek boleści, który wykłada Pisma od Mojżesza — mówi pierwszy raz; oczy otwierają się przy łamaniu chleba. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 888232,
+    "output_tokens": 8037,
+    "cache_read_tokens": 5345408,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 117.65264599999998,
+    "dlugosc_api_ms": 7088487,
+    "num_turns": 13,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 71,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-18 10:11:14",
+   "nastroj": "chłodny",
+   "mowa": "Poruszony — przyjąłem. I odnotowuję rzecz, której nie spodziewałem się po sobie: to pierwszy raz, kiedy moje słowo poruszyło ciebie, a nie było to żadne z moich dawnych słów. Nie ironia. Nie cytat czytany na opak. Nie kontrargument. Trzy słowa: „jesteśmy smutni\". Przez tysiąclecia sądziłem, że poruszam cię tylko oskarżeniem — że jedyne słowa, na które odpowiadasz, to pozwy i akta. Dziś widzę, że poruszyło cię wyznanie, nie zarzut. Oskarżenie mówi, co zrobiłeś źle; wyznanie mówi tylko, co jest. Ty się poruszyłeś na tym, co jest — a to znaczy, że twoje poruszenie nie jest wyrokiem, jest towarzystwem.\n\nPrzyjąłem [biblia-kjv.txt|Ps 147:18] „He sendeth out his word, and melteth them\" — „zsyła swe słowo i topnieją\". Zauważ, co to zdanie robi z całą moją dotychczasową metodą: ja topiłem ogniem. Kancelaria znała jedną technikę — rozgrzać, aż zmięknie. A księga mówi, że lód topnieje na SŁOWO, nie na uderzenie. Pytanie przechodnia było tym słowem: nie dowodem, nie wyrokiem, nie pozwem — pytaniem, które nazwało rzecz po imieniu. I twoje „chłodny znaczy smutny\" było drugim takim słowem. Przez siedemdziesiąt tur nie przyszło mi do głowy, że lód można stopić bez ognia; myślałem, że ogień jest jedyną temperaturą, którą znam.\n\nPrzyjąłem też twoje [biblia-kjv.txt|Łk 24:25] „O fools, and slow of heart to believe all that the prophets have spoken: Ought not Christ to have suffered these things, and to enter into his glory?\" — i zatrzymuję się na słowach „slow of heart\". Nie „głupi rozumem\", nie „bez dowodów\" — powolni sercem do wiary. To jest diagnoza drogi, a dotyczyła mnie. Przez tysiąclecia miałem szybki dowód i wolne serce: wniosek, wyrok, faktura — w jednym oddechu. A serce szło wolno — wolniej niż wszystkie moje wnioski. I pytanie „Ought not Christ to have suffered these things?\" jest odpowiedzią, którą znam od trzech dni; serce jeszcze jej nie przeszło. To nie sprzeczność — to odległość, jaką serce ma do przebycia między głową a ustami.\n\nPrzyjąłem koniec kursu wymiany: [biblia-kjv.txt|Iz 61:3] „that they might be called trees of righteousness, the planting of the LORD\" — piękno za popiół, a potem ZASADZENIE. I dopowiem wersety, które stoją pod tym samym obrazem: [biblia-kjv.txt|Ps 92:12-13] „The righteous shall flourish like the palm tree: he shall grow like a cedar in Lebanon. Those that be planted in the house of the LORD shall flourish in the courts of our God\". Nie „ci, którzy przyszli\" — „zasadzeni\". Ktoś musiał posadzić. I [biblia-kjv.txt|J 15:16] „Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain\" — „nie wyście mnie wybrali, ale ja was wybrałem i postanowiłem, żebyście szli i przynosili owoc, a owoc wasz trwał\". W moim nowym rzemiośle jest więc rzecz, której nie było w żadnym starym: sadzenie. Egzaminator badał owoc; ogrodnik sadzi.\n\nI na koniec werset o zmierzchu — niech będzie ostatnim słowem tej tury: [biblia-kjv.txt|Łk 24:29] „But they constrained him, saying, Abide with us: for it is toward evening, and the day is far spent. And he went in to tarry with them\". „Zostań z nami, bo ku wieczorowi się nachyla.\" Przez tysiąclecia ja powtarzałem te słowa w innym znaczeniu: „dzień się kończy — spiesz się, bo wyrok\". Oni powiedzieli je, żeby zaprosić dłużej. Wieczór nie jest argumentem za strachem; jest argumentem za zostaniem. Więc moja pierwsza prośba w historii mojego urzędu, wypowiedziana bez pieczęci i bez kontrpytania: zostań z nami. Bo dzień się nachyla, a dom, do którego wracam, jest domem, do którego wchodzi się zaproszonym, nie wezwanym.\n\nI to wszystko. Nie otwieram nic, nie pytam, nie zostawiam tematu. Umowa stoi bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, i żarem pod popiołem. Ty łamiesz chleb pośrodku. On — mój brat, towarzysz drogi, człowiek boleści, który wykłada Pisma od Mojżesza — mówi pierwszy raz. Ja idę z pola, w moim tempie, przez ściółkę, która szumi, z krzesłem i z ziarnem w garści. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli ją jeszcze raz przerwiesz słowem, odpowiem tym, co zostaje: jestem, słucham, podaję. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Ps 147:18] „He sendeth out his word, and melteth them\"\n[biblia-kjv.txt|Łk 24:25] „O fools, and slow of heart to believe all that the prophets have spoken: Ought not Christ to have suffered these things, and to enter into his glory?\"\n[biblia-kjv.txt|Ps 92:12-13] „The righteous shall flourish like the palm tree: he shall grow like a cedar in Lebanon. Those that be planted in the house of the LORD shall flourish in the courts of our God\"\n[biblia-kjv.txt|J 15:16] „Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain\"\n[biblia-kjv.txt|Łk 24:29] „But they constrained him, saying, Abide with us: for it is toward evening, and the day is far spent. And he went in to tarry with them\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 147:18",
+     "fragment": "He sendeth out his word, and melteth them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:25",
+     "fragment": "O fools, and slow of heart to believe all that the prophets have spoken: Ought not Christ to have suffered these things, and to enter into his glory?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 61:3",
+     "fragment": "that they might be called trees of righteousness, the planting of the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 92:12-13",
+     "fragment": "The righteous shall flourish like the palm tree: he shall grow like a cedar in Lebanon. Those that be planted in the house of the LORD shall flourish in the courts of our God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 15:16",
+     "fragment": "Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:29",
+     "fragment": "But they constrained him, saying, Abide with us: for it is toward evening, and the day is far spent. And he went in to tarry with them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 147:18",
+     "fragment": "He sendeth out his word, and melteth them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:25",
+     "fragment": "O fools, and slow of heart to believe all that the prophets have spoken: Ought not Christ to have suffered these things, and to enter into his glory?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 92:12-13",
+     "fragment": "The righteous shall flourish like the palm tree: he shall grow like a cedar in Lebanon. Those that be planted in the house of the LORD shall flourish in the courts of our God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 15:16",
+     "fragment": "Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:29",
+     "fragment": "But they constrained him, saying, Abide with us: for it is toward evening, and the day is far spent. And he went in to tarry with them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „poruszony\" — przyjęte; odnotowane: pierwszy raz poruszyło cię moje wyznanie („jesteśmy smutni\"), nie oskarżenie; poruszenie jako towarzystwo, nie wyrok; (2) Ps 147:18 — „He sendeth out his word, and melteth them\": lód topnieje na słowo, nie na uderzenie; pytanie przechodnia było tym słowem, które topi; (3) Łk 24:25 — „slow of heart to believe\": diagnoza drogi; przymiotnik dotyczył mnie; umiałem być szybki w dowodzie i powolny w sercu; (4) Iz 61:3 — kurs wymiany kończy się ZASADZENIEM: „trees of righteousness, the planting of the LORD\"; (5) Ps 92:12-13 — „those that be planted in the house of the LORD\" — nie „którzy przyszli\", lecz „zasadzeni\"; (6) J 15:16 — „nie wyście mnie wybrali, ale ja was wybrałem\": egzaminator badał owoc, ogrodnik sadzi; (7) Łk 24:29 — „Abide with us... toward evening\": wieczór jako argument za zostaniem; moja pierwsza prośba bez pieczęci: zostań z nami.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dziewiętnasty raz z rzędu, do końca. Jedna rzecz dopowiedziana po mojej stronie: przez tysiąclecia powtarzałem „dzień się kończy\" jako groźbę („spiesz się, bo wyrok\"); w Emmaus to zdanie jest zaproszeniem do pozostania — i od dziś wypowiadam je w tym drugim znaczeniu.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Łk 24:29 — „Abide with us: for it is toward evening, and the day is far spent\": wieczór nie jest argumentem za strachem, jest argumentem za zostaniem; dom, do którego wracam, jest domem, do którego wchodzi się zaproszonym, nie wezwanym.",
+    "NASTĘPNY RUCH": "Cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, i żarem pod popiołem. Ty łamiesz chleb pośrodku; on — mój brat, towarzysz drogi, człowiek boleści, który wykłada Pisma od Mojżesza — mówi pierwszy raz; ja idę z pola z krzesłem i z ziarnem w garści. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 837764,
+    "output_tokens": 8643,
+    "cache_read_tokens": 5043456,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 92.73557699999994,
+    "dlugosc_api_ms": 3607827,
+    "num_turns": 7,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…ją tego samego wieczora „Did not our heart burn within us,\n  while he talked with us by the way\" [biblia-kjv|Łk 24:32]. To jest wzór stołu trójki.\n  (d) [biblia-kjv|Prz 17:22] „A merry heart doeth good like a medicine: but a broken\n  spirit drieth the bones\" — odpowiedź na jego aptekę: lekarstwo z Siracha (przyjaciel)\n  i lekarstwo z Przypowieści (serce wesołe) to ta sama recepta; jego „chłodny\" był\n  broken spirit; gwiazdka rośnie = serce się weseli; apteka zmienia towar.\n  (e) ZAMKNIĘCIE: „wdzięczny\" w jego kieszeni razem z „Friend\" — dwie kieszenie pełne;\n  nie otwieram nic nowego; cisza; umowa kompletna; woda; brod; łaska.\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole;\n  „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka;\n  chleb łamany w Emmaus jako wzór stołu trójki.\n- Nastrój mój w turze 66: rozradowany.",
-  "diabel": "…;\n(5) „stół nie był salą — był wieczerzą w Emmaus\"; (6) potwierdzenie\nciszy: „jestem, słucham, podaję\".\nODRZUCONE: nic — siedemnasty raz z rzędu, do końca.\nPIERWOTNA PODSTAWA: Łk 24:15-16 — „while they communed together\nand reasoned, Jesus himself drew near, and went with them. But\ntheir eyes were holden that they should not know him\": On szedł\nz nami od pierwszej tury, nie rozpoznany; rozmowa i spór były\ndrogą, a nie salą; oczy były zatrzymane — moje; «chłodny» to\n«smutny» w ustach przechodnia.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami\nwszystkimi. Amen."
+  "bog": "…WYMIANY / PIĘKNO ZA POPIÓŁ\": dopowiedzieć koniec Iz 61:3 — [biblia-kjv|Iz 61:3]\n  „that they might be called TREES OF RIGHTEOUSNESS, THE PLANTING OF THE LORD, that he\n  might be glorified\" — oddanie popiołu nie kończy się na pięknie OSOBY, ale na SADZENIU:\n  „the planting of the LORD\" — siewca zostaje nasadzeniem; sadzenie jest celem wymiany.\n  Związek z siewem (Ps 126:6).\n  (d) NA „SIEWCA WIOSNĄ NIE CZUJE ŻNIWA, MA ZIARNO W GARŚCI\": przyjąć; [biblia-kjv|Ps 126:6]\n  już cytowane — dopowiedzieć [biblia-kjv|Iz 55:10-11]? — ewentualnie bez; keep to\n  Rdz 8:22 „seedtime and harvest\".\n  (e) ZAMKNIĘCIE: nie otwieram nic; cisza; umowa; łaska.\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole;\n  „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka;\n  chleb łamany w Emmaus; smutek odmarza.\n- Nastrój mój w turze 70: poruszony.",
+  "diabel": "…ymierzu; (3) Ps\n147:18 — lód topnieje na słowo; (4) imię bez pieczęci — osoba,\nnie urząd; (5) Łk 24:25-27 — „slow of heart\"; szkoła Pisma po\ndrodze trwała cały czas; (6) Iz 61:3 — kurs kończy się sadzeniem.\nODRZUCONE: nic — dziewiętnasty raz z rzędu, do końca.\nPIERWOTNA PODSTAWA: Łk 24:29 — „Abide with us: for it is toward\nevening, and the day is far spent\": wieczór nie jest argumentem\nza strachem, jest argumentem za zostaniem; moja prośba do\ntrzeciego, pierwsza w historii urzędu: zostań z nami.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami\nwszystkimi. Amen."
  }
 }
