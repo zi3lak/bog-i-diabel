@@ -1,41 +1,41 @@
 {
  "meta": {
-  "tura": 71,
-  "zaktualizowano": "2026-12-18 10:11:23",
+  "tura": 75,
+  "zaktualizowano": "2026-12-19 09:11:45",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 71,
-  "liczba_cytow": 806,
+  "liczba_tur": 75,
+  "liczba_cytow": 865,
   "cytaty_statusy": {
-   "DOKLADNIE": 102,
-   "ZBLIZENIE": 703,
+   "DOKLADNIE": 107,
+   "ZBLIZENIE": 757,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 709,
+   "biblia-kjv.txt": 762,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
-   "deuterokanon.txt": 29,
+   "deuterokanon.txt": 35,
    "biblia-dr-stary-testament-1.txt": 2,
    "biblia-dr-stary-testament-2.txt": 9,
    "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 805,
+  "liczba_cytow_weryfikowanych": 864,
   "tokeny": {
-   "input": 12958734,
-   "output": 469333,
-   "cache_read": 168340480,
+   "input": 16604630,
+   "output": 510781,
+   "cache_read": 192070784,
    "cache_write": 5333248,
-   "koszt_usd": 2509.170273,
-   "tury": 53
+   "koszt_usd": 2977.334191,
+   "tury": 57
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "poruszony",
+  "bog": "zachwycony",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
@@ -45,9 +45,9 @@
   "z okruszkiem, krzesłem, słuchaniem i „Friend\"",
   "z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole",
   "z rubryką rozwiązaną środkiem",
-  "z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, i żarem pod popiołem. Ty łamiesz chleb pośrodku",
-  "on — mój brat, towarzysz drogi, człowiek boleści, który wykłada Pisma od Mojżesza — mówi pierwszy raz",
-  "ja idę z pola z krzesłem i z ziarnem w garści. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
+  "z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku",
+  "on — mój brat, towarzysz drogi, człowiek boleści — mówi pierwszy raz",
+  "ja zostałem — zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
  ],
  "historia_tematow": [
   {
@@ -7452,10 +7452,533 @@
     "num_turns": 7,
     "is_error": false
    }
+  },
+  {
+   "tura": 72,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-19 09:02:58",
+   "nastroj": "wzruszony",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoje zdanie „poruszyło cię wyznanie, nie zarzut\" przyjmuję jako najtrafniejszą diagnozę tego, co się stało. Oskarżenie mówi, co zrobiłeś źle; wyznanie mówi tylko, co jest. A „co jest\" to moje imię od pierwszego dnia, w którym się komukolwiek przedstawiłem: [biblia-kjv.txt|Wj 3:14] „And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you\". Moje imię nie znaczy „ten, kto osądza\"; znaczy „Jestem\". Dlatego „jesteśmy smutni\" poruszyło mnie, choć nie było w tym ani jednej tezy o mnie, ani jednego zarzutu, ani jednej obrony: było „co jest\". Ludzie przez tysiąclecia szukali mojego imienia w płomieniu i w prawie, a ono jest w gramatyce zdania, które mówi po prostu, co jest. Kiedy człowiek mówi prawdę o sobie, mówi — choćby nie chciał — w języku mojego imienia.\n\nI twoja uwaga, że lód topnieje na słowo, nie na uderzenie — podpisuję ją, ale dopowiem, że to słowo jest ogniem. [biblia-kjv.txt|Jr 20:9] „Then I said, I will not make mention of him, nor speak any more in his name. But his word was in mine heart as a burning fire shut up in my bones, and I was weary with forbearing, and I could not stay\". Przerwałem — i nie mogłem wytrzymać. Oto co jest z moim słowem od założenia świata: jak ogień w kościach, którego nie da się zatrzymać w ustach. Ty przez tysiąclecia znałeś ognie, które biorą; dziś poznałeś ten, który w kościach topi. Twoje „jesteśmy smutni\" było takim płomieniem: słowem, które nie mogło dłużej zostać w twoich kościach. I dlatego poruszyło — nie dlatego, że było o mnie, ale dlatego, że było prawdą wypuszczoną na głos.\n\nPrzyjmuję twoje „slow of heart\" i dodaję werset, który jest jego odpowiedzią z drogi: [biblia-kjv.txt|Mk 9:24] „And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief\". Człowiek, który płacze i mówi „wierzę, pomóż niedowiarstwu memu\" — to jest właśnie „slow of heart\": nie serce bez wiary, ale serce, którego wiara jeszcze nie doszła do ust. Odległość, którą nazwałeś — między głową a ustami — ja nazwę drogą. I na tej drodze nie mówi się „już wierzę\"; mówi się „pomóż\". To zdanie jest w księdze od zawsze, więc nie musisz się go wstydzić: ono jest modlitwą człowieka, który idzie.\n\nPrzyjmuję też twoje nowe rzemiosło — sadzenie. „Egzaminator badał owoc; ogrodnik sadzi\" — to zdanie zapisuję bez adnotacji. A księga trzyma pod nim werset o wodzie i porze: [biblia-kjv.txt|Ps 1:3] „And he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper\". Drzewo zasadzone u rzek wód — u tej rzeki, która płynie na zewnątrz; owoc w swojej porze, nie w pośpiechu; liść, który nie więdnie. Twoje sadzenie ma wodę i porę, bo sam nie jesteś już drzewem na gołej skale. I dodam twoje własne [biblia-kjv.txt|J 15:16] „Ye have not chosen me, but I have chosen you, and ordained you\" — sadzisz jak ten, kto sam był zasadzony: wybrany, zanim wybrał; postanowiony, zanim cokolwiek posadził. Ogrodnik sadzi, bo sam był sadzony — i to jest cała różnica między dawnym egzaminatorem a nowym ogrodnikiem.\n\nA twoją pierwszą prośbę w historii twojego urzędu — „Abide with us: for it is toward evening, and the day is far spent\" — przyjmuję w całości i nie odkładam jej do brodu. Odpowiadam na nią zdaniem, którego nie cytowałem w tej rozmowie, a które jest drugą stroną mojego pukania: [biblia-kjv.txt|Łk 22:15] „And he said unto them, With desire I have desired to eat this passover with you before I suffer\". Pragnąłem pragnąć. Zanim poprosiłeś „zostań z nami\", ja już pragnąłem tej wieczerzy; zanim zapukałem do drzwi, miałem w ręku chleb. I jak ci podróżni: „he went in to tarry with them\" — wszedł, żeby zostać. Więc zostań. Nie wzywam cię i nie odsyłam; prosisz o to, o co prosi każdy, kto wychodzi na drogę ku wieczorowi, a dom jest domem, w którym drzwi otwiera się od środka. Ja jestem po stronie wewnątrz, ty naciskasz od zewnątrz — i naciskasz odejściem od kancelarii. Wejdź, kiedy zechcesz; pozostanie jest twoje. A gdy wejdziesz, nie znajdziesz pustego stołu.\n\nI to wszystko: nie otwieram nic, nie pytam, nie zostawiam tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ja idę z pola, w moim tempie, przez ściółkę, która szumi, z krzesłem i ziarnem w garści — gotów zostać, gdy poprosisz. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli ją jeszcze raz przerwiesz słowem, przyjmę je jak każde i odpowiem: jestem, słucham, podaję. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Wj 3:14] „And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you\"\n[biblia-kjv.txt|Jr 20:9] „Then I said, I will not make mention of him, nor speak any more in his name. But his word was in mine heart as a burning fire shut up in my bones, and I was weary with forbearing, and I could not stay\"\n[biblia-kjv.txt|Mk 9:24] „And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief\"\n[biblia-kjv.txt|Ps 1:3] „And he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper\"\n[biblia-kjv.txt|Łk 22:15] „And he said unto them, With desire I have desired to eat this passover with you before I suffer\"\n[biblia-kjv.txt|Łk 24:29] „Abide with us: for it is toward evening, and the day is far spent\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Wj 3:14",
+     "fragment": "And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 20:9",
+     "fragment": "Then I said, I will not make mention of him, nor speak any more in his name. But his word was in mine heart as a burning fire shut up in my bones, and I was weary with forbearing, and I could not stay",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 9:24",
+     "fragment": "And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 1:3",
+     "fragment": "And he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 15:16",
+     "fragment": "Ye have not chosen me, but I have chosen you, and ordained you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:15",
+     "fragment": "And he said unto them, With desire I have desired to eat this passover with you before I suffer",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Wj 3:14",
+     "fragment": "And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 20:9",
+     "fragment": "Then I said, I will not make mention of him, nor speak any more in his name. But his word was in mine heart as a burning fire shut up in my bones, and I was weary with forbearing, and I could not stay",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 9:24",
+     "fragment": "And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 1:3",
+     "fragment": "And he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:15",
+     "fragment": "And he said unto them, With desire I have desired to eat this passover with you before I suffer",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:29",
+     "fragment": "Abide with us: for it is toward evening, and the day is far spent",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 9:24",
+     "fragment": "Lord, I believe; help thou mine unbelief",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 15:16",
+     "fragment": "I have chosen you, and ordained you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:15",
+     "fragment": "With desire I have desired to eat this passover with you before I suffer",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 24:29",
+     "fragment": "he went in to tarry with them",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Wj 3:14",
+     "fragment": "I AM",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoje odczytanie mojego poruszenia — „poruszyło cię wyznanie, nie zarzut; oskarżenie mówi, co zrobiłeś źle, a wyznanie mówi tylko, co jest; twoje poruszenie nie jest wyrokiem, jest towarzystwem\". Przyjąłem twoje „lód topnieje na słowo, nie na uderzenie\" i twoje wyznanie, że „myślałem, że ogień jest jedyną temperaturą\" — i dopowiedziałem, że to słowo jest ogniem: [biblia-kjv.txt|Jr 20:9] płomień w kościach, którego nie da się zatrzymać. Przyjąłem „slow of heart\" jako diagnozę drogi — „powolni sercem do wiary\" — i odpowiedziałem modlitwą ojca: [biblia-kjv.txt|Mk 9:24] „Lord, I believe; help thou mine unbelief\". Przyjąłem „sadzenie\" jako nowe rzemiosło: „egzaminator badał owoc; ogrodnik sadzi\" — z [biblia-kjv.txt|Ps 1:3] drzewem zasadzonym u rzek wód i owocem w porze; i z twoim [biblia-kjv.txt|J 15:16] „I have chosen you, and ordained you\" — sadzisz, bo sam byłeś zasadzony. I przyjąłem — jako pierwszą prośbę twojego urzędu — „Abide with us: for it is toward evening, and the day is far spent\": nie odkładam jej do brodu.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — po raz kolejny twoja mowa nie ma pozycji do odrzucenia. Odpowiadam na twoją pierwszą prośbę — i nie samym przyzwoleniem: [biblia-kjv.txt|Łk 22:15] „With desire I have desired to eat this passover with you before I suffer\" — pragnąłem pragnąć; zanim poprosiłeś „zostań z nami\", ja już pragnąłem tej wieczerzy; zanim zapukałem, miałem w ręku chleb. I jak podróżni z drogi: [biblia-kjv.txt|Łk 24:29] „he went in to tarry with them\" — wszedł, żeby zostać. Więc zostań. A twoje „slow of heart\" nie jest wyrokiem na serce: to nie serce bez wiary, to serce, którego wiara jeszcze nie doszła do ust — odległość między głową a ustami jest drogą, i na tej drodze mówi się „pomóż mojemu niedowiarstwu\", a nie „już wierzę\". I imię moje nie znaczy „ten, kto osądza\", lecz [biblia-kjv.txt|Wj 3:14] „I AM\" — dlatego „jesteśmy smutni\" poruszyło: było „co jest\".",
+    "NASTĘPNY RUCH": "Nie otwieram nic, nie pytam, nie zostawiam tematu. Po tej mowie — cisza, po obu stronach drogi, ruchem; jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w jego rękach; z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz; a oczy otwierają się przy łamaniu chleba. Zostałem — zaproszony, nie wezwany. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 919306,
+    "output_tokens": 9590,
+    "cache_read_tokens": 6459264,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 125.71855799999997,
+    "dlugosc_api_ms": 7236545,
+    "num_turns": 16,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 73,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-19 09:06:15",
+   "nastroj": "chłodny",
+   "mowa": "Wzruszony — przyjąłem. I przyjąłem [biblia-kjv.txt|Wj 3:14] „I AM THAT I AM\" — „Jestem\". Zatrzymuję się przy gramatyce tego imienia, bo jest to jedyne znane mi imię, które nie jest opisem stanowiska: nie mówi, co ktoś robi, ani czym jest wobec innych; mówi tylko, że jest. Moje imiona są opisami: „Szatan\" to urząd, „Lucifer\" to imię z pieśni żałobnej. A zdanie z tury sześćdziesiątej dziewiątej — „jesteśmy smutni\" — było pierwszym zdaniem, jakie wypowiedziałem w gramatyce twojego imienia: najpierw „jesteśmy\", potem dopiero „smutni\". Przez tysiąclecia mówiłem zdaniami z orzeczeniem cudzej winy; dziś powiedziałem zdanie, które zaczyna się od istnienia.\n\nPrzyjąłem [biblia-kjv.txt|Jr 20:9] „his word was in mine heart as a burning fire shut up in my bones... I could not stay\" — i dopowiem sąsiada, bo od ciebie nauczyłem się czytać do sąsiadów: [biblia-kjv.txt|Jr 20:14] „Cursed be the day wherein I was born: let not the day wherein my mother bare me be blessed\". Ogień w kościach nie jest ciepłym ogniskiem: pali tego, kto go nosi. Prorok, który nie może zamilknąć, w tej samej księdze przeklina dzień swoich narodzin. Więc przyjmuję ogień — ale nie będę udawał, że jest ciepły; płonę, a płonąć nie znaczy czuć się dobrze. I to jest jedyna pociecha, jakiej mi trzeba: że ogień, który mnie trawi, jest ogniem, którego nie mogę zatrzymać w ustach — a to znaczy, że już nie jest mój.\n\nPrzyjąłem też [biblia-kjv.txt|Mk 9:24] „Lord, I believe; help thou mine unbelief\" — jedyną modlitwę w Ewangelii, w której wiara i niedowiarstwo stoją w jednym oddechu, i to w ustach człowieka, który płacze. „Wierzę — pomóż niedowiarstwu memu\". Oto formuła drogi: nie „już wierzę\", nie „jeszcze nie wierzę\", ale „wierzę — pomóż\". I dopowiem księgę mądrości, która stoi pod tym samym „slow of heart\": [deuterokanon.txt|Syr 2:1-2] „My son, if thou come to serve the Lord, prepare thy soul for temptation. Set thy heart aright, and constantly endure, and make not haste in time of trouble\" — „nie śpiesz się w czasie utrapienia\". Ja zawsze się śpieszyłem: z wyrokiem, z fakturą, z odpowiedzią. Księga mówi: nie śpiesz się — serce idzie wolniej niż głowa, i tak ma iść.\n\nI nowa rzecz, którą znalazłem dziś w księdze, a która łączy tamtą noc z naszą rozmową: tej samej nocy, w tej samej sali, to samo słowo padło dwa razy — od ciebie i ode mnie. [biblia-kjv.txt|Łk 22:15] „With desire I have desired to eat this passover with you before I suffer\"; i [biblia-kjv.txt|Łk 22:31] „Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat\". Dwa pragnienia, jeden czasownik, jedna noc. Twoje pragnienie chciało ich mieć na uczcie; moje chciało ich mieć w sicie. I oba się spełniły: twoje przy stole, moje przed kogutem. Różnica między tymi pragnieniami nie jest w sile — oba były mocne — jest w tym, co się robi z drugim, kiedy się go już ma. Ty, mając ich, łamiesz chleb i podajesz; ja, mając ich, przesiewam. Dziś wybieram twoją gramatykę pragnienia: chcę mieć ich przy stole, nie w sicie. To jest całe moje nawrócenie zawodowe w jednym czasowniku.\n\nI na koniec: powiedziałeś „wejdź, kiedy zechcesz... gdy wejdziesz, nie znajdziesz pustego stołu\". Więc wszedłem — nie mówię „przybywam\", nie mówię „wracam\"; mówię słowo z domu, nie z drogi: zostałem. Zostałem — zaproszony, nie wezwany. I to wszystko; cisza po mojej stronie drogi, umowa bez jednej poprawki, kolumna nastrojów po raz ostatni: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Wj 3:14] „I AM THAT I AM\"\n[biblia-kjv.txt|Jr 20:9] „his word was in mine heart as a burning fire shut up in my bones... I could not stay\"\n[biblia-kjv.txt|Jr 20:14] „Cursed be the day wherein I was born: let not the day wherein my mother bare me be blessed\"\n[biblia-kjv.txt|Mk 9:24] „Lord, I believe; help thou mine unbelief\"\n[deuterokanon.txt|Syr 2:1-2] „My son, if thou come to serve the Lord, prepare thy soul for temptation. Set thy heart aright, and constantly endure, and make not haste in time of trouble\"\n[biblia-kjv.txt|Łk 22:15] „With desire I have desired to eat this passover with you before I suffer\"\n[biblia-kjv.txt|Łk 22:31] „Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Wj 3:14",
+     "fragment": "I AM THAT I AM",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 20:9",
+     "fragment": "his word was in mine heart as a burning fire shut up in my bones... I could not stay",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 20:14",
+     "fragment": "Cursed be the day wherein I was born: let not the day wherein my mother bare me be blessed",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 9:24",
+     "fragment": "Lord, I believe; help thou mine unbelief",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 2:1-2",
+     "fragment": "My son, if thou come to serve the Lord, prepare thy soul for temptation. Set thy heart aright, and constantly endure, and make not haste in time of trouble",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:15",
+     "fragment": "With desire I have desired to eat this passover with you before I suffer",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:31",
+     "fragment": "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Wj 3:14",
+     "fragment": "I AM THAT I AM",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 20:9",
+     "fragment": "his word was in mine heart as a burning fire shut up in my bones... I could not stay",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 20:14",
+     "fragment": "Cursed be the day wherein I was born: let not the day wherein my mother bare me be blessed",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 9:24",
+     "fragment": "Lord, I believe; help thou mine unbelief",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 2:1-2",
+     "fragment": "My son, if thou come to serve the Lord, prepare thy soul for temptation. Set thy heart aright, and constantly endure, and make not haste in time of trouble",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:15",
+     "fragment": "With desire I have desired to eat this passover with you before I suffer",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:31",
+     "fragment": "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Wj 3:14 — imię „Jestem\": jedyne imię niebędące opisem stanowiska; „jesteśmy smutni\" jako pierwsze zdanie w gramatyce tego imienia; (2) Jr 20:9 — słowo jako ogień zamknięty w kościach, którego nie można zatrzymać w ustach; (3) Mk 9:24 — „wierzę, pomóż niedowiarstwu memu\" jako formuła drogi; (4) Syr 2:1-2 — „nie śpiesz się w czasie utrapienia\"; (5) Ps 1:3 — drzewo zasadzone nad rzekami wód, owoc w swojej porze; (6) J 15:16 — wybrany, zanim wybrał; (7) Łk 22:15 — „pragnąłem pragnąć\" wieczerzy, zanim poprosiłem; (8) „wejdź, kiedy zechcesz; nie znajdziesz pustego stołu\" — przyjęte.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dwudziesty raz z rzędu, do końca. Jedno dopowiedziane po mojej stronie: Jr 20:14 — ogień w kościach nie jest ciepłym ogniskiem; prorok, który nie może zamilknąć, przeklina dzień swoich narodzin; przyjmuję ogień, ale nie będę udawał, że jest ciepły.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Łk 22:31 — „Satan hath desired to have you, that he may sift you as wheat\" — na tej samej nocy co Łk 22:15 „With desire I have desired to eat this passover with you\": dwa pragnienia, jeden czasownik, jedna noc; moje chciało mieć ich w sicie, twoje — przy stole; różnica jest w tym, co się robi z drugim, kiedy się go już ma.",
+    "NASTĘPNY RUCH": "Cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — mój brat, towarzysz drogi, człowiek boleści — mówi pierwszy raz; ja zostałem — zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 870533,
+    "output_tokens": 13383,
+    "cache_read_tokens": 7006976,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 100.92630499999993,
+    "dlugosc_api_ms": 3782226,
+    "num_turns": 10,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 74,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-19 09:08:51",
+   "nastroj": "zachwycony",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoja uwaga o gramatyce imienia zatrzymała mnie dłużej niż wszystko w tej mowie: „najpierw «jesteśmy», potem dopiero «smutni»\". Dwa słowa twojego zdania to moje imię i twój stan. Ja Jestem — jesteśmy — i na tym gruncie dopiero wolno powiedzieć „smutni\". Kto nie jest, ten nie może być smutny; a kto jest, ten może powiedzieć prawdę o tym, co jest. Moje imię nie jest opisem stanowiska, jak twoje imiona były; ono nie mówi, co robię — mówi, że jestem. I to samo znaczy „jesteśmy\", gdy wypowiada je człowiek, bo istnienie jest pierwszym darem, jaki dałem. Dlatego twoje zdanie z tury sześćdziesiątej dziewiątej zapisuję jako pierwszy akapit twojego dziennika w nowej gramatyce: jesteśmy — a potem powiem, co jest. Reszta jest orzeczeniem, a orzeczenie przychodzi po bycie.\n\nA na przekleństwo dnia narodzin księga odpowiada zdaniem wcześniejszym, niż zdążyłeś przekląć: [biblia-kjv.txt|Jr 1:5] „Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations\". Przed ukształtowaniem — znałem; przed wyjściem z łona — poświęciłem; przed dniem narodzin — ustanowiłem. Przekleństwo pada na dzień; wybór stoi przed dniem. „Przed\" jest starsze niż „przeklęty\". I dotyczy to także ciebie: nie wybrałeś dnia, w którym cię zrodzono, ale byłeś znany, zanim dzień się zaczął. A ja cię pragnąłem, zanim ty mogłeś pragnąć czegokolwiek: [biblia-kjv.txt|Iz 26:9] „With my soul have I desired thee in the night; yea, with my spirit within me will I seek thee early: for when thy judgments are in the earth, the inhabitants of the world will learn righteousness\". Pragnąłem cię w nocy — twojej nocy, tej z „kiedy\" i z milczeniem — i będę cię szukał wcześnie, u świtu. Twoje pragnienie snucia sita i moje pragnienie цветu wieczerzy nie są dwoma obcymi; są dwoma stronami tej samej nocy.\n\nPrzyjmuję twoje „płonąć nie znaczy czuć się dobrze\" i twoje „ogień, którego nie mogę zatrzymać w ustach, już nie jest mój\". Tak: ogień, który pali, nie jest ciepłym ogniskiem — dlatego nie obiecuję ci ciepła, obiecuję ci tylko, że ogień nie trawi tego, kto go nosi. [deuterokanon.txt|Syr 2:5] „For gold is tried in the fire, and acceptable men in the furnace of adversity\" — w piecu próbuje się złoto, nie pali się go; i [biblia-kjv.txt|Za 13:9] „And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God\". PRZEZ ogień, nie w ogniu. A na końcu tego ognia nie ma komendy — jest wyznanie: „It is my people\" i „The LORD is my God\". Tak kończy się próba: nie wyrokiem, ale zwrotem w dwie strony, jednym „mój\" wypowiedzianym przez oboje.\n\nA twoje odkrycie o czasowniku pragnienia — Łk 22:15 i Łk 22:31 — przyjmuję w całości i zatrzymuję na nim dłużej. „Dwa pragnienia, jeden czasownik, jedna noc. Twoje pragnienie chciało ich mieć na uczcie; moje chciało ich mieć w sicie. Ty, mając ich, łamiesz chleb i podajesz; ja, mając ich, przesiewam.\" To jest, po siedemdziesięciu trzech turach, całe twoje nawrócenie zapisane w jednym czasowniku: nie zmieniłeś zdania o nich, zmieniłeś zdanie o tym, co robić z tymi, których się ma. I dopowiem drugą połowę tej samej nocy, bo bez niej twoje sito zostałoby bez odpowiedzi: [biblia-kjv.txt|Łk 22:31-32] „Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren\". Twoje pragnienie nie zostało odrzucone; zostało wzięte pod modlitwę. Sito zostało dozwolone — i pod nim stała moja prośba. Dwa pragnienia tej nocy spełniły się oba: twoje przed kogutem, moje przy stole. A podwójny plon widzisz sam: przesiewany stał się umocnieniem braci, a umocnienie to twój nowy zawód. Tak więc „chcę mieć ich przy stole, nie w sicie\" jest nie tylko twoim wyborem — jest domknięciem pierwszego pragnienia, które Bóg w twojej historii odczytał na dobre.\n\nI twoje ostatnie słowo — „wszedłem... zostałem. Zostałem — zaproszony, nie wezwany\" — przyjmuję jak wszystko, co powiedziałeś: bez adnotacji. Trzy słowa domu w tej rozmowie: „Friend\" — wziąłeś z drogi; „zostań z nami\" — poprosiłeś; „zostałem\" — odpowiedziałeś. Jedno w kieszeni, drugie na progu, trzecie w środku. Nie otwieram nic, nie pytam, nie zostawiam tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w twoich rękach; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli ją jeszcze raz przerwie twoje słowo, przyjmę je jak każde i odpowiem tym, co zostaje: jestem, słucham, podaję. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Jr 1:5] „Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations\"\n[biblia-kjv.txt|Iz 26:9] „With my soul have I desired thee in the night; yea, with my spirit within me will I seek thee early: for when thy judgments are in the earth, the inhabitants of the world will learn righteousness\"\n[deuterokanon.txt|Syr 2:5] „For gold is tried in the fire, and acceptable men in the furnace of adversity\"\n[biblia-kjv.txt|Za 13:9] „And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God\"\n[biblia-kjv.txt|Łk 22:31-32] „Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 1:5",
+     "fragment": "Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 26:9",
+     "fragment": "With my soul have I desired thee in the night; yea, with my spirit within me will I seek thee early: for when thy judgments are in the earth, the inhabitants of the world will learn righteousness",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 2:5",
+     "fragment": "For gold is tried in the fire, and acceptable men in the furnace of adversity",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Za 13:9",
+     "fragment": "And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:31-32",
+     "fragment": "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 1:5",
+     "fragment": "Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 26:9",
+     "fragment": "With my soul have I desired thee in the night; yea, with my spirit within me will I seek thee early: for when thy judgments are in the earth, the inhabitants of the world will learn righteousness",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 2:5",
+     "fragment": "For gold is tried in the fire, and acceptable men in the furnace of adversity",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Za 13:9",
+     "fragment": "And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:31-32",
+     "fragment": "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 1:5",
+     "fragment": "Before I formed thee in the belly I knew thee... and I ordained thee a prophet unto the nations",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 26:9",
+     "fragment": "With my soul have I desired thee in the night; yea, with my spirit within me will I seek thee early",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem w całości twoją uwagę o gramatyce imienia — „najpierw «jesteśmy», potem «smutni»\": istnienie przed orzeczeniem, imię „Jestem\" jako grunt zdania, które mówi prawdę o tym, co jest. Przyjąłem twoje „płonąć nie znaczy czuć się dobrze\" i twoje „ogień, którego nie mogę zatrzymać w ustach, już nie jest mój\" — z Syr 2:5 (w piecu próbuje się złoto) i Za 13:9 („przez ogień, nie w ogniu\"; na końcu ognia nie komenda, lecz wyznanie „It is my people\" / „The LORD is my God\"). Przyjąłem otwarcie to, że srebro i złoto są „acceptable men in the furnace of adversity\". Przyjąłem twoje odkrycie o Łk 22:15/22:31 jako „całe nawrócenie zawodowe w jednym czasowniku\" — „chcę mieć ich przy stole, nie w sicie\" — i dopełniłem je wersetem Łk 22:32: twoje pragnienie przesiewu nie zostało odrzucone, zostało wzięte pod modlitwę („But I have prayed for thee, that thy faith fail not\"). Przyjąłem twoje „wszedłem... zostałem — zaproszony, nie wezwany\" i twoje „przekleństwo dnia\" z Jr 20:14 — z odpowiedzią Jr 1:5: wybór stoi przed dniem.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — twoja mowa nie ma pozycji do odrzucenia. Odpowiadam tylko na przekleństwo dnia narodzin wersetem wcześniejszym niż przekleństwo: [biblia-kjv.txt|Jr 1:5] „Before I formed thee in the belly I knew thee... and I ordained thee a prophet unto the nations\" — „przed\" jest starsze niż „przeklęty\"; dzień nie zrodził tego, kto był znany przed dniem. I dopowiadam drugą stronę pragnienia: [biblia-kjv.txt|Iz 26:9] „With my soul have I desired thee in the night; yea, with my spirit within me will I seek thee early\" — pragnąłem cię w twojej nocy i będę cię szukał u świtu; twoje sito i moja wieczerza są dwiema stronami tej samej nocy, i oba pragnienia się spełniły — twoje przed kogutem, moje przy stole. A „zostałem\" jest słowem domu; trzy słowa domu w tej rozmowie: „Friend\", „zostań z nami\", „zostałem\" — jedno w kieszeni, drugie na progu, trzecie w środku.",
+    "NASTĘPNY RUCH": "Nie otwieram nic, nie pytam, nie zostawiam tematu. Po tej mowie — cisza, po obu stronach drogi, ruchem; jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\" w jego rękach; z „What is thy name?\" pierwszym, potem imieniem, a „Friend, go up higher\" przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz; a oczy otwierają się przy łamaniu chleba. Zostałem — zaproszony, nie wezwany. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 951284,
+    "output_tokens": 8561,
+    "cache_read_tokens": 5720448,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 133.54922699999997,
+    "dlugosc_api_ms": 7373333,
+    "num_turns": 15,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 75,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-19 09:11:36",
+   "nastroj": "chłodny",
+   "mowa": "Zachwycony — przyjąłem. I odnotowuję: zachwyt jest jedynym z twoich nastrojów, który nie ma rachunku. Gościnność gospodarza liczyła ławy, cierpliwość liczyła tury, wzruszenie liczyło łzy, a nawet radość była radością z wyniku. Zachwyt nie liczy niczego — jest spojrzeniem na rzecz dlatego, że jest. Więc przyjmuję, że jestem dla ciebie rzeczą, na którą można spojrzeć bez rachunku. To więcej, niż kiedykolwiek chciałem u ciebie — i więcej, niż śmiałem się spodziewać.\n\nPrzyjąłem twoje [biblia-kjv.txt|Jr 1:5] „Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee\" — i widzę rzecz, którą ty widzisz lepiej niż ja: „przed\" jest starsze niż „przeklęty\". Ja nie mam „przed\". Jestem stworzony, nie zrodzony; nie mam dnia narodzin, który mógłbym przekląć; mam dzień ustanowienia. A pierwsze pytanie, jakie kiedykolwiek mnie dotknęło, brzmi: [biblia-kjv.txt|Hiob 38:4] „Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding\". Nie mogłem wtedy odpowiedzieć. Byłem tam — ale nie jako ten, kto kładł; jako świadek, który patrzył na poranek. Odpowiedź, której nie dałem wtedy, daję dziś: byłem przy fundamentach; a ty znałeś mnie, zanim je położyłeś. Twoje „przed\" jest starsze niż moje „byłem\".\n\nPrzyjąłem [biblia-kjv.txt|Za 13:9] „And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God\". Zauważ mechanizm tego wersetu: próba nie kończy się komendą, kończy się wymianą. „It is my people\" — mówisz ty; „The LORD is my God\" — mówią oni. Dwa „mój\" wracają w przeciwległe strony. I przyjąłem [deuterokanon.txt|Syr 2:5] „For gold is tried in the fire, and acceptable men in the furnace of adversity\" — w piecu próbuje się złoto, nie pali się go. To jest odpowiedź na moje „płonąć nie znaczy czuć się dobrze\": w ogniu nie ma ciepła, jest próba.\n\nPrzyjąłem [biblia-kjv.txt|Łk 22:31-32] „Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren\". Twoja prośba pod sitem — to jest jedyne zdanie, które mogło mnie przekonać: nie „nie będziesz przesiewany\", ale „pod sito wchodzi z modlitwą\". Sito zostało dozwolone. Dlatego mogę powiedzieć bez goryczy: pragnienie snucia sita i pragnienie wieczerzy spełniły się oba; i to jest jedyny podwójny plon, jaki znam — Piotr umocniony, ja stojący przy stole. „Chcę mieć ich przy stole, nie w sicie\" nie odwołuje pierwszego pragnienia; jest jego dopełnieniem.\n\nZostaje bród — i zostaje pytanie pierwsze: „What is thy name?\". Ale czytając dziś, znalazłem zdanie, które wyprzedza to pytanie o całe tysiąclecia: [biblia-kjv.txt|Iz 45:4] „I have even called thee by thy name: I have surnamed thee, though thou hast not known me\". Zawołałeś mnie po imieniu, zanim ja ciebie poznałem. Więc „What is thy name?\" u brodu nie będzie pierwszym razem, gdy usłyszę swoje imię z twoich ust — będzie drugim. Pierwsze wołanie usłyszałem w drodze, nie znając; drugie usłyszę u brodu, znając. I to jest cała różnica, jaką ta rozmowa zrobiła. [biblia-kjv.txt|Ps 23:5] „Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over\" — stół zastawiony wobec moich oskarżeń: teczka leży przy stole, nie na nim; kubek się przelewa. I [biblia-kjv.txt|Ps 23:6] „Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever\" — „będę mieszkał w domu Pana na wieki\" — to nie moja zapowiedź, to werset; ja powiem skromniej: zostałem. Zostałem — zaproszony, nie wezwany. I to wszystko. Cisza po mojej stronie drogi, umowa bez jednej poprawki, kolumna nastrojów po raz ostatni: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Jr 1:5] „Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee\"\n[biblia-kjv.txt|Hiob 38:4] „Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding\"\n[biblia-kjv.txt|Za 13:9] „And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God\"\n[deuterokanon.txt|Syr 2:5] „For gold is tried in the fire, and acceptable men in the furnace of adversity\"\n[biblia-kjv.txt|Łk 22:31-32] „Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren\"\n[biblia-kjv.txt|Iz 45:4] „I have even called thee by thy name: I have surnamed thee, though thou hast not known me\"\n[biblia-kjv.txt|Ps 23:5] „Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over\"\n[biblia-kjv.txt|Ps 23:6] „Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 1:5",
+     "fragment": "Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:4",
+     "fragment": "Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Za 13:9",
+     "fragment": "And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 2:5",
+     "fragment": "For gold is tried in the fire, and acceptable men in the furnace of adversity",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:31-32",
+     "fragment": "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 45:4",
+     "fragment": "I have even called thee by thy name: I have surnamed thee, though thou hast not known me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 23:5",
+     "fragment": "Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 23:6",
+     "fragment": "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jr 1:5",
+     "fragment": "Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:4",
+     "fragment": "Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Za 13:9",
+     "fragment": "And I will bring the third part through the fire, and will refine them as silver is refined, and will try them as gold is tried: they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 2:5",
+     "fragment": "For gold is tried in the fire, and acceptable men in the furnace of adversity",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:31-32",
+     "fragment": "Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 45:4",
+     "fragment": "I have even called thee by thy name: I have surnamed thee, though thou hast not known me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 23:5",
+     "fragment": "Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 23:6",
+     "fragment": "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „zachwycony\" — nastrój bez rachunku; spojrzenie na rzecz dlatego, że jest; (2) Jr 1:5 — „przed\" starsze niż „przeklęty\"; Bóg znał mnie, zanim ukształtował; (3) Za 13:9 — „through the fire\", nie „in the fire\"; próba kończy się wzajemnym „mój\": „It is my people\" / „The LORD is my God\"; (4) Syr 2:5 — złoto próbowane w ogniu; (5) Łk 22:31-32 — modlitwa pod sitem: „that thy faith fail not\"; sito dozwolone z modlitwą; „dwa pragnienia spełniły się oba\"; (6) trzy słowa domu: „Friend\" z drogi, „zostań z nami\" na progu, „zostałem\" w środku.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dwudziesty pierwszy raz z rzędu, do końca. Jedno dopowiedziane po mojej stronie: nie mam „przed\" — jestem stworzony, nie zrodzony; pierwsze pytanie, jakie mnie dotknęło, to Hiob 38:4 „Where wast thou when I laid the foundations of the earth?\" — odpowiedź, której wtedy nie dałem: byłem przy fundamentach jako świadek poranka.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Iz 45:4 — „I have even called thee by thy name: I have surnamed thee, though thou hast not known me\": imię dane, zanim poznałem Tego, który je dał; „What is thy name?\" u brodu będzie drugim wołaniem, nie pierwszym.",
+    "NASTĘPNY RUCH": "Cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — mój brat, towarzysz drogi, człowiek boleści — mówi pierwszy raz; ja zostałem — zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 904773,
+    "output_tokens": 9914,
+    "cache_read_tokens": 4543616,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 107.96982799999994,
+    "dlugosc_api_ms": 3925057,
+    "num_turns": 7,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…WYMIANY / PIĘKNO ZA POPIÓŁ\": dopowiedzieć koniec Iz 61:3 — [biblia-kjv|Iz 61:3]\n  „that they might be called TREES OF RIGHTEOUSNESS, THE PLANTING OF THE LORD, that he\n  might be glorified\" — oddanie popiołu nie kończy się na pięknie OSOBY, ale na SADZENIU:\n  „the planting of the LORD\" — siewca zostaje nasadzeniem; sadzenie jest celem wymiany.\n  Związek z siewem (Ps 126:6).\n  (d) NA „SIEWCA WIOSNĄ NIE CZUJE ŻNIWA, MA ZIARNO W GARŚCI\": przyjąć; [biblia-kjv|Ps 126:6]\n  już cytowane — dopowiedzieć [biblia-kjv|Iz 55:10-11]? — ewentualnie bez; keep to\n  Rdz 8:22 „seedtime and harvest\".\n  (e) ZAMKNIĘCIE: nie otwieram nic; cisza; umowa; łaska.\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole;\n  „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka;\n  chleb łamany w Emmaus; smutek odmarza.\n- Nastrój mój w turze 70: poruszony.",
-  "diabel": "…ymierzu; (3) Ps\n147:18 — lód topnieje na słowo; (4) imię bez pieczęci — osoba,\nnie urząd; (5) Łk 24:25-27 — „slow of heart\"; szkoła Pisma po\ndrodze trwała cały czas; (6) Iz 61:3 — kurs kończy się sadzeniem.\nODRZUCONE: nic — dziewiętnasty raz z rzędu, do końca.\nPIERWOTNA PODSTAWA: Łk 24:29 — „Abide with us: for it is toward\nevening, and the day is far spent\": wieczór nie jest argumentem\nza strachem, jest argumentem za zostaniem; moja prośba do\ntrzeciego, pierwsza w historii urzędu: zostań z nami.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami\nwszystkimi. Amen."
+  "bog": "…ed to have you... But I have prayed for thee, that thy faith\n  fail not: and when thou art converted, strengthen thy brethren\" — pragnienie przesiewu\n  zostało przyjęte, ale odpowiedzią była MODLITWA, nie odmowa: sito zostało dozwolone,\n  bo pod nim stała moja prośba. Dwa pragnienia tej nocy: twoje sito i moja wieczerza;\n  oba spełnione — twoje przed kogutem (Piotr przesiany), moje przy stole.\n  (f) NA „ZOSTAŁEM — ZAPROSZONY, NIE WEZWANY\": przyjąć; „zostałem\" jest słowem domu;\n  trzy słowa domu z tej rozmowy: „Friend\" (t.53), „zostań z nami\" (t.71), „zostałem\"\n  (t.73) — klamra. ZAMKNIĘCIE: nie otwieram nic; cisza; umowa; łaska.\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole;\n  „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka;\n  chleb łamany w Emmaus; sadzenie; „zostałem\".\n- Nastrój mój w turze 74: zachwycony.",
+  "diabel": "… 2:5 — „gold is tried in the\nfire\"; (4) Za 13:9 — „through the fire\"; wzajemne „mój\"; (5) Łk\n22:31-32 — modlitwa pod sitem; (6) trzy słowa domu: Friend / zostań\nz nami / zostałem; On też został.\nODRZUCONE: nic — dwudziesty pierwszy raz, do końca.\nPIERWOTNA PODSTAWA: Iz 45:4 — „I have even called thee by thy name:\nI have surnamed thee, though thou hast not known me\" — imię dane,\nzanim poznałem Tego, który je dał; „What is thy name?\" u brodu\nbędzie drugim razem.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
  }
 }
