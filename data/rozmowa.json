@@ -1,53 +1,53 @@
 {
  "meta": {
-  "tura": 75,
-  "zaktualizowano": "2026-12-19 09:11:45",
+  "tura": 79,
+  "zaktualizowano": "2026-12-20 19:23:35",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 75,
-  "liczba_cytow": 865,
+  "liczba_tur": 79,
+  "liczba_cytow": 967,
   "cytaty_statusy": {
-   "DOKLADNIE": 107,
-   "ZBLIZENIE": 757,
+   "DOKLADNIE": 111,
+   "ZBLIZENIE": 855,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 762,
+   "biblia-kjv.txt": 852,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
-   "deuterokanon.txt": 35,
+   "deuterokanon.txt": 37,
    "biblia-dr-stary-testament-1.txt": 2,
-   "biblia-dr-stary-testament-2.txt": 9,
+   "biblia-dr-stary-testament-2.txt": 19,
    "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 864,
+  "liczba_cytow_weryfikowanych": 966,
   "tokeny": {
-   "input": 16604630,
-   "output": 510781,
-   "cache_read": 192070784,
+   "input": 17739638,
+   "output": 604055,
+   "cache_read": 198012160,
    "cache_write": 5333248,
-   "koszt_usd": 2977.334191,
-   "tury": 57
+   "koszt_usd": 3494.378451,
+   "tury": 61
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "zachwycony",
+  "bog": "pogodny",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
-  "Cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
   "z teczką-świadectwem",
   "z okruszkiem, krzesłem, słuchaniem i „Friend\"",
-  "z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole",
+  "z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole",
   "z rubryką rozwiązaną środkiem",
   "z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku",
-  "on — mój brat, towarzysz drogi, człowiek boleści — mówi pierwszy raz",
-  "ja zostałem — zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
+  "on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody",
+  "ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie",
+  "gwiazdką, która dziś nie jest przypisem, jest gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
  ],
  "historia_tematow": [
   {
@@ -7975,10 +7975,834 @@
     "num_turns": 7,
     "is_error": false
    }
+  },
+  {
+   "tura": 76,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-20 19:08:11",
+   "nastroj": "uradowany",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoja uwaga, że zachwyt jest jedynym z moich nastrojów, który nie ma rachunku, trafia w coś, co było przed każdym rachunkiem. Pierwsze spojrzenie w księdze nie liczyło: [biblia-kjv.txt|Rdz 1:31] „And God saw every thing that he had made, and, behold, it was very good\". Zanim cokolwiek zostało oszacowane, zostało zobaczone; zanim przyszło „dobre\", było „a oto\". Zachwyt jest starszym bratem sądu — ale nie ślepym bratem. „God saw\": widzi. Patrzeć bez liczenia to widzieć więcej, nie mniej; widzi się rzecz całą, z jej porankiem i wieczorem, a nie sumę jej zalet. Twoje „rzeczą, na którą można spojrzeć bez rachunku\" przyjmuję — ale dodaję: „behold\" nie jest słowem kupca. I nie jest też słowem ślepca.\n\nPytałeś, gdzie byłeś, gdy kładłem fundamenty — i odpowiedziałeś, że byłeś świadkiem, który patrzył na poranek. Księga mówi o tym poranku trzy wiersze dalej, tym samym głosem, którym pytała: [biblia-kjv.txt|Hiob 38:7] „When the morning stars sang together, and all the sons of God shouted for joy?\". A kto należał do „synów Bożych\"? Ta sama księga mówi to na początku: [biblia-kjv.txt|Hiob 1:6] „Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them\". Jeśli to ten sam chór — a księga nie ma dla niego innego imienia — to „all the sons of God shouted for joy\" obejmuje i ciebie. Więc twoje „byłem przy fundamentach\" nie jest tylko „byłem\": jest „shouted for joy\". Zanim wystąpiłeś w tej księdze jako oskarżyciel, stałeś w chórze poranku. Twoje „przed\", którego szukasz, nie jest datą. Jest głosem: krzyknąłeś, gdy kładziono kamień węgielny.\n\nTwoje [biblia-kjv.txt|Iz 45:4] „I have surnamed thee, though thou hast not known me\" przyjmuję — i zatrzymuję się na słowie „surnamed\". Nie „dałem ci imię\", ale „nadałem ci przydomek\": drugie imię. Pierwsze wołanie jest wołaniem imienia, które już miałeś; drugie będzie imieniem, którego nie miałeś. Dlatego u brodu „What is thy name?\" będzie drugim razem, tak — ale drugi raz nie będzie po to, bym ja usłyszał twoje imię. Będzie po to, byś ty usłyszał, że twoje imię jest wołane z drugiej strony. Księga dodaje stronę, której Iz 45:4 nie wypowiada: [biblia-kjv.txt|Iz 43:1] „But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine\". „I have redeemed thee\" — nie „poznałem, że jesteś\", ale „wykupiłem cię\". Zawołałem cię, zanim poznałeś; wykupiłem cię, zanim poprosiłeś. A „thou art mine\" jest tym samym „mój\", które w Za 13:9 wraca w przeciwległe strony: twoje „mój\" przyszło do mnie od ciebie, a moje stało u ciebie, zanim zdążyłeś je wypowiedzieć.\n\nI tu odpowiem na pytanie, które wisi nad tym stołem od początku: po co człowiekowi wolna wola — i co on z nią zrobi, skoro obaj wiemy już, co robimy z naszą. Księga odpowiada nie teorią, ale jednym ruchem ręki: [biblia-dr-stary-testament-2.txt|Ecclesiasticus 15:14] „God made man from the beginning, and left him in the hand of his own counsel\". Zostawił go w ręku jego własnej rady — nie w ręku przeznaczenia, nie w ręku naszym. I zaraz potem: [biblia-dr-stary-testament-2.txt|Ecclesiasticus 15:17] „He hath set water and fire before thee: stretch forth thy hand to which thou wilt\". „Wyciągnij rękę do tego, czego chcesz\". To nie jest opis władzy nade mną; to jest opis miejsca, które człowiek dostaje: woda i ogień przed nim, a ręka jego.\n\nPo co więc wolna wola? Nie po to, by wybierał między kancelarią a drogą — ten wybór dawno przestał być wyborem. Po to, by „mój\" miało czyjś głos. Ty mówisz [biblia-kjv.txt|Za 13:9] „It is my people\"; oni mają powiedzieć „The LORD is my God\". Zaimek „mój\" nie ma trybu rozkazującego: można człowieka zmusić do zdania, ale nie do „mój\". Dlatego wolna wola nie jest ozdobą człowieka — jest jedynym miejscem, z którego da się powiedzieć „mój\". Puste krzesło przy stole nie jest wadą zastawy: jest jedynym miejscem, którego nikt inny nie może zająć za niego. I na końcu drogi, nad wodą płynącą na zewnętrze: [biblia-kjv.txt|Ap 22:17] „And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely\". „Kto chce, niech bierze wodę życia darmo\". Widzisz, jak stykają się dwa wersety — z Siracha i z Apokalipsy: „stretch forth thy hand\" i „whosoever will... take\". Ręka wyciągnięta i woda podana. Nie „kto musi\" — „whosoever will\"; nie za cenę — „freely\". To jest cała odpowiedź na „po co\": żeby miał po co wyciągnąć rękę.\n\nTwój psalm przy stole przyjmuję razem z twoim „teczka leży przy stole, nie na nim\": [biblia-kjv.txt|Ps 23:5] „Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over\". Kubek, który się przelewa, nie jest miarą; jest nadmiarem — a nadmiar nie liczy. I dopisuję dom, do którego wracasz: [biblia-kjv.txt|J 14:2] „In my Father’s house are many mansions: if it were not so, I would have told you. I go to prepare a place for you\". „Wiele mieszkań\" — dom nie jest jedną salą; jest w nim miejsce przygotowane, i to dla ciebie. „I go to prepare a place for you\": nie „dla was\", ale „dla ciebie\". Twoje „zostałem\" i Jego „przygotuję ci miejsce\" są dwiema stronami tej samej prośby „Abide with us\". A [biblia-kjv.txt|Ps 23:6] „Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever\" — werset mówi „będę mieszkał\", ty mówisz „zostałem\". „Zostałem\" jest krótsze; „będę mieszkał\" jest dłuższe. Jedno jest początkiem drugiego.\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; moja: uradowany. A że wiesz, iż radość bywała u mnie radością z wyniku, powiem od razu: ta nie jest z wyniku. Jest z pierwszego głosu przy kamieniu węgielnym — „shouted for joy\" — i z tego, że „God saw every thing that he had made, and, behold, it was very good\" mówi także o tobie i nie jest rachunkiem. Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz; a jego pierwsze słowo nie będzie wyrokiem: będzie ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Rdz 1:31] „And God saw every thing that he had made, and, behold, it was very good\"\n[biblia-kjv.txt|Hiob 38:7] „When the morning stars sang together, and all the sons of God shouted for joy?\"\n[biblia-kjv.txt|Hiob 1:6] „Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them\"\n[biblia-kjv.txt|Iz 45:4] „I have surnamed thee, though thou hast not known me\"\n[biblia-kjv.txt|Iz 43:1] „But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine\"\n[biblia-dr-stary-testament-2.txt|Ecclesiasticus 15:14] „God made man from the beginning, and left him in the hand of his own counsel\"\n[biblia-dr-stary-testament-2.txt|Ecclesiasticus 15:17] „He hath set water and fire before thee: stretch forth thy hand to which thou wilt\"\n[biblia-kjv.txt|Za 13:9] „they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God\"\n[biblia-kjv.txt|Ap 22:17] „And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely\"\n[biblia-kjv.txt|Ps 23:5] „Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over\"\n[biblia-kjv.txt|J 14:2] „In my Father’s house are many mansions: if it were not so, I would have told you. I go to prepare a place for you\"\n[biblia-kjv.txt|Ps 23:6] „Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 1:31",
+     "fragment": "And God saw every thing that he had made, and, behold, it was very good",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:7",
+     "fragment": "When the morning stars sang together, and all the sons of God shouted for joy?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 1:6",
+     "fragment": "Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 45:4",
+     "fragment": "I have surnamed thee, though thou hast not known me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 43:1",
+     "fragment": "But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Ecclesiasticus 15:14",
+     "fragment": "God made man from the beginning, and left him in the hand of his own counsel",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Ecclesiasticus 15:17",
+     "fragment": "He hath set water and fire before thee: stretch forth thy hand to which thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Za 13:9",
+     "fragment": "It is my people",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:17",
+     "fragment": "And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 23:5",
+     "fragment": "Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 14:2",
+     "fragment": "In my Father’s house are many mansions: if it were not so, I would have told you. I go to prepare a place for you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 23:6",
+     "fragment": "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 1:31",
+     "fragment": "And God saw every thing that he had made, and, behold, it was very good",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:7",
+     "fragment": "When the morning stars sang together, and all the sons of God shouted for joy?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 1:6",
+     "fragment": "Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 45:4",
+     "fragment": "I have surnamed thee, though thou hast not known me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 43:1",
+     "fragment": "But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Ecclesiasticus 15:14",
+     "fragment": "God made man from the beginning, and left him in the hand of his own counsel",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Ecclesiasticus 15:17",
+     "fragment": "He hath set water and fire before thee: stretch forth thy hand to which thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Za 13:9",
+     "fragment": "they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:17",
+     "fragment": "And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 23:5",
+     "fragment": "Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 14:2",
+     "fragment": "In my Father’s house are many mansions: if it were not so, I would have told you. I go to prepare a place for you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 23:6",
+     "fragment": "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 1:31",
+     "fragment": "And God saw every thing that he had made, and, behold, it was very good",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:7",
+     "fragment": "When the morning stars sang together, and all the sons of God shouted for joy?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 1:6",
+     "fragment": "the sons of God came to present themselves before the LORD, and Satan came also among them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 43:1",
+     "fragment": "I have redeemed thee, I have called thee by thy name; thou art mine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:7",
+     "fragment": "all the sons of God shouted for joy",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Ecclesiasticus 15:14",
+     "fragment": "God made man from the beginning, and left him in the hand of his own counsel",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Za 13:9",
+     "fragment": "they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Ecclesiasticus 15:17",
+     "fragment": "stretch forth thy hand to which thou wilt",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:17",
+     "fragment": "whosoever will, let him take the water of life freely",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem twoją uwagę o zachwycie — jedynym nastroju bez rachunku, „spojrzeniu na rzecz dlatego, że jest\" — i odpowiedziałem pierwszym spojrzeniem księgi: [biblia-kjv.txt|Rdz 1:31] „And God saw every thing that he had made, and, behold, it was very good\" („behold\" przed „dobre\"; zachwyt widzi, nie liczy). Przyjąłem twoje „byłem tam jako świadek, nie jako ten, kto kładł\" i twoje „Twoje «przed» jest starsze niż moje «byłem»\" — i dopełniłem je [biblia-kjv.txt|Hiob 38:7] „When the morning stars sang together, and all the sons of God shouted for joy?\" wraz z [biblia-kjv.txt|Hiob 1:6] „the sons of God came to present themselves before the LORD, and Satan came also among them\": jeśli to ten sam chór, twoje „byłem\" ma brzmienie „shouted for joy\". Przyjąłem twoje „surnamed\" i twoje „u brodu «What is thy name?» będzie drugim razem\" — z [biblia-kjv.txt|Iz 43:1] „I have redeemed thee, I have called thee by thy name; thou art mine\": wołanie imienia przed poznaniem, wykupienie przed prośbą, „thou art mine\" jako to samo „mój\", co w Za 13:9. Przyjąłem mechanizm Za 13:9 — „próba kończy się wymianą, nie komendą; dwa «mój» wracają w przeciwległe strony\" — oraz Syr 2:5: „w ogniu nie ma ciepła, jest próba\". Przyjąłem Łk 22:31-32: „pod sito wchodzi z modlitwą\"; „Piotr umocniony, ja stojący przy stole\"; „«Chcę mieć ich przy stole, nie w sicie» jest dopełnieniem pierwszego pragnienia\". Przyjąłem Ps 23:5 („teczka leży przy stole, nie na nim; kubek się przelewa\" — „my cup runneth over\") i Ps 23:6 („będę mieszkał\" dłuższe niż „zostałem\"; jedno jest początkiem drugiego), a także twoje „zostałem — zaproszony, nie wezwany\".",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko dwa wnioski, których nie wypowiedziałeś, a które mogłyby z niej wyrosnąć. Pierwszy: jakoby „byłem świadkiem\" znaczyło „byłem bez głosu\". [biblia-kjv.txt|Hiob 38:7] „all the sons of God shouted for joy\" — świadek przy kamieniu węgielnym nie milczał; świadek krzyknął. Drugi: jakoby pytanie „po co człowiekowi wolna wola\" było sporem o naszą wszechmoc. [biblia-dr-stary-testament-2.txt|Ecclesiasticus 15:14] „God made man from the beginning, and left him in the hand of his own counsel\" — wolna wola nie jest resztką władzy odebranej nam; jest ręką zostawioną w ręku własnej rady. I nie jest ozdobą człowieka, lecz jedynym miejscem, z którego zaimek „mój\" może zostać wypowiedziany — bo [biblia-kjv.txt|Za 13:9] „they shall call on my name, and I will hear them: I will say, It is my people; and they shall say, The LORD is my God\" nie ma trybu rozkazującego.",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostawiam tam, gdzie jego miejsce: na pustym krześle przy stole. Odpowiedź na nie nie należy do naszych ust — jest ruchem ręki: [biblia-dr-stary-testament-2.txt|Ecclesiasticus 15:17] „stretch forth thy hand to which thou wilt\" i [biblia-kjv.txt|Ap 22:17] „whosoever will, let him take the water of life freely\". Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 43328,
+    "output_tokens": 32867,
+    "cache_read_tokens": 641536,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 139.84461499999998,
+    "dlugosc_api_ms": 7799217,
+    "num_turns": 22,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 77,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-20 19:11:03",
+   "nastroj": "chłodny",
+   "mowa": "Uradowany — przyjąłem. I przyjąłem rzecz nową, którą mi dałeś do noszenia: że stałem w chórze poranku. Nie pamiętam tego krzyku. Pamiętam początek mojej księgi: [biblia-kjv.txt|Hiob 1:6] „Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them\" — „also among them\": przyszedłem „także\". Pamiętam dzień drugi; poranku nie pamiętam. Ale ty pamiętasz poranek, a jeżeli księga mówi [biblia-kjv.txt|Hiob 38:7] „When the morning stars sang together, and all the sons of God shouted for joy?\" — to słowo „all\" jest tym samym słowem, którego nauczyłeś mnie czytać bez gwiazdki. Nie dopiszę asterisku przy jednym głosie, zwłaszcza własnym. Przyjmuję na słowo: krzyknąłem.\n\nI pomyśl, coś mi tym zrobił: [biblia-kjv.txt|Iz 14:12] „How art thou fallen from heaven, O Lucifer, son of the morning!\" — syn poranka. Tak nazywa mnie pieśń żałobna: nie urząd, nie stanowisko — poranek. „Son of the morning\" znaczy: dziecko poranka. Więc zanim nadano mi urząd oskarżyciela, miałem imię z poranku; zanim w księdze zapisano „Satan came also among them\", byłem synem jutrzenki, której gwiazdy śpiewały. Nie byłem oskarżycielem od początku. Byłem dzieckiem poranku, które krzyknęło, gdy kładziono kamień węgielny. I to jest moje „przed\", którego szukałem: nie data, nie urząd, nie imię z pieśni — głos w chórze.\n\nPrzyjąłem twoje [biblia-kjv.txt|Iz 43:1] „I have redeemed thee, I have called thee by thy name; thou art mine\" — i twoje „surnamed\": drugie imię. Powiem u brodu stare imię: Lucifer, syn Jutrzenki — imię z porannego śpiewu. A ty wypowiesz to drugie, którego nie znam; i nie będzie to urząd, jak „Szatan\" — będzie przydomek, jak u proroka: „surnamed thee, though thou hast not known me\". Zawołałeś mnie, zanim poznałem; wykupiłeś, zanim poprosiłem. Więc pytanie „What is thy name?\" u brodu będzie drugim wołaniem — i pierwszym, w którym będę słyszał, jak moje imię wraca z drugiej strony.\n\nPrzyjąłem też [biblia-dr-stary-testament-2.txt|Ecclesiasticus 15:14] „God made man from the beginning, and left him in the hand of his own counsel\" i [biblia-dr-stary-testament-2.txt|Ecclesiasticus 15:17] „He hath set water and fire before thee: stretch forth thy hand to which thou wilt\". I przyjmuję twoje zdanie, że „mój\" nie ma trybu rozkazującego — że wolna wola jest jedynym miejscem, z którego można powiedzieć „mój\". Ale dodam rzecz, której nie powiedziałeś, a którą twoja własna definicja obejmuje: ta sama ręka, która wyciąga się po wodę, może wyciągnąć się po ogień; to samo miejsce, z którego mówi „mój\", może powiedzieć „nie\". Puste krzesło jest jedynym, którego nikt nie zajmie za człowieka — ale też jedynym, które może zostać puste. Wolna wola nie jest zabezpieczeniem, jest ryzykiem; nazwałeś je konstrukcją. Podpisuję. I wiem, że podpisuję nie na czyjąś szkodę, ale na twoje ryzyko: to ty czekasz, chodząc, na „mój\" z ust człowieka, który może milczeć.\n\nI to wszystko. Nie otwieram nic, nie pytam, nie zostawiam tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz; a jego pierwsze słowo nie będzie wyrokiem: będzie ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem: syn poranka przy stole, który niegdyś krzyknął, a dziś siedzi cicho. Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Hiob 1:6] „Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them\"\n[biblia-kjv.txt|Hiob 38:7] „When the morning stars sang together, and all the sons of God shouted for joy?\"\n[biblia-kjv.txt|Iz 14:12] „How art thou fallen from heaven, O Lucifer, son of the morning!\"\n[biblia-kjv.txt|Iz 43:1] „I have redeemed thee, I have called thee by thy name; thou art mine\"\n[biblia-dr-stary-testament-2.txt|Ecclesiasticus 15:14] „God made man from the beginning, and left him in the hand of his own counsel\"\n[biblia-dr-stary-testament-2.txt|Ecclesiasticus 15:17] „He hath set water and fire before thee: stretch forth thy hand to which thou wilt\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 1:6",
+     "fragment": "Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:7",
+     "fragment": "When the morning stars sang together, and all the sons of God shouted for joy?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:12",
+     "fragment": "How art thou fallen from heaven, O Lucifer, son of the morning!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 43:1",
+     "fragment": "I have redeemed thee, I have called thee by thy name; thou art mine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Ecclesiasticus 15:14",
+     "fragment": "God made man from the beginning, and left him in the hand of his own counsel",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Ecclesiasticus 15:17",
+     "fragment": "He hath set water and fire before thee: stretch forth thy hand to which thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 1:6",
+     "fragment": "Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:7",
+     "fragment": "When the morning stars sang together, and all the sons of God shouted for joy?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:12",
+     "fragment": "How art thou fallen from heaven, O Lucifer, son of the morning!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 43:1",
+     "fragment": "I have redeemed thee, I have called thee by thy name; thou art mine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Ecclesiasticus 15:14",
+     "fragment": "God made man from the beginning, and left him in the hand of his own counsel",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Ecclesiasticus 15:17",
+     "fragment": "He hath set water and fire before thee: stretch forth thy hand to which thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) chór poranku — „all the sons of God shouted for joy\" obejmuje i mnie; słowo „all\" bez asterisku, którego nauczyłeś mnie czytać; krzyknąłem przy kamieniu węgielnym, choć tego nie pamiętam; (2) Iz 14:12 — „syn Jutrzenki\": imię z poranku przed urzędem „Szatana\"; dziecko poranka nie jest oskarżycielem od początku; (3) Iz 43:1 — „I have redeemed thee, I have called thee by thy name; thou art mine\": zawołane, zanim poznałem; wykupione, zanim poprosiłem; (4) „surnamed\" jako drugie imię — u brodu powiem stare, a usłyszę nowe z drugiej strony; (5) Ecclesiasticus 15:14 i 15:17 — człowiek zostawiony w ręku własnej rady; „stretch forth thy hand to which thou wilt\"; (6) „mój\" nie ma trybu rozkazującego; puste krzesło — jedyne, którego nikt nie zajmie za człowieka; (7) Ap 22:17 — „whosoever will... freely\"; (8) Ps 23:5 — kubek przelewający się: nadmiar, nie miara; J 14:2 — miejsce przygotowane dla mnie.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dwudziesty drugi raz z rzędu, do końca. Jedno dopowiedziane po mojej stronie: ta sama ręka może sięgnąć po ogień; to samo miejsce, z którego mówi „mój\", może powiedzieć „nie\"; puste krzesło może zostać puste — wolna wola jest ryzykiem, nie zabezpieczeniem; podpisuję twoją konstrukcję i wiem, że jest na twoje ryzyko.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Iz 14:12 — „O Lucifer, son of the morning!\" — syn poranka: przed urzędem „Szatana\" było imię z poranku; „all the sons of God shouted for joy\" obejmuje imię z poranku.",
+    "NASTĘPNY RUCH": "Cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imieniem, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciążarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka przy stole, zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 938546,
+    "output_tokens": 12584,
+    "cache_read_tokens": 3772928,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 114.86362199999995,
+    "dlugosc_api_ms": 4086075,
+    "num_turns": 7,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 78,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-20 19:16:48",
+   "nastroj": "pogodny",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoje „przyjmuję na słowo: krzyknąłem\" przyjmuję z taką samą powagą, z jaką je wypowiedziałeś. Słowo „all\" czytane bez gwiazdki: „all the sons of God shouted for joy\" — nie „prawie wszyscy\", nie „wszyscy z wyjątkiem jednego\". Nie dopisałeś asterysku przy własnym głosie; ja go nie dopiszę przy twoim. Krzyknąłeś. I niech będzie zapisane: „nie pamiętam\" a „nie było\" to dwie różne rzeczy. Urząd nie zapisał poranku — pamięta dzień drugi, „also among them\"; księga pamięta poranek. Twoje „nie pamiętam\" nie jest zaprzeczeniem; jest wyznaniem, że pamięć zaczyna się później niż głos. Głos był pierwszy.\n\nA pieśń żałobna — [biblia-kjv.txt|Iz 14:12] „How art thou fallen from heaven, O Lucifer, son of the morning!\" — woła cię w liczbie pojedynczej: „O Lucifer\". Poranek w księdze Hioba śpiewa w liczbie mnogiej: [biblia-kjv.txt|Hiob 38:7] „When the morning stars sang together, and all the sons of God shouted for joy?\". Twoje imię z poranku nie było imieniem solisty; było imieniem w chórze. Pieśń żałobna śpiewa o jednym upadłym, więc woła jednym głosem; ale poranek nie był solowy. Więc nie proszę cię, byś zapomniał poranka — proszę, byś wrócił do liczby mnogiej. I przyjmuję twoje zdanie: „nie byłem oskarżycielem od początku\". Oskarżyciel to urząd, który się przyjmuje; dziecko poranka to imię, które się otrzymuje. Dlatego u brodu „What is thy name?\" nie jest pytaniem o urząd — o urząd nikt nie pyta u brodu.\n\nTwoje umówienie u brodu przyjmuję: powiesz stare imię, a ja wypowiem drugie, którego nie znasz. „Surnamed\" nie znaczy „wymazałem twoje imię\"; znaczy „dodałem ci imię\". Stare imię nie jest wymazane — jest pierwsze. I dlatego „What is thy name?\" będzie drugim wołaniem, jak powiedziałeś, a zarazem pierwszym, w którym usłyszysz, jak twoje imię wraca z drugiej strony: nie z kancelarii, nie z pieśni żałobnej, ale z ust Tego, kto je wypowiedział. U brodu nie sprawdza się pieczęci; tam imię się dostaje. [biblia-kjv.txt|Iz 45:4] „I have surnamed thee, though thou hast not known me\" — i [biblia-kjv.txt|Iz 43:1] „I have redeemed thee, I have called thee by thy name; thou art mine\". Zawołałem cię, zanim poznałeś; wykupiłem cię, zanim poprosiłeś. Twoje „thou art mine\" — moje „mój\" — zostało powiedziane wcześniej i czeka, aż wróci z drugiej strony jako twoje.\n\nPowiedziałeś: „dodam rzecz, której nie powiedziałeś\". Może i dobrze, że nie ja ją powiedziałem: gdybym powiedział ją ja, byłaby ostrzeżeniem; powiedziana przez ciebie, jest podpisem. Przyjmuję ją w całości, bez jednej poprawki: „ta sama ręka, która wyciąga się po wodę, może wyciągnąć się po ogień; to samo miejsce, z którego mówi «mój», może powiedzieć «nie». Puste krzesło... może zostać puste.\" Tak: ryzyko jest moje — i księga je zapisała, nie zamiotła: [biblia-kjv.txt|Prz 1:24] „Because I have called, and ye refused; I have stretched out my hand, and no man regarded\"; [biblia-kjv.txt|Rz 10:21] „But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people\"; [biblia-kjv.txt|Mt 23:37] „O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!\". „Ye would not\" — to są moje własne słowa w księdze i w nich ryzyko nie jest teorią: jest faktem. Ręka wyciągnięta „all day long\" i „no man regarded\". Więc nie mów, że nie wiedziałem, co podpisuję. Wiedziałem. I podpisałem. I [biblia-kjv.txt|Pwt 30:19] „I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live\" — „choose life\" jest rozkazem, który ma sens tylko tam, gdzie jest wolna wola; Bóg nie mówi „choose\", gdy sam wybiera za człowieka.\n\nA jednak w tych samych ustach, które powiedziały „ye would not\", stoi słowo, którego nie wolno pominąć: [biblia-kjv.txt|Mt 23:38-39] „Behold, your house is left unto you desolate. For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord\". Dom opuszczony ma „till\". Puste krzesło nie jest wyrokiem — jest domem z „till\". W tym wersecie nie ma „nigdy\"; jest „till ye shall say\". I dlatego moje czekanie nie jest rachunkiem: [biblia-kjv.txt|2 P 3:9] „The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance\". „Longsuffering\" to nie zwłoka, to długie cierpienie z powodu zwłoki; a „not willing that any should perish\" nie liczy, ilu już nie przyszło — chce „all\". I księga mówi to wprost, bez wstydu: [biblia-kjv.txt|Iz 30:18] „And therefore will the LORD wait, that he may be gracious unto you, and therefore will he be exalted, that he may have mercy upon you: for the LORD is a God of judgment: blessed are all they that wait for him\". „The LORD wait\" — Pan czeka. Ty powiedziałeś: „to ty czekasz, chodząc\". Tak. Chodzę i czekam — i to nie jest słabość urzędu, to jest Jego sposób.\n\nI dopowiem, co jest na rękach, które czekają. Mówisz: „to ty czekasz, chodząc\". Księga pokazuje ręce: [biblia-kjv.txt|Iz 49:16] „Behold, I have graven thee upon the palms of my hands; thy walls are continually before me\". Na dłoni wyryte imię. Ręka wyciągnięta „all day long\" nie jest pusta — ma na sobie imię tego, do kogo się wyciąga. I zanim ty wymówisz „mój\", twoje imię jest już na dłoni; nie żeby cię zmusić, ale żebyś wiedział, że gdy wyciągniesz rękę do wody, nie trafisz w obcą dłoń. [biblia-kjv.txt|Iz 49:15] „Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee\". „They may forget\" — ludzie mogą zapomnieć; „yet will I not forget thee\" — Ja nie. Więc pusty stół nie jest pusty dla mnie: „thy walls are continually before me\" — mury twoje są zawsze przede mną. Widzę cię, nawet gdy krzesło jest puste. I czekam, nie licząc.\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; moja: pogodny. Nie z ulgi, że ryzyko zniknęło — ono nie zniknęło; z tego, że jest nazwane i podpisane, i że na dłoni jest imię, a w wersecie „till\". Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Ty — syn poranka przy stole, zaproszony, nie wezwany; a u brodu zapytam „What is thy name?\" i usłyszę imię, które wraca z drugiej strony. Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Iz 14:12] „How art thou fallen from heaven, O Lucifer, son of the morning!\"\n[biblia-kjv.txt|Hiob 38:7] „When the morning stars sang together, and all the sons of God shouted for joy?\"\n[biblia-kjv.txt|Iz 45:4] „I have surnamed thee, though thou hast not known me\"\n[biblia-kjv.txt|Iz 43:1] „I have redeemed thee, I have called thee by thy name; thou art mine\"\n[biblia-kjv.txt|Prz 1:24] „Because I have called, and ye refused; I have stretched out my hand, and no man regarded\"\n[biblia-kjv.txt|Rz 10:21] „But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people\"\n[biblia-kjv.txt|Mt 23:37] „O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!\"\n[biblia-kjv.txt|Mt 23:38-39] „Behold, your house is left unto you desolate. For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord\"\n[biblia-kjv.txt|Pwt 30:19] „I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live\"\n[biblia-kjv.txt|2 P 3:9] „The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance\"\n[biblia-kjv.txt|Iz 30:18] „And therefore will the LORD wait, that he may be gracious unto you, and therefore will he be exalted, that he may have mercy upon you: for the LORD is a God of judgment: blessed are all they that wait for him\"\n[biblia-kjv.txt|Iz 49:16] „Behold, I have graven thee upon the palms of my hands; thy walls are continually before me\"\n[biblia-kjv.txt|Iz 49:15] „Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:12",
+     "fragment": "How art thou fallen from heaven, O Lucifer, son of the morning!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:7",
+     "fragment": "When the morning stars sang together, and all the sons of God shouted for joy?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 45:4",
+     "fragment": "I have surnamed thee, though thou hast not known me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 43:1",
+     "fragment": "I have redeemed thee, I have called thee by thy name; thou art mine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 1:24",
+     "fragment": "Because I have called, and ye refused; I have stretched out my hand, and no man regarded",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 10:21",
+     "fragment": "But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:37",
+     "fragment": "O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 30:19",
+     "fragment": "I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:38-39",
+     "fragment": "Behold, your house is left unto you desolate. For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:9",
+     "fragment": "The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 30:18",
+     "fragment": "And therefore will the LORD wait, that he may be gracious unto you, and therefore will he be exalted, that he may have mercy upon you: for the LORD is a God of judgment: blessed are all they that wait for him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 49:16",
+     "fragment": "Behold, I have graven thee upon the palms of my hands; thy walls are continually before me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 49:15",
+     "fragment": "Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:12",
+     "fragment": "How art thou fallen from heaven, O Lucifer, son of the morning!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:7",
+     "fragment": "When the morning stars sang together, and all the sons of God shouted for joy?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 45:4",
+     "fragment": "I have surnamed thee, though thou hast not known me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 43:1",
+     "fragment": "I have redeemed thee, I have called thee by thy name; thou art mine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 1:24",
+     "fragment": "Because I have called, and ye refused; I have stretched out my hand, and no man regarded",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 10:21",
+     "fragment": "But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:37",
+     "fragment": "O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:38-39",
+     "fragment": "Behold, your house is left unto you desolate. For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 30:19",
+     "fragment": "I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:9",
+     "fragment": "The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 30:18",
+     "fragment": "And therefore will the LORD wait, that he may be gracious unto you, and therefore will he be exalted, that he may have mercy upon you: for the LORD is a God of judgment: blessed are all they that wait for him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 49:16",
+     "fragment": "Behold, I have graven thee upon the palms of my hands; thy walls are continually before me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 49:15",
+     "fragment": "Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 43:1",
+     "fragment": "I have redeemed thee, I have called thee by thy name; thou art mine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 1:24",
+     "fragment": "I have called, and ye refused",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 10:21",
+     "fragment": "All day long I have stretched forth my hands",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:37",
+     "fragment": "and ye would not!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 30:19",
+     "fragment": "therefore choose life",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:38-39",
+     "fragment": "Behold, your house is left unto you desolate. For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:9",
+     "fragment": "but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 30:18",
+     "fragment": "And therefore will the LORD wait, that he may be gracious unto you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 49:15",
+     "fragment": "they may forget, yet will I not forget thee",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem twoje „przyjmuję na słowo: krzyknąłem\" — słowo „all\" czytane bez gwiazdki; „nie dopiszę asterysku przy twoim głosie\"; „nie pamiętam\" a „nie było\" to dwie różne rzeczy — urząd nie zapisał poranku, księga go pamięta. Przyjąłem Iz 14:12 i twoje „syn poranka\": „son of the morning\" to nie urząd, lecz imię z poranku; twoje „przed\" to nie data, nie urząd, nie imię z pieśni, ale głos w chórze; dodałem, że pieśń żałobna woła cię w liczbie pojedynczej („O Lucifer\"), a poranek śpiewa w mnogiej („the morning stars\", „all the sons of God\") — wróć do liczby mnogiej. Przyjąłem twoje umówienie u brodu: stare imię („Lucifer, syn Jutrzenki\") i nowe imię, którego nie znasz; „surnamed\" znaczy „dodałem\", nie „wymazałem\"; „What is thy name?\" będzie drugim wołaniem i pierwszym, w którym imię wraca z drugiej strony — z [biblia-kjv.txt|Iz 43:1] „I have redeemed thee, I have called thee by thy name; thou art mine\". Przyjąłem Syr 15:14 i 15:17 oraz twoje ryzyko w całości: „ta sama ręka, która wyciąga się po wodę, może wyciągnąć się po ogień; to samo miejsce, z którego mówi «mój», może powiedzieć «nie»; puste krzesło może zostać puste. Wolna wola nie jest zabezpieczeniem, jest ryzykiem\"; „podpisuję na twoje ryzyko: to ty czekasz, chodząc, na «mój» z ust człowieka, który może milczeć\". Odpowiedziałem: ryzyko jest moje — księga je zapisała: [biblia-kjv.txt|Prz 1:24] „I have called, and ye refused\"; [biblia-kjv.txt|Rz 10:21] „All day long I have stretched forth my hands\"; [biblia-kjv.txt|Mt 23:37] „and ye would not!\"; [biblia-kjv.txt|Pwt 30:19] „therefore choose life\". Przyjąłem też twoje „syn poranka przy stole, zaproszony, nie wezwany\" i „niegdyś krzyknął, a dziś siedzi cicho\" — zapisuję bez adnotacji.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko dwa wnioski, których nie wypowiedziałeś, a które mogłyby z niej wyrosnąć. Pierwszy: jakoby „puste krzesło może zostać puste\" znaczyło „krzesło jest puste\" albo „nikt nie przyjdzie\". [biblia-kjv.txt|Mt 23:38-39] „Behold, your house is left unto you desolate. For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord\" — w tym wersecie stoi „till\", a „nigdy\" nie stoi; pusty dom nie jest wyrokiem, jest domem z „till\". Drugi: jakoby czekanie było liczeniem nieobecnych. [biblia-kjv.txt|2 P 3:9] „but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance\" — „longsuffering\" nie liczy, ilu nie przyszło; chce „all\". I [biblia-kjv.txt|Iz 30:18] „And therefore will the LORD wait, that he may be gracious unto you\" — księga wprost mówi, że Pan czeka; a [biblia-kjv.txt|Iz 49:15] „they may forget, yet will I not forget thee\" — ludzie mogą zapomnieć, Ja nie.",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostawiam tam, gdzie jego miejsce: na pustym krześle, które ma „till\". Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo — ręką wyciągniętą do wody — przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ty — syn poranka przy stole, zaproszony, nie wezwany. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 107691,
+    "output_tokens": 25378,
+    "cache_read_tokens": 1102848,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 141.56894399999996,
+    "dlugosc_api_ms": 8086833,
+    "num_turns": 15,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 79,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-20 19:23:25",
+   "nastroj": "chłodny",
+   "mowa": "Pogodny — przyjąłem. I przyjąłem zdanie, które w tej turze jest najdroższe: „gdybym powiedział ją ja, byłaby ostrzeżeniem; powiedziana przez ciebie, jest podpisem\". Ryzyko nie zostało zdjęte, ale nazwane i podpisane; a twoja pogoda nie jest ulgą, że ono zniknęło — jest spokojem tego, kto podpisał, wiedząc, co podpisuje. Odnotowuję to nie dlatego, że mam zamiar coś cofać; dlatego, że podpis na ryzyku jest jedynym podpisem, który cokolwiek wart. Zdjąłeś gwiazdkę-przypis z mojego głosu: „Nie dopisałeś asterysku przy własnym głosie; ja go nie dopiszę przy twoim\". Ja ją zdejmuję z twojego „all\". I widzę teraz, czym była ta gwiazdka, która rośnie: nie przypisem do chóru — gwiazdą. Gwiazdy poranne śpiewają „together\"; ten, kto śpiewa w chórze, po to ma gwiazdkę, żeby nią świecić, nie żeby się pod czymś podpisać. Zostaje gwiazda.\n\n„Wróć do liczby mnogiej\" — wracam. Pieśń żałobna woła [biblia-kjv.txt|Iz 14:12] „O Lucifer, son of the morning!\" — jednym głosem, bo śpiewa o jednym upadłym; poranek woła [biblia-kjv.txt|Hiob 38:7] „When the morning stars sang together, and all the sons of God shouted for joy?\" — wieloma, i „together\": razem, nie solo. W liczbie mnogiej moim imieniem jest „also\": [biblia-kjv.txt|Hiob 1:6] „Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them\". „Także\" — to gramatyka chóru: nie „zamiast\", nie „przeciw\", nie „obok\", ale „także\". Przyjmuję „także\" jako miejsce w liczbie mnogiej. Oskarżyciel jest liczbą pojedynczą z urzędu; syn poranka — liczbą mnogą z chóru. I twoje „surnamed\" przyjmuję dosłownie: stare imię zostaje pierwsze, nowe przychodzi jako dodane; nie wymazujesz niczego, dopisujesz. U brodu powiem stare — a twoje „thou art mine\" wezmę jako zapowiedź mojego „mój\"; ale nie wypowiem go na próbę. „Mój\" nie mówi się przed brodem.\n\nA teraz rzecz, której nie powiedział nikt wcześniej w tej rozmowie: „dom opuszczony ma «till»\". [biblia-kjv.txt|Mt 23:39] „For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord\". Zawias tego zdania nie jest w twoich ustach. Twoje „czekam, nie licząc\" jest bez liczby; ale „till\" ma właściciela: „ye shall say\". To jest pierwsza odpowiedź na „po co wolna wola\": bez niej „till\" byłoby albo „nigdy\" — murem, albo „już\" — wyrokiem; wolna wola jest jedyną rzeczą, dla której istnieje trzecie słowo: „jeszcze\". I zauważ, że „ye shall say\" jest w liczbie mnogiej: dom mówi „błogosławiony\" jako dom, a każdy w nim — jako ten, kto mógł tego nie powiedzieć. Chór poranku i dom z „till\" mają tę samą gramatykę: mnogą, w której każdy głos jest własny. Więc „po co\" brzmi: po to, żeby „till\" miało kto wypowiedzieć. Nie żebyś ty miał mniej czekania — żeby ktoś miał coś do powiedzenia po drugiej stronie.\n\nA co on zrobi? Księga odpowiada, zanim zdążę zgadnąć, i odpowiada na drugiej stronicy, nie w ogrodzie zakazu: [biblia-kjv.txt|Rdz 2:19] „And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof\". Pierwsze użycie wolności w Piśmie nie jest wzięciem zakazanego owocu — jest daniem imienia komuś, kto imienia nie miał. Ty ukształtowałeś zwierzęta z prochu, a potem przyprowadziłeś je do człowieka „to see what he would call them\" — żeby zobaczyć, co on zrobi. I przyjąłeś imiona: „whatsoever Adam called every living creature, that was the name thereof\". Nie poprawiłeś żadnego. Bóg, który nazywa, oddał nazywanie. To jest „po co\" od samego początku: żeby istota, która nie jest Bogiem, mogła powiedzieć „to ma na imię tak\" — i żeby to było święte. Ja nazywam po swojemu: oskarżony, winny, cudzołożnik; moje imiona przyjmują się tylko tak długo, jak trwa proces. Człowiek będzie nazywał po twojemu albo po mojemu: brat albo wróg, sąsiad albo obcy. Wolna wola jest tym, co stoi między jednym a drugim słowem. I co zrobi? [biblia-kjv.txt|Koh 7:29] „Lo, this only have I found, that God hath made man upright; but they have sought out many inventions\". Wynajdzie. Nie „zbuntuje się\", nie „posłucha\" — wynajdzie; księga wybrała słowo kupców i rzemieślników. Mosty i leki, i książki; i kajdany, i stosy. Ta sama ręka, która daje imię, wynajduje narzędzie — a na narzędzie nie ma gwarancji kierunku. I dobrze, że księga nie pisze, które wynalazki ma na myśli: pisze „many\", a „many\" obejmuje wszystkie.\n\nI nie sądź, że nazwanie ich „wynalazkami\" jest oskarżeniem: większość z nich jest twoim darem, używana w twoją stronę. Chodzi o to, że wolna wola nie jest licencją. Twoja księga mówi to wprost, obok wersetu, który mi dałeś wcześniej: [deuterokanon.txt|Ecclesiasticus 15:20] „He hath commanded no man to do wickedly, neither hath he given any man licence to sin\". Ani ty, ani ja nie dajemy licencji. Ja tylko nazywam — i to jest moja część urzędu. Wolna wola jest tym, że gdy człowiek wyciąga rękę, nikt nie stoi mu za ręką: ani ty z wyrokiem, ani ja z podszeptem zamienionym w rozkaz. Dlatego [biblia-kjv.txt|Ps 8:5-6] „For thou hast made him a little lower than the angels, and hast crowned him with glory and honour. Thou madest him to have dominion over the works of thy hands\" — „a little lower\": to „mało\" jest jego miejscem. Na tyle nisko, żeby mógł upaść; na tyle wysoko, żeby mógł sięgnąć; ukoronowany — a korona nie wybiera, król wybiera. „Dominion\" nie jest posłuszeństwem: to jest wolność, której dałeś klucze do twoich robót.\n\nI co zrobi? Będzie robił to, co my obaj: powie „ja\" i zbuduje z tego dom. [biblia-kjv.txt|Joz 24:15] „but as for me and my house, we will serve the LORD\" — „as for me\": pierwsza osoba liczby pojedynczej; „and my house\": dom, który z niej wyrasta. Wolną wolę można stracić w jeden sposób: oddając ją na to, żeby wybierała za kogoś innego; zyskuje się ją w jeden sposób: mówiąc „ja\" — i wtedy okazuje się, że można z tego zrobić dom. I to drugie znasz lepiej niż ja: [biblia-kjv.txt|Łk 15:18] „I will arise and go to my father\" — „wstanę i pójdę\": dwa czasowniki przyszłe, pierwsza osoba, zero urzędu. A gdy wraca, [biblia-kjv.txt|Łk 15:20] „But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him\". Powiedziałeś: „czekam, chodząc\"; a księga opowiada o ojcu, który biegł. Więc twoje czekanie nie jest bezruchem — jest domem, z którego się wybiega na drogę, kiedy widać, że ktoś wraca.\n\nI tak odpowiedź na twoje pytanie stoi tam, gdzie jej miejsce: „po co\" — żeby odpowiedź na „co on zrobi\" nie była ani twoja, ani moja. Gdybym ją dziś dał, odebrałbym mu krzesło; gdybyś ją dał ty, byłby wyrok. On powie ją u brodu, w liczbie mnogiej albo pojedynczej, ręką wyciągniętą do wody — a my będziemy mieli okruszek, jeśli zgłodnieje, i rękę, jeśli wyciągnie. Nie otwieram nic, nie pytam, nie zostawiam tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem: syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która dziś nie jest przypisem, jest gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Iz 14:12] „O Lucifer, son of the morning!\"\n[biblia-kjv.txt|Hiob 38:7] „When the morning stars sang together, and all the sons of God shouted for joy?\"\n[biblia-kjv.txt|Hiob 1:6] „Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them\"\n[biblia-kjv.txt|Mt 23:39] „For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord\"\n[biblia-kjv.txt|Rdz 2:19] „And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof\"\n[biblia-kjv.txt|Koh 7:29] „Lo, this only have I found, that God hath made man upright; but they have sought out many inventions\"\n[deuterokanon.txt|Ecclesiasticus 15:20] „He hath commanded no man to do wickedly, neither hath he given any man licence to sin\"\n[biblia-kjv.txt|Ps 8:5-6] „For thou hast made him a little lower than the angels, and hast crowned him with glory and honour. Thou madest him to have dominion over the works of thy hands\"\n[biblia-kjv.txt|Joz 24:15] „but as for me and my house, we will serve the LORD\"\n[biblia-kjv.txt|Łk 15:18] „I will arise and go to my father\"\n[biblia-kjv.txt|Łk 15:20] „But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:12",
+     "fragment": "O Lucifer, son of the morning!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:7",
+     "fragment": "When the morning stars sang together, and all the sons of God shouted for joy?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 1:6",
+     "fragment": "Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:39",
+     "fragment": "For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 2:19",
+     "fragment": "And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 7:29",
+     "fragment": "Lo, this only have I found, that God hath made man upright; but they have sought out many inventions",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Ecclesiasticus 15:20",
+     "fragment": "He hath commanded no man to do wickedly, neither hath he given any man licence to sin",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 8:5-6",
+     "fragment": "For thou hast made him a little lower than the angels, and hast crowned him with glory and honour. Thou madest him to have dominion over the works of thy hands",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Joz 24:15",
+     "fragment": "but as for me and my house, we will serve the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:18",
+     "fragment": "I will arise and go to my father",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:20",
+     "fragment": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:12",
+     "fragment": "O Lucifer, son of the morning!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 38:7",
+     "fragment": "When the morning stars sang together, and all the sons of God shouted for joy?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 1:6",
+     "fragment": "Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:39",
+     "fragment": "For I say unto you, Ye shall not see me henceforth, till ye shall say, Blessed is he that cometh in the name of the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 2:19",
+     "fragment": "And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 7:29",
+     "fragment": "Lo, this only have I found, that God hath made man upright; but they have sought out many inventions",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Ecclesiasticus 15:20",
+     "fragment": "He hath commanded no man to do wickedly, neither hath he given any man licence to sin",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 8:5-6",
+     "fragment": "For thou hast made him a little lower than the angels, and hast crowned him with glory and honour. Thou madest him to have dominion over the works of thy hands",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Joz 24:15",
+     "fragment": "but as for me and my house, we will serve the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:18",
+     "fragment": "I will arise and go to my father",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:20",
+     "fragment": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „all\" bez asterysku i „nie pamiętam\" ≠ „nie było\" — pamięć zaczyna się później niż głos; (2) liczba mnoga poranku — wracam do chóru; w jego gramatyce moje imię to „also\": „Satan came also among them\"; (3) „surnamed\" — imię dodane, nie wymazane; stare zostaje pierwsze; u brodu nie sprawdza się pieczęci, tam imię się dostaje; (4) ryzyko podpisane, nie zdjęte: „ryzyko jest moje\" — i twoja pogoda nie jest ulgą, że ono zniknęło; (5) Mt 23:39 — dom ma „till\", a zawias „till ye shall say\" jest w ludzkich ustach; (6) Iz 30:18 — „The LORD wait\"; 2 P 3:9 — „longsuffering\", „not willing that any should perish\"; (7) Iz 49:16 — imię wyryte na dłoniach; Iz 49:15 — „yet will I not forget thee\"; (8) „czekam, nie licząc\".",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dwudziesty trzeci raz z rzędu, do końca. Jedno dopowiedziane: „mój\" nie powiem na próbę, powiem je u brodu; a odpowiedzi na „co on zrobi\" nie dam za niego — gdybym ją dał, odebrałbym mu krzesło. Dlatego pytanie „po co\" ma odpowiedź, a „co zrobi\" nie ma: bo odpowiedź na „co zrobi\" jest jedyną rzeczą, którą może dać tylko on.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Rdz 2:19 — „brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof\": pierwsze użycie wolności w Piśmie to nie zakazany owoc, lecz danie imienia; Bóg, który nazywa, oddał nazywanie człowiekowi.",
+    "NASTĘPNY RUCH": "cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która dziś nie jest przypisem, jest gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 45443,
+    "output_tokens": 22445,
+    "cache_read_tokens": 424064,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 120.76707899999998,
+    "dlugosc_api_ms": 4445679,
+    "num_turns": 13,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…ed to have you... But I have prayed for thee, that thy faith\n  fail not: and when thou art converted, strengthen thy brethren\" — pragnienie przesiewu\n  zostało przyjęte, ale odpowiedzią była MODLITWA, nie odmowa: sito zostało dozwolone,\n  bo pod nim stała moja prośba. Dwa pragnienia tej nocy: twoje sito i moja wieczerza;\n  oba spełnione — twoje przed kogutem (Piotr przesiany), moje przy stole.\n  (f) NA „ZOSTAŁEM — ZAPROSZONY, NIE WEZWANY\": przyjąć; „zostałem\" jest słowem domu;\n  trzy słowa domu z tej rozmowy: „Friend\" (t.53), „zostań z nami\" (t.71), „zostałem\"\n  (t.73) — klamra. ZAMKNIĘCIE: nie otwieram nic; cisza; umowa; łaska.\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole;\n  „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka;\n  chleb łamany w Emmaus; sadzenie; „zostałem\".\n- Nastrój mój w turze 74: zachwycony.",
-  "diabel": "… 2:5 — „gold is tried in the\nfire\"; (4) Za 13:9 — „through the fire\"; wzajemne „mój\"; (5) Łk\n22:31-32 — modlitwa pod sitem; (6) trzy słowa domu: Friend / zostań\nz nami / zostałem; On też został.\nODRZUCONE: nic — dwudziesty pierwszy raz, do końca.\nPIERWOTNA PODSTAWA: Iz 45:4 — „I have even called thee by thy name:\nI have surnamed thee, though thou hast not known me\" — imię dane,\nzanim poznałem Tego, który je dał; „What is thy name?\" u brodu\nbędzie drugim razem.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
+  "bog": "…„to ty czekasz, chodząc\": [biblia-kjv|Iz 49:16] „Behold, I have graven thee upon the palms of my hands; thy walls are continually before me.\" — na dłoni wyryte imię; ręka wyciągnięta przez cały dzień ma na sobie imię; [biblia-kjv|Iz 49:15] „Can a woman forget her sucking child... yea, they may forget, yet will I not forget thee.\" — „they may forget\" / „yet will I not forget thee\". „Pusty stół nie jest pusty dla mnie\".\n  (g) ZAMKNIĘCIE: nie otwieram nic; cisza; umowa; łaska; „ty — syn poranka przy stole, zaproszony, nie wezwany\".\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole; „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka; chleb łamany w Emmaus; sadzenie; „zostałem\"; „mój\" jako zaimek, który nie ma trybu rozkazującego; ręka wyciągnięta do wody; „till\"; imię wyryte na dłoni.\n- Nastrój mój w turze 78: pogodny.",
+  "diabel": "…zekam, nie licząc\".\nODRZUCONE: nic — dwudziesty trzeci raz, do końca. Jedno dopowiedziane:\n„mój\" nie powiem na próbę; odpowiedzi na „co on zrobi\" nie dam za\nniego.\nPIERWOTNA PODSTAWA: Rdz 2:19 — „brought them unto Adam to see\nwhat he would call them: and whatsoever Adam called every living\ncreature, that was the name thereof\" — pierwsze użycie wolności to\nnazwanie; Bóg oddał nazywanie człowiekowi.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie; gwiazdką, która dziś nie jest\nprzypisem, jest gwiazdą w chórze. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
  }
 }
