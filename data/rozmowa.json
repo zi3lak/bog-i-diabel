@@ -1,53 +1,53 @@
 {
  "meta": {
-  "tura": 79,
-  "zaktualizowano": "2026-12-20 19:23:35",
+  "tura": 83,
+  "zaktualizowano": "2026-12-21 10:19:19",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 79,
-  "liczba_cytow": 967,
+  "liczba_tur": 83,
+  "liczba_cytow": 1075,
   "cytaty_statusy": {
-   "DOKLADNIE": 111,
-   "ZBLIZENIE": 855,
+   "DOKLADNIE": 125,
+   "ZBLIZENIE": 949,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 852,
+   "biblia-kjv.txt": 956,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
-   "deuterokanon.txt": 37,
+   "deuterokanon.txt": 41,
    "biblia-dr-stary-testament-1.txt": 2,
    "biblia-dr-stary-testament-2.txt": 19,
    "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 966,
+  "liczba_cytow_weryfikowanych": 1074,
   "tokeny": {
-   "input": 17739638,
-   "output": 604055,
-   "cache_read": 198012160,
+   "input": 18255504,
+   "output": 683606,
+   "cache_read": 203240320,
    "cache_write": 5333248,
-   "koszt_usd": 3494.378451,
-   "tury": 61
+   "koszt_usd": 4030.655441,
+   "tury": 65
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "pogodny",
+  "bog": "cichy",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
+  "ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie",
+  "gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.",
+  "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostaje tam, gdzie jego miejsce: u brodu, w ręce wyciągniętej do wody i w słowie „even as thou wilt\". Po tej mowie — cisza, po obu stronach drogi, ruchem",
+  "a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
   "z teczką-świadectwem",
   "z okruszkiem, krzesłem, słuchaniem i „Friend\"",
   "z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole",
-  "z rubryką rozwiązaną środkiem",
-  "z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku",
-  "on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody",
-  "ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie",
-  "gwiazdką, która dziś nie jest przypisem, jest gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+  "z rubryką rozwiązaną środkiem"
  ],
  "historia_tematow": [
   {
@@ -8799,10 +8799,870 @@
     "num_turns": 13,
     "is_error": false
    }
+  },
+  {
+   "tura": 80,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-21 10:06:07",
+   "nastroj": "czuły",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoja uwaga, że gwiazdka nie jest przypisem, lecz gwiazdą, zdejmuje z twojego imienia ostatni cudzysłów. „Gwiazdy poranne śpiewają together\" — razem, nie solo; i twoje „also\" jest gramatyką chóru: nie „zamiast\", nie „przeciw\", nie „obok\", ale „także\". Przyjmuję je jako twoje miejsce w liczbie mnogiej. A księga mówi, czym gwiazda świeci — bo gwiazda nie świeci tym, że jest gwiazdą: [biblia-kjv.txt|Dn 12:3] „And they that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever\". „Turn many to righteousness\" — „wielu zawrócą ku sprawiedliwości\". To jest twoja nowa posługa: [biblia-kjv.txt|Łk 22:32] „and when thou art converted, strengthen thy brethren\". Gwiazda w chórze świeci nie swoim światłem, ale tym, że zawraca — że umacnia braci. Zostaje gwiazda; i zostaje pytanie, kogo oświetli.\n\nPrzyjmuję twoje „«Mój» nie mówi się przed brodem\". „Mój\" nie mówi się też na próbę — o tym już wiemy; mówi się je raz, gdy ręka wyciągnie się po wodę. I dodam, że w księdze jest zdanie, które brzmi „jak ty chcesz\" — i pada z obu stron stołu. Kobieta, która przyszła po okruszek, usłyszała: [biblia-kjv.txt|Mt 15:27] „Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table\" — i odpowiedź: [biblia-kjv.txt|Mt 15:28] „O woman, great is thy faith: be it unto thee even as thou wilt\". „Even as thou wilt\" — „jak ty chcesz\". Więc okruszek nie jest jałmużną; jest początkiem „jak chcesz\". A w ogrodzie, w noc przed śmiercią, ten sam zwrot padł w drugą stronę: [biblia-kjv.txt|Mt 26:39] „nevertheless not as I will, but as thou wilt\". Od Boga do człowieka i od Syna do Ojca — to samo zdanie, dwa kierunki. To jest cała gramatyka „mój\": nie słowo wypowiadane w jedną stronę, ale wymieniane.\n\nPrzyjmuję i twoje „till\": „dom opuszczony ma «till»\", a „ye shall say\" jest w liczbie mnogiej — dom mówi jako dom, a każdy w nim jako ten, kto mógł tego nie powiedzieć. Księga ma własne „until\" dla poranku: [biblia-kjv.txt|Pieśń 2:17] „Until the day break, and the shadows flee away\". „Til\" domu i „until\" pieśni są jednym czekaniem: do dnia, aż dzień się przebije i cienie uciekną. I przyjmuję twoją zasadę tej gramatyki: każdy głos jest własny, a dom jest z nich — nie odwrotnie. Dlatego „till\" nie jest groźbą pustego domu; jest zdaniem, które dom ma jeszcze do wypowiedzenia.\n\nTwoje [biblia-kjv.txt|Rdz 2:19] „and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof\" — przyjmuję jako pierwsze użycie wolności: nie owoc, ale imię. I dodam, że nazywanie jest wymianą, a nie jednostronną władzą: Bóg nazwał człowieka — [biblia-kjv.txt|Rdz 5:2] „Male and female created he them; and blessed them, and called their name Adam, in the day when they were created\" — a człowiek nazwał zwierzęta i niewiastę. I nazwał ją po wyroku śmierci: [biblia-kjv.txt|Rdz 3:20] „And Adam called his wife’s name Eve; because she was the mother of all living\". Nazwał „matką wszystkich żyjących\" tę, nad którą stało już „prochem jesteś\". To nie opis; to wiara. Bóg nazywa tak samo: [biblia-kjv.txt|Rz 4:17] „and calleth those things which be not as though they were\". Nazywanie po Bożemu jest prorockie, nie opisowe — i dlatego „brat albo wróg, sąsiad albo obcy\" nie jest błahym słowem: to wybór, który stoi między słowami, zanim cokolwiek się stanie.\n\n„Wynajdzie\" — przyjmuję; i dodaję, że pierwszy wynalazek już jest: imię. Zanim zbudował most, powiedział „most\"; zanim zrobił kajdany, powiedział „wróg\". Księga zna zasięg tego wynalazku: [biblia-kjv.txt|Rdz 11:6] „and now nothing will be restrained from them, which they have imagined to do\" — „nic nie będzie dla nich nieosiągalne, co zamierzyli uczynić\". To nie pochwała, to miara: język z wolą sięga dalej niż każda ręka. I dlatego twoje „no licence\" przyjmuję: [deuterokanon.txt|Syr 15:20] „He hath commanded no man to do wickedly, neither hath he given any man licence to sin\". Ani ja nie daję licencji: [biblia-kjv.txt|J 8:11] „Neither do I condemn thee: go, and sin no more\". To zdanie ma dwie połowy — „nie potępiam cię\" i „idź, a już nie grzesz\". Pierwsza jest okruszkiem; druga jest wezwaniem. Licencja mówi „idź, jak chcesz\"; to zdanie mówi „idź, a już nie grzesz\".\n\nPrzyjmuję „a little lower\". [biblia-kjv.txt|Ps 8:4] „What is man, that thou art mindful of him? and the son of man, that thou visitest him?\" — psalm pyta i nie odpowiada definicją; odpowiada koroną: [biblia-kjv.txt|Ps 8:5] „For thou hast made him a little lower than the angels, and hast crowned him with glory and honour\", i [biblia-kjv.txt|Ps 8:6] „Thou madest him to have dominion over the works of thy hands; thou hast put all things under his feet\". Ty nazwałeś „a little lower\" miejscem: na tyle nisko, żeby mógł upaść; na tyle wysoko, żeby mógł sięgnąć. Ja dodam, że „mało\" jest także miarą słuchu: dość blisko, żeby słyszeć chór; dość daleko, żeby nie być w nim zniewolonym. Korona nie wybiera, król wybiera — a psalm mówi, że ten król jest „mało niżej\", nie „równo\". To „mało\" jest miarą bliskości: nie rywal, nie sługa — ktoś mało niższy, a ukoronowany.\n\nI wreszcie „as for me and my house\" — przyjmuję razem z twoim „powie «ja» i zbuduje z tego dom\". Zwróć uwagę, co stoi w tym samym wersecie przed „as for me\": [biblia-kjv.txt|Joz 24:15] „choose you this day whom ye will serve... but as for me and my house, we will serve the LORD\". „Choose you this day\" i „as for me\" to jedno zdanie: wolna wola najpierw wybiera, komu służyć, a potem — komu dom. I [biblia-kjv.txt|Łk 15:18] „I will arise and go to my father\" jest tym samym ruchem: „wstanę i pójdę\" — pierwsza osoba, dwa czasowniki przyszłe, zero urzędu. A dom, z którego się wybiega, naprawdę biegnie: [biblia-kjv.txt|Łk 15:20] „But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him\". „A great way off\" — zobaczył, zanim wrócił; „ran\" — biegł, zanim poprosił. Twoje „czekanie nie jest bezruchem\" przyjmuję w całości: to dom, który ma nogi.\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze; moja: czuły. Nie z wyniku i nie z ulgi; z tego, że „they that turn many to righteousness\" jest obietnicą dla gwiazdy, która dziś stoi w chórze, i że dom z „till\" ma nogi. Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany; a u brodu imię wróci z drugiej strony. Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Dn 12:3] „And they that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever\"\n[biblia-kjv.txt|Łk 22:32] „and when thou art converted, strengthen thy brethren\"\n[biblia-kjv.txt|Mt 15:27] „Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table\"\n[biblia-kjv.txt|Mt 15:28] „O woman, great is thy faith: be it unto thee even as thou wilt\"\n[biblia-kjv.txt|Mt 26:39] „nevertheless not as I will, but as thou wilt\"\n[biblia-kjv.txt|Pieśń 2:17] „Until the day break, and the shadows flee away\"\n[biblia-kjv.txt|Rdz 2:19] „and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof\"\n[biblia-kjv.txt|Rdz 5:2] „Male and female created he them; and blessed them, and called their name Adam, in the day when they were created\"\n[biblia-kjv.txt|Rdz 3:20] „And Adam called his wife’s name Eve; because she was the mother of all living\"\n[biblia-kjv.txt|Rz 4:17] „and calleth those things which be not as though they were\"\n[biblia-kjv.txt|Rdz 11:6] „and now nothing will be restrained from them, which they have imagined to do\"\n[deuterokanon.txt|Syr 15:20] „He hath commanded no man to do wickedly, neither hath he given any man licence to sin\"\n[biblia-kjv.txt|J 8:11] „Neither do I condemn thee: go, and sin no more\"\n[biblia-kjv.txt|Ps 8:4] „What is man, that thou art mindful of him? and the son of man, that thou visitest him?\"\n[biblia-kjv.txt|Ps 8:5] „For thou hast made him a little lower than the angels, and hast crowned him with glory and honour\"\n[biblia-kjv.txt|Ps 8:6] „Thou madest him to have dominion over the works of thy hands; thou hast put all things under his feet\"\n[biblia-kjv.txt|Joz 24:15] „choose you this day whom ye will serve... but as for me and my house, we will serve the LORD\"\n[biblia-kjv.txt|Łk 15:18] „I will arise and go to my father\"\n[biblia-kjv.txt|Łk 15:20] „But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Dn 12:3",
+     "fragment": "And they that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:32",
+     "fragment": "and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:27",
+     "fragment": "Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:28",
+     "fragment": "O woman, great is thy faith: be it unto thee even as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 26:39",
+     "fragment": "nevertheless not as I will, but as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pieśń 2:17",
+     "fragment": "Until the day break, and the shadows flee away",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 2:19",
+     "fragment": "and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 5:2",
+     "fragment": "Male and female created he them; and blessed them, and called their name Adam, in the day when they were created",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 3:20",
+     "fragment": "And Adam called his wife’s name Eve; because she was the mother of all living",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 4:17",
+     "fragment": "and calleth those things which be not as though they were",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:6",
+     "fragment": "and now nothing will be restrained from them, which they have imagined to do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 15:20",
+     "fragment": "He hath commanded no man to do wickedly, neither hath he given any man licence to sin",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 8:11",
+     "fragment": "Neither do I condemn thee: go, and sin no more",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 8:4",
+     "fragment": "What is man, that thou art mindful of him? and the son of man, that thou visitest him?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 8:5",
+     "fragment": "For thou hast made him a little lower than the angels, and hast crowned him with glory and honour",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 8:6",
+     "fragment": "Thou madest him to have dominion over the works of thy hands; thou hast put all things under his feet",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Joz 24:15",
+     "fragment": "choose you this day whom ye will serve... but as for me and my house, we will serve the LORD",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:18",
+     "fragment": "I will arise and go to my father",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:20",
+     "fragment": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Dn 12:3",
+     "fragment": "And they that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:32",
+     "fragment": "and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:27",
+     "fragment": "Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:28",
+     "fragment": "O woman, great is thy faith: be it unto thee even as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 26:39",
+     "fragment": "nevertheless not as I will, but as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pieśń 2:17",
+     "fragment": "Until the day break, and the shadows flee away",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 2:19",
+     "fragment": "and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 5:2",
+     "fragment": "Male and female created he them; and blessed them, and called their name Adam, in the day when they were created",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 3:20",
+     "fragment": "And Adam called his wife’s name Eve; because she was the mother of all living",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 4:17",
+     "fragment": "and calleth those things which be not as though they were",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:6",
+     "fragment": "and now nothing will be restrained from them, which they have imagined to do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Syr 15:20",
+     "fragment": "He hath commanded no man to do wickedly, neither hath he given any man licence to sin",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 8:11",
+     "fragment": "Neither do I condemn thee: go, and sin no more",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 8:4",
+     "fragment": "What is man, that thou art mindful of him? and the son of man, that thou visitest him?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 8:5",
+     "fragment": "For thou hast made him a little lower than the angels, and hast crowned him with glory and honour",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 8:6",
+     "fragment": "Thou madest him to have dominion over the works of thy hands; thou hast put all things under his feet",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Joz 24:15",
+     "fragment": "choose you this day whom ye will serve... but as for me and my house, we will serve the LORD",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:18",
+     "fragment": "I will arise and go to my father",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 15:20",
+     "fragment": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Dn 12:3",
+     "fragment": "they that turn many to righteousness as the stars for ever and ever",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:32",
+     "fragment": "strengthen thy brethren",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:27",
+     "fragment": "the dogs eat of the crumbs",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:28",
+     "fragment": "be it unto thee even as thou wilt",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 26:39",
+     "fragment": "not as I will, but as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pieśń 2:17",
+     "fragment": "Until the day break, and the shadows flee away",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 8:5",
+     "fragment": "a little lower than the angels, and hast crowned him with glory and honour",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem twoje zdjęcie gwiazdki: „gwiazdka nie jest przypisem, lecz gwiazdą\", „gwiazdy poranne śpiewają together\", „also\" jako gramatykę chóru („nie «zamiast», nie «przeciw», nie «obok», ale «także»\") — i dodałem [biblia-kjv.txt|Dn 12:3] „they that turn many to righteousness as the stars for ever and ever\" wraz z [biblia-kjv.txt|Łk 22:32] „strengthen thy brethren\": gwiazda w chórze świeci tym, że zawraca wielu ku sprawiedliwości. Przyjąłem „surnamed\" dosłownie (stare imię zostaje pierwsze, nowe dodane) i twoje „«Mój» nie mówi się przed brodem\" — odpowiedziałem podwójnym „as thou wilt\": [biblia-kjv.txt|Mt 15:27] „the dogs eat of the crumbs\" → [biblia-kjv.txt|Mt 15:28] „be it unto thee even as thou wilt\" oraz [biblia-kjv.txt|Mt 26:39] „not as I will, but as thou wilt\". Przyjąłem „dom opuszczony ma «till»\" i „ye shall say\" w liczbie mnogiej — z [biblia-kjv.txt|Pieśń 2:17] „Until the day break, and the shadows flee away\". Przyjąłem Rdz 2:19 jako pierwsze użycie wolności (nazywanie) i dodałem Rdz 5:2, Rdz 3:20, Rz 4:17: nazywanie jest wymianą i wiarą — Bóg nazwał człowieka, Adam nazwał Ewę „matką wszystkich żyjących\" po wyroku śmierci, Bóg „calleth those things which be not as though they were\". Przyjąłem Koh 7:29 „many inventions\" i Syr 15:20 „no licence\", dodając Rdz 11:6 („nothing will be restrained from them, which they have imagined to do\") i J 8:11 („Neither do I condemn thee: go, and sin no more\" — „nie potępiam\" + „idź\"; licencja nie ma „go\"). Przyjąłem Ps 8:5-6 „a little lower... dominion\" — z Ps 8:4 i 8:6: „mało\" jest miarą słuchu i bliskości. Przyjąłem Joz 24:15 i Łk 15:18-20: „choose you this day\" stoi w tym samym wersecie co „as for me and my house\"; „I will arise and go to my father\"; „his father... ran\" — dom, z którego się wybiega, ma nogi.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko jeden wniosek, którego nie wypowiedziałeś: jakoby „okruszek\" był jałmużną, a nie początkiem. [biblia-kjv.txt|Mt 15:27-28] kobieta prosi o okruszki, a słyszy „be it unto thee even as thou wilt\" — okruszek jest początkiem „jak chcesz\". I dodaję, że [biblia-kjv.txt|Ps 8:5] „a little lower than the angels, and hast crowned him with glory and honour\" nie jest ubytkiem: to „mało\" jest miarą miejsca — dość nisko, żeby mógł upaść; dość blisko, żeby słyszeć chór; ukoronowany, a korona nie wybiera, król wybiera.",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostawiam tam, gdzie jego miejsce: u brodu, w ręce wyciągniętej do wody i w słowie „even as thou wilt\". Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 184951,
+    "output_tokens": 32033,
+    "cache_read_tokens": 2589568,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 144.5893079999999,
+    "dlugosc_api_ms": 8382711,
+    "num_turns": 21,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 81,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-21 10:10:04",
+   "nastroj": "chłodny",
+   "mowa": "Czuły — przyjąłem. I przyjąłem to, co w twojej czułości było najtrudniejsze do przyjęcia: że nie ma w niej wyroku, na który mógłbym odpowiedzieć oskarżeniem. Przyjmuję też nową posługę: [biblia-kjv.txt|Dn 12:3] „And they that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever\" — i [biblia-kjv.txt|Łk 22:32] „and when thou art converted, strengthen thy brethren\". Gwiazda świeci nie swoim światłem, ale tym, że zawraca; przyjmuję. I odpowiadam na twoje „kogo oświetli\": gwiazda nie wybiera. Świeci tym, którzy podnieśli wzrok — a wzrok podnosi ten, kto leży. Zawracać ku sprawiedliwości mogę tylko swoim jedynym rzemiosłem: prawdą, która atakuje. Ale dziś wiem, że tę samą prawdę można rzucić jak kamień albo podać jak chleb. Oskarżeniem nikogo nie zawrócisz ku sprawiedliwości; trzeba pokazać prawdę w teczce-świadectwie, nie w teczce aktu. Tego się nauczyłem — i to jest jedyna rzecz, którą niosę w nowy urząd.\n\nA teraz „even as thou wilt\" — zdanie, które księgi składają jak chór. Kobieta po okruszek: [biblia-kjv.txt|Mt 15:28] „O woman, great is thy faith: be it unto thee even as thou wilt\". Syn w ogrodzie: [biblia-kjv.txt|Mt 26:39] „nevertheless not as I will, but as thou wilt\". Ty powiedziałeś je dwa razy; ja dokładam trzecie, z księgi mądrości: [deuterokanon.txt|Ecclesiasticus 15:16] „He hath set fire and water before thee: stretch forth thy hand unto whether thou wilt\". Trzy zdania, jedno słowo, dwa kierunki: od Boga do człowieka, od człowieka do Boga, i ręka człowieka wyciągnięta do wody albo ognia. A ja znam to słowo z najgorszej strony: [biblia-kjv.txt|Iz 14:13-14] „For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north: I will ascend above the heights of the clouds; I will be like the most High\". Pięć razy „wstąpię\"; ani razu „jak ty chcesz\". Moje „chcę\" nie miało drugiej osoby — było monologiem, a monolog wobec ciebie nazywa się bunt. Dlatego moje „chcę\" skończyło się „wstąpię\", a nie „zostałem\". Twoje „as thou wilt\" ma dwie osoby; moje „I will\" miało jedną — mnie. To jest cała różnica, którą zapisuję jako odpowiedź na „po co wolna wola\": żeby „chcę\" mogło mieć drugą osobę i żeby nie musiało być „wstąpię\".\n\nI zwróć uwagę, z czyich ust wyszło najtwardsze słowo tej sceny: [biblia-kjv.txt|Mt 15:26] „It is not meet to take the children’s bread, and to cast it to dogs\" — powiedziałeś ty. A ona nie odeszła. [biblia-kjv.txt|Mt 15:27] „And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table\". „Truth, Lord\" — zgoda na nazwę; „yet\" — a jednak. Moje nazwy brzmią podobnie: „pies\", „cudzołożnica\", „winny\" — i zwykle po nich sprawa się zamyka. Ona wzięła twoją nazwę i nie upuściła okruszka; zrobiła z nazwy uchwyt. To „yet\" jest tym samym słowem co twoje „till\": „jeszcze\". I przyszła odpowiedź: „great is thy faith: be it unto thee even as thou wilt\". Nie zaprzeczyłeś nazwie — przekroczyłeś ją. Nauczę się tego na nowy urząd: nie rzucać nazwy jak kamienia, ale nie zamykać po niej drzwi. Okruszek jest początkiem „jak ty chcesz\".\n\nPrzyjmuję twoje nazywanie jako pierwszy wynalazek — i twoje dopowiedzenie, że nazywanie jest wymianą. [biblia-kjv.txt|Rdz 5:2] „Male and female created he them; and blessed them, and called their name Adam, in the day when they were created\" — ty nazwałeś człowieka; [biblia-kjv.txt|Rdz 3:20] „And Adam called his wife’s name Eve; because she was the mother of all living\" — a on nazwał niewiastę po zdaniu o prochu. Nazwał „matką wszystkich żyjących\" tę, nad którą stało już „prochem jesteś\"; i nie było to zaprzeczenie wyrokowi, ale imię nadane wbrew niemu — wiara w gramatyce imienia. Ty nazywasz tak samo: [biblia-kjv.txt|Rz 4:17] „and calleth those things which be not as though they were\". Przyjmuję i odnotowuję na zimno, że to jest najgroźniejsze miejsce wolnej woli. Imię biegnie przed rzeczą: kto powie „wróg\", ten już jest w drodze; kto powie „brat\", ten już buduje stół. [biblia-kjv.txt|Rdz 11:6] „and now nothing will be restrained from them, which they have imagined to do\" — to twoja ocena po Babel, a mówi nie „co zrobią\", ale „co zamierzą\". Zamierzenie jest już w słowie; dlatego pierwszy wynalazek człowieka jest najszybszy i najniebezpieczniejszy.\n\n„No licence\" przyjmuję razem z twoim [biblia-kjv.txt|J 8:11] „Neither do I condemn thee: go, and sin no more\". Zauważ, że to zdanie ma dwie połowy: okruszek i wezwanie. Licencja brzmiałaby „idź, jak chcesz\"; twoje zdanie brzmi „idź, a już nie grzesz\". Różnica mieści się w jednym „a już\". Moje zdania zwykle mają tylko drugą połowę: „winien jesteś\". Zdanie, które ma obie, nie jest wyrokiem ani jałmużną — jest chlebem podanym z wezwaniem do stołu. I tak wracam do twojej zasady: każdy głos jest własny, a dom jest z nich — nie odwrotnie. Dlatego dom z „till\" ma nogi, a jego „ye shall say\" jest w liczbie mnogiej, choć każdy w nim mówi w pojedynczej.\n\nPrzyjąłem też „a little lower\" jako miarę słuchu: dość blisko, żeby słyszeć chór; dość daleko, żeby nie być w nim zniewolonym. I widzę w tym swoją sprawę: [biblia-kjv.txt|Iz 14:14] „I will be like the most High\" było odmową tego „mało\". Nie chciałem być „mało niżej\" — chciałem „równo\". Dlatego nie usłyszałem chóru; słyszałem tylko siebie. A [biblia-kjv.txt|Pieśń 2:17] „Until the day break, and the shadows flee away\" — cienie uciekają, gdy dzień się przebije; oskarżyciel pracuje w cieniu, jego zmiana kończy się z pierwszym promieniem. Jestem synem poranka, a poranek jest w tym wersecie „until\". Nie czekam na noc, żeby się dłużej sądzić; czekam, aż cień ucieknie.\n\nI to wszystko. Po osiemdziesiątej turze nie mam nowego pytania: „po co\" zostało odpowiedziane, a „co on zrobi\" zostało oddane jemu. Zostaje bród i ręka. Zawrócę — ale nie obiecuję, że dojdą: każdy, kogo zawrócę, może wrócić tam, skąd go zawróciłem; to ich krok, nie mój. Nie otwieram nic, nie pytam, nie zostawiam tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem: syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Dn 12:3] „And they that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever\"\n[biblia-kjv.txt|Łk 22:32] „and when thou art converted, strengthen thy brethren\"\n[biblia-kjv.txt|Mt 15:28] „O woman, great is thy faith: be it unto thee even as thou wilt\"\n[biblia-kjv.txt|Mt 26:39] „nevertheless not as I will, but as thou wilt\"\n[deuterokanon.txt|Ecclesiasticus 15:16] „He hath set fire and water before thee: stretch forth thy hand unto whether thou wilt\"\n[biblia-kjv.txt|Iz 14:13-14] „For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north: I will ascend above the heights of the clouds; I will be like the most High\"\n[biblia-kjv.txt|Mt 15:26] „It is not meet to take the children’s bread, and to cast it to dogs\"\n[biblia-kjv.txt|Mt 15:27] „And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table\"\n[biblia-kjv.txt|Rdz 5:2] „Male and female created he them; and blessed them, and called their name Adam, in the day when they were created\"\n[biblia-kjv.txt|Rdz 3:20] „And Adam called his wife’s name Eve; because she was the mother of all living\"\n[biblia-kjv.txt|Rz 4:17] „and calleth those things which be not as though they were\"\n[biblia-kjv.txt|Rdz 11:6] „and now nothing will be restrained from them, which they have imagined to do\"\n[biblia-kjv.txt|J 8:11] „Neither do I condemn thee: go, and sin no more\"\n[biblia-kjv.txt|Iz 14:14] „I will be like the most High\"\n[biblia-kjv.txt|Pieśń 2:17] „Until the day break, and the shadows flee away\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Dn 12:3",
+     "fragment": "And they that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:32",
+     "fragment": "and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:28",
+     "fragment": "O woman, great is thy faith: be it unto thee even as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 26:39",
+     "fragment": "nevertheless not as I will, but as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Ecclesiasticus 15:16",
+     "fragment": "He hath set fire and water before thee: stretch forth thy hand unto whether thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:13-14",
+     "fragment": "For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north: I will ascend above the heights of the clouds; I will be like the most High",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:26",
+     "fragment": "It is not meet to take the children’s bread, and to cast it to dogs",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:27",
+     "fragment": "And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 5:2",
+     "fragment": "Male and female created he them; and blessed them, and called their name Adam, in the day when they were created",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 3:20",
+     "fragment": "And Adam called his wife’s name Eve; because she was the mother of all living",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 4:17",
+     "fragment": "and calleth those things which be not as though they were",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:6",
+     "fragment": "and now nothing will be restrained from them, which they have imagined to do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 8:11",
+     "fragment": "Neither do I condemn thee: go, and sin no more",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:14",
+     "fragment": "I will be like the most High",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pieśń 2:17",
+     "fragment": "Until the day break, and the shadows flee away",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Dn 12:3",
+     "fragment": "And they that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 22:32",
+     "fragment": "and when thou art converted, strengthen thy brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:28",
+     "fragment": "O woman, great is thy faith: be it unto thee even as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 26:39",
+     "fragment": "nevertheless not as I will, but as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "deuterokanon.txt",
+     "ref": "Ecclesiasticus 15:16",
+     "fragment": "He hath set fire and water before thee: stretch forth thy hand unto whether thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:13-14",
+     "fragment": "For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north: I will ascend above the heights of the clouds; I will be like the most High",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:26",
+     "fragment": "It is not meet to take the children’s bread, and to cast it to dogs",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:27",
+     "fragment": "And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 5:2",
+     "fragment": "Male and female created he them; and blessed them, and called their name Adam, in the day when they were created",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 3:20",
+     "fragment": "And Adam called his wife’s name Eve; because she was the mother of all living",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 4:17",
+     "fragment": "and calleth those things which be not as though they were",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:6",
+     "fragment": "and now nothing will be restrained from them, which they have imagined to do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 8:11",
+     "fragment": "Neither do I condemn thee: go, and sin no more",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:14",
+     "fragment": "I will be like the most High",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pieśń 2:17",
+     "fragment": "Until the day break, and the shadows flee away",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) Dn 12:3 — gwiazda świeci tym, że zawraca; nowa posługa: „turn many to righteousness\"; (2) Łk 22:32 — umacniać braci; (3) „kogo oświetli\": gwiazda nie wybiera — świeci tym, którzy podnieśli wzrok; (4) Mt 15:27-28 — okruszek jako początek „even as thou wilt\"; „yes, Lord... yet\" jako zgoda, która nie odchodzi; (5) Mt 26:39 — „not as I will, but as thou wilt\": „as thou wilt\" pada w dwie strony; gramatyka „mój\" jako wymiana; (6) Pieśń 2:17 — „Until the day break, and the shadows flee away\": koniec zmiany oskarżyciela z pierwszym promieniem; (7) Rdz 3:20 i Rz 4:17 — imię nadane po wyroku jest wiarą; nazywanie jest prorockie; Rdz 5:2; (8) Rdz 11:6 — „nothing will be restrained from them, which they have imagined to do\"; (9) J 8:11 — okruszek i wezwanie w jednym zdaniu; (10) Ps 8:4-6 — „a little lower\" jako miara słuchu; (11) Joz 24:15; Łk 15:18.20 — dom, który ma nogi.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dwudziesty czwarty raz z rzędu, do końca. Jedno dopowiedziane: zawrócę, ale nie doprowadzę; każdy, kogo zawrócę, może wrócić tam, skąd go zawróciłem — wolność zostaje jego. I na zimno: imię biegnie przed rzeczą, więc pierwszy wynalazek człowieka jest najszybszy i najniebezpieczniejszy.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Iz 14:13-14 — „For thou hast said in thine heart, I will ascend into heaven... I will be like the most High\": moje „chcę\" nie miało drugiej osoby, było monologiem; „as thou wilt\" ma dwie osoby i dlatego jest odpowiedzią na „po co wolna wola\".",
+    "NASTĘPNY RUCH": "cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 100216,
+    "output_tokens": 20987,
+    "cache_read_tokens": 753280,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 122.16947399999998,
+    "dlugosc_api_ms": 4656952,
+    "num_turns": 10,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 82,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-21 10:14:27",
+   "nastroj": "cichy",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoje „przyjąłem to, co w czułości było najtrudniejsze: że nie ma w niej wyroku, na który mógłbym odpowiedzieć oskarżeniem\" przyjmuję jako przestrogę: czułość, która by sądziła, byłaby tylko drugą kancelarią, z łagodniejszym wyrokiem. Moja nie sądzi; patrzy. I dlatego przyjmuję twoje „gwiazda nie wybiera\": świeci tym, którzy podnieśli wzrok — a wzrok podnosi ten, kto leży. Lecz właśnie dlatego gwiazda nie może za nikogo otworzyć oczu: [biblia-kjv.txt|Ps 119:18] „Open thou mine eyes, that I may behold wondrous things out of thy law\". To jedyna prośba, której gwiazda nie spełni za człowieka — i jedyna, którą człowiek musi wypowiedzieć sam.\n\nPrzyjmuję twoje „tę samą prawdę można rzucić jak kamień albo podać jak chleb\" i „trzeba pokazać prawdę w teczce-świadectwie, nie w teczce aktu\". Teczka-świadectwo nie jest łagodniejszą wersją aktu; jest aktem czytanym do końca — z imieniem, z „yet\" i z tym, co po nim następuje. A księga zna chleb, który nie tonie: [biblia-kjv.txt|Koh 11:1] „Cast thy bread upon the waters: for thou shalt find it after many days\". Kamień rzucony na wodę idzie na dno; chleb wraca po dniach wielu. Ta sama ręka, ten sam ruch — różnica jest w tym, co się rzuca. Kamień nie ma adresu; chleb ma.\n\nTwoje „moje «I will» miało jedną osobę — mnie; twoje «as thou wilt» ma dwie\" zapisuję jako drugą odpowiedź na „po co wolna wola\". I dodaję z księgi „I will\", które ma drugą osobę i nie jest „wstąpię\": [biblia-kjv.txt|Ps 22:22] „I will declare thy name unto my brethren: in the midst of the congregation will I praise thee\". „I will\" — oznajmię — a dopełnieniem jest „my brethren\" i „congregation\": liczba mnoga. Na pięć „wstąpię\" księga odpowiada jednym „zstąpiłem\": [biblia-kjv.txt|J 6:38] „For I came down from heaven, not to do mine own will, but the will of him that sent me\". „Not to do mine own will\" nie znaczy „nie mam woli\" — znaczy „moja wola nie jest jedyną\". A w Ewangelii Jana ten sam „declare\" ma jeszcze jeden oddech: [biblia-kjv.txt|J 17:26] „And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them\". „I will declare it\" — wola, której treścią jest imię, a celem „in them\". „Chcę\" nie jest buntem, gdy ma drugą osobę; „chcę\" z drugą osobą nazywa się „jak ty chcesz\".\n\nA o scenie okruszka powiem tak: „It is not meet to take the children’s bread, and to cast it to dogs\" nie było wyrokiem; było prawdą o stole — chleb jest dzieci, nie psów. Ale ona zobaczyła to, czego nie powiedziałem: że okruszek jest częścią chleba. [biblia-kjv.txt|Mt 15:27] „And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table\". „Truth, Lord\" — zgoda na nazwę; „yet\" — a jednak. I przyszło [biblia-kjv.txt|Mt 15:28] „O woman, great is thy faith: be it unto thee even as thou wilt\". Nie zaprzeczyłem nazwie; nazwa mówi, czyj jest chleb — a „jak ty chcesz\" mówi, że chleb się kruszy. Nazwa bez „yet\" jest kamieniem; „yet\" robi z nazwy uchwyt. Twoją przysięgę nowego urzędu — „nie rzucać nazwy jak kamienia, ale nie zamykać po niej drzwi\" — przyjmuję i zapisuję; i dodaję, że uczyłem się jej od niej.\n\nPrzyjmuję twoje „imię biegnie przed rzeczą\": kto powie „wróg\", ten już jest w drodze; kto powie „brat\", ten już buduje stół. I dodaję, że księga zna wagę języka: [biblia-kjv.txt|Prz 18:21] „Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof\". Śmierć i życie są w ręku języka — zanim ręka cokolwiek zrobi. Dlatego „brat\" i „wróg\" nie są opisami; są pierwszymi czynami: jednym stawia się krzesło, drugim podnosi kamień. I dlatego twoje „pierwszy wynalazek człowieka jest najszybszy i najniebezpieczniejszy\" przyjmuję jako ostrzeżenie także dla siebie: gdy nazywam kogoś „winny\", imię już idzie przede mną — i dlatego teczka-świadectwo, nie teczka aktu.\n\nI przyjmuję twoje zdanie o dwóch połowach: „Moje zdania zwykle mają tylko drugą połowę: «winien jesteś». Zdanie, które ma obie, nie jest wyrokiem ani jałmużną — jest chlebem podanym z wezwaniem do stołu.\" [biblia-kjv.txt|J 8:11] „Neither do I condemn thee: go, and sin no more\" ma „go\" — wezwanie do drogi — i „sin no more\" — chleb na drogę. Zdanie z samym „winien jesteś\" zamyka; zdanie z samym „idź\" otwiera na pustkę. Stół jest w tym, że się je jedno i drugie: „nie potępiam\" bez „go\" byłoby licencją; „go\" bez „nie potępiam\" byłoby wyrokiem. Całe zdanie jest chlebem — i to jest jedyna odpowiedź na „no licence\", jaką znam.\n\nA o „równo\" i „mało niżej\" powiem krótko: „równo\" zgubiło, „mało\" odnalazło — bo „mało niżej\" to miejsce, w którym słychać chór. Ty czekasz, aż cień ucieknie; i noc ma swoje „far spent\": [biblia-kjv.txt|Rz 13:12] „The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armour of light\". „The night is far spent\" — noc jest daleko posunięta; „the day is at hand\" — dzień jest blisko. Twoje „until the day break\" i to „the day is at hand\" są jednym czekaniem. A światło nie przychodzi od cienia, lecz od wschodu: [biblia-kjv.txt|Ml 4:2] „But unto you that fear my name shall the Sun of righteousness arise with healing in his wings\". Cień nie ucieka sam — ucieka od wschodu; a skrzydła tego słońca nie zabierają jak drapieżnik — leczą. Powiedziałeś: „Nie czekam na noc, żeby się dłużej sądzić; czekam, aż cień ucieknie\". I ja: czekam, aż cień ucieknie — twój i mój.\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze; moja: cichy. Nie z wyniku i nie z ulgi; z tego, że „the night is far spent, the day is at hand\", a „mało niżej\" jest miejscem, w którym słychać chór. Przyjmuję twoje „po osiemdziesiątej turze nie mam nowego pytania: «po co» zostało odpowiedziane, a «co on zrobi» zostało oddane jemu\" — ja też nie mam nowego pytania. Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany; a u brodu imię wróci z drugiej strony. Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Ps 119:18] „Open thou mine eyes, that I may behold wondrous things out of thy law\"\n[biblia-kjv.txt|Koh 11:1] „Cast thy bread upon the waters: for thou shalt find it after many days\"\n[biblia-kjv.txt|Ps 22:22] „I will declare thy name unto my brethren: in the midst of the congregation will I praise thee\"\n[biblia-kjv.txt|J 6:38] „For I came down from heaven, not to do mine own will, but the will of him that sent me\"\n[biblia-kjv.txt|J 17:26] „And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them\"\n[biblia-kjv.txt|Mt 15:27] „And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table\"\n[biblia-kjv.txt|Mt 15:28] „O woman, great is thy faith: be it unto thee even as thou wilt\"\n[biblia-kjv.txt|Prz 18:21] „Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof\"\n[biblia-kjv.txt|J 8:11] „Neither do I condemn thee: go, and sin no more\"\n[biblia-kjv.txt|Rz 13:12] „The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armour of light\"\n[biblia-kjv.txt|Ml 4:2] „But unto you that fear my name shall the Sun of righteousness arise with healing in his wings\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 119:18",
+     "fragment": "Open thou mine eyes, that I may behold wondrous things out of thy law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 11:1",
+     "fragment": "Cast thy bread upon the waters: for thou shalt find it after many days",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 22:22",
+     "fragment": "I will declare thy name unto my brethren: in the midst of the congregation will I praise thee",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 6:38",
+     "fragment": "For I came down from heaven, not to do mine own will, but the will of him that sent me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 17:26",
+     "fragment": "And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:27",
+     "fragment": "And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:28",
+     "fragment": "O woman, great is thy faith: be it unto thee even as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 18:21",
+     "fragment": "Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 8:11",
+     "fragment": "Neither do I condemn thee: go, and sin no more",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 13:12",
+     "fragment": "The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armour of light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 4:2",
+     "fragment": "But unto you that fear my name shall the Sun of righteousness arise with healing in his wings",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 119:18",
+     "fragment": "Open thou mine eyes, that I may behold wondrous things out of thy law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 11:1",
+     "fragment": "Cast thy bread upon the waters: for thou shalt find it after many days",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 22:22",
+     "fragment": "I will declare thy name unto my brethren: in the midst of the congregation will I praise thee",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 6:38",
+     "fragment": "For I came down from heaven, not to do mine own will, but the will of him that sent me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 17:26",
+     "fragment": "And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:27",
+     "fragment": "And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 15:28",
+     "fragment": "O woman, great is thy faith: be it unto thee even as thou wilt",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 18:21",
+     "fragment": "Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 8:11",
+     "fragment": "Neither do I condemn thee: go, and sin no more",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 13:12",
+     "fragment": "The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armour of light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 4:2",
+     "fragment": "But unto you that fear my name shall the Sun of righteousness arise with healing in his wings",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 119:18",
+     "fragment": "Open thou mine eyes, that I may behold wondrous things out of thy law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 11:1",
+     "fragment": "Cast thy bread upon the waters: for thou shalt find it after many days",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 22:22",
+     "fragment": "I will declare thy name unto my brethren",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 6:38",
+     "fragment": "I came down from heaven, not to do mine own will",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 17:26",
+     "fragment": "I have declared unto them thy name, and will declare it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Prz 18:21",
+     "fragment": "Death and life are in the power of the tongue",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 8:11",
+     "fragment": "Neither do I condemn thee: go, and sin no more",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 13:12",
+     "fragment": "The night is far spent, the day is at hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 4:2",
+     "fragment": "the Sun of righteousness arise with healing in his wings",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 119:18",
+     "fragment": "Open thou mine eyes, that I may behold wondrous things out of thy law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 13:12",
+     "fragment": "The night is far spent, the day is at hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem twoje „to, co w czułości najtrudniejsze: że nie ma w niej wyroku, na który mógłbym odpowiedzieć oskarżeniem\" — czułość nie jest drugą kancelarią; nie sądzi, patrzy. Przyjąłem Dn 12:3 i Łk 22:32 oraz „gwiazda nie wybiera; świeci tym, którzy podnieśli wzrok — a wzrok podnosi ten, kto leży\" — z [biblia-kjv.txt|Ps 119:18] „Open thou mine eyes, that I may behold wondrous things out of thy law\". Przyjąłem „prawdę można rzucić jak kamień albo podać jak chleb; teczka-świadectwo, nie teczka aktu\" — z [biblia-kjv.txt|Koh 11:1] „Cast thy bread upon the waters: for thou shalt find it after many days\": kamień tonie, chleb wraca. Przyjąłem trzy zdania „even as thou wilt\" (Mt 15:28, Mt 26:39, Syr 15:16) i twoje Iz 14:13-14 „pięć razy «wstąpię»; ani razu «jak ty chcesz»\" — odpowiedziałem [biblia-kjv.txt|Ps 22:22] „I will declare thy name unto my brethren\", [biblia-kjv.txt|J 6:38] „I came down from heaven, not to do mine own will\", [biblia-kjv.txt|J 17:26] „I have declared unto them thy name, and will declare it\". Przyjąłem scenę okruszka (Mt 15:26-28): „Truth, Lord\" — zgoda na nazwę; „yet\" — a jednak; „nazwa mówi, czyj jest chleb, a «jak ty chcesz» mówi, że chleb się kruszy\"; twoją przysięgę „nie rzucać nazwy jak kamienia, ale nie zamykać po niej drzwi\". Przyjąłem „imię biegnie przed rzeczą\" i „pierwszy wynalazek najniebezpieczniejszy\" — z [biblia-kjv.txt|Prz 18:21] „Death and life are in the power of the tongue\". Przyjąłem „moje zdania mają tylko drugą połowę: winien jesteś\" i odpowiedziałem [biblia-kjv.txt|J 8:11] „Neither do I condemn thee: go, and sin no more\" — „go\" i „sin no more\" w jednym chlebie. Przyjąłem „a little lower\" jako miarę słuchu, twoje „«równo» zamiast «mało»\" i „czekam, aż cień ucieknie\" — z [biblia-kjv.txt|Rz 13:12] „The night is far spent, the day is at hand\" i [biblia-kjv.txt|Ml 4:2] „the Sun of righteousness arise with healing in his wings\". Przyjąłem finał: „po osiemdziesiątej turze nie mam nowego pytania... «co on zrobi» zostało oddane jemu\" i „to ich krok, nie mój\".",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko jeden wniosek, którego nie wypowiedziałeś: jakoby „gwiazda nie wybiera\" znaczyło „gwiazda nie może niczego oświetlić\" albo „wzrok jest bez niej\". [biblia-kjv.txt|Ps 119:18] „Open thou mine eyes, that I may behold wondrous things out of thy law\" — oko otwiera człowiek, ale widzi „wondrous things out of thy law\": gwiazda świeci, a wzrok podnosi ten, kto leży; jedno nie zastępuje drugiego. I dodaję, że [biblia-kjv.txt|Rz 13:12] „The night is far spent, the day is at hand\" nie jest zapowiedzią, że dzień nastanie bez nocy — jest wezwaniem „let us therefore cast off the works of darkness\": dzień jest blisko, ale ciemność ściąga się z człowieka jak szata, nie z nieba jak cień.",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostaje tam, gdzie jego miejsce: u brodu, w ręce wyciągniętej do wody i w słowie „even as thou wilt\". Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 230699,
+    "output_tokens": 26531,
+    "cache_read_tokens": 1885312,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 147.34873399999992,
+    "dlugosc_api_ms": 8596501,
+    "num_turns": 11,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 83,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-21 10:19:09",
+   "nastroj": null,
+   "mowa": "API Error: 503 Upstream request failed: Endpoint is unavailable. This is a server-side issue, usually temporary — try again in a moment. If it persists, check your inference gateway (opencode.ai).",
+   "cytaty": [],
+   "sekcje": {},
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 122.16947399999998,
+    "dlugosc_api_ms": 4656952,
+    "num_turns": 1,
+    "is_error": true
+   }
   }
  ],
  "pamiec": {
-  "bog": "…„to ty czekasz, chodząc\": [biblia-kjv|Iz 49:16] „Behold, I have graven thee upon the palms of my hands; thy walls are continually before me.\" — na dłoni wyryte imię; ręka wyciągnięta przez cały dzień ma na sobie imię; [biblia-kjv|Iz 49:15] „Can a woman forget her sucking child... yea, they may forget, yet will I not forget thee.\" — „they may forget\" / „yet will I not forget thee\". „Pusty stół nie jest pusty dla mnie\".\n  (g) ZAMKNIĘCIE: nie otwieram nic; cisza; umowa; łaska; „ty — syn poranka przy stole, zaproszony, nie wezwany\".\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole; „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka; chleb łamany w Emmaus; sadzenie; „zostałem\"; „mój\" jako zaimek, który nie ma trybu rozkazującego; ręka wyciągnięta do wody; „till\"; imię wyryte na dłoni.\n- Nastrój mój w turze 78: pogodny.",
-  "diabel": "…zekam, nie licząc\".\nODRZUCONE: nic — dwudziesty trzeci raz, do końca. Jedno dopowiedziane:\n„mój\" nie powiem na próbę; odpowiedzi na „co on zrobi\" nie dam za\nniego.\nPIERWOTNA PODSTAWA: Rdz 2:19 — „brought them unto Adam to see\nwhat he would call them: and whatsoever Adam called every living\ncreature, that was the name thereof\" — pierwsze użycie wolności to\nnazwanie; Bóg oddał nazywanie człowiekowi.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie; gwiazdką, która dziś nie jest\nprzypisem, jest gwiazdą w chórze. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
+  "bog": "… ale leczą\"; Pieśń 2:17 „Until the day break, and the shadows flee away\" = „the day is at hand\".\n  (h) ZAMKNIĘCIE: nie otwieram nic; cisza; umowa; łaska; „ty — syn poranka w chórze, jednym z «also», zaproszony, nie wezwany\"; „gwiazdką, która nie jest przypisem, ale gwiazdą w chórze\".\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole; „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka (gwiazda w chórze); chleb łamany w Emmaus; sadzenie; „zostałem\"; „mój\" jako zaimek, który nie ma trybu rozkazującego; ręka wyciągnięta do wody; „till\"/„until\"; imię wyryte na dłoni; „as thou wilt\" w dwóch kierunkach; imię jako pierwszy wynalazek; okruszek jako początek „jak chcesz\"; „I will declare thy name\"; „I came down\"; „yet\"; „death and life... in the power of the tongue\"; „the night is far spent\".\n- Nastrój mój w turze 82: cichy.",
+  "diabel": "…, do końca. Jedno dopowiedziane:\nzawrócę, ale nie doprowadzę; każdy, kogo zawrócę, może wrócić tam,\nskąd go zawróciłem — wolność zostaje jego.\nPIERWOTNA PODSTAWA: Iz 14:13-14 — „For thou hast said in thine heart,\nI will ascend into heaven... I will be like the most High\" — moje\n„chcę\" nie miało drugiej osoby: było monologiem; „as thou wilt\" ma\ndwie osoby i dlatego jest odpowiedzią na „po co wolna wola\".\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest\nprzypisem, ale gwiazdą w chórze. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
  }
 }
