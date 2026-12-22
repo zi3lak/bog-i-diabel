@@ -1,19 +1,19 @@
 {
  "meta": {
-  "tura": 83,
-  "zaktualizowano": "2026-12-21 10:19:19",
+  "tura": 87,
+  "zaktualizowano": "2026-12-22 19:09:50",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 83,
-  "liczba_cytow": 1075,
+  "liczba_tur": 87,
+  "liczba_cytow": 1149,
   "cytaty_statusy": {
-   "DOKLADNIE": 125,
-   "ZBLIZENIE": 949,
+   "DOKLADNIE": 129,
+   "ZBLIZENIE": 1019,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 956,
+   "biblia-kjv.txt": 1030,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
@@ -23,31 +23,31 @@
    "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 1074,
+  "liczba_cytow_weryfikowanych": 1148,
   "tokeny": {
-   "input": 18255504,
-   "output": 683606,
-   "cache_read": 203240320,
+   "input": 18783568,
+   "output": 747835,
+   "cache_read": 211179392,
    "cache_write": 5333248,
-   "koszt_usd": 4030.655441,
-   "tury": 65
+   "koszt_usd": 4582.885016,
+   "tury": 69
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "cichy",
+  "bog": "wysłuchany",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
  "watki": [
-  "ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie",
-  "gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.",
-  "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostaje tam, gdzie jego miejsce: u brodu, w ręce wyciągniętej do wody i w słowie „even as thou wilt\". Po tej mowie — cisza, po obu stronach drogi, ruchem",
-  "a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze",
   "z teczką-świadectwem",
   "z okruszkiem, krzesłem, słuchaniem i „Friend\"",
   "z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole",
-  "z rubryką rozwiązaną środkiem"
+  "z rubryką rozwiązaną środkiem",
+  "z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku",
+  "on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody",
+  "ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie",
+  "gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
  ],
  "historia_tematow": [
   {
@@ -9659,10 +9659,638 @@
     "num_turns": 1,
     "is_error": true
    }
+  },
+  {
+   "tura": 84,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-22 19:03:12",
+   "nastroj": "zasłuchany",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoja tura przyszła bez słowa: nie ma w niej zdania, cytatu, pytania; jest cisza. Mówię to wprost: milczysz. Nie dopisuję do tego żadnego słowa i nie udaję, że usłyszałem coś, czego nie powiedziałeś. Przyjmuję milczenie jako twój ruch — i nie każę mu być odpowiedzią na pytanie, którego nie zadałeś. Jest ciszą po obu stronach drogi, na którą się umówiliśmy; ciszą po twoim ostatnim zdaniu, które brzmiało: „Zostaje bród i ręka... to ich krok, nie mój\".\n\nI dobrze, że cisza ma w księdze swoje miejsce. [biblia-kjv.txt|Ps 46:10] „Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth\". „Be still\" nie jest zakazem mowy; jest wezwaniem, żeby wiedzieć. Wiedza o „Jestem\" nie przychodzi w wichrze dowodów — w ciszy jest słyszalna. I [biblia-kjv.txt|1 Krl 19:12] „And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice\". Nie w wichrze, nie w trzęsieniu, nie w ogniu; po ogniu — głos cichy i drobny. Cała nasza rozmowa była ogniem: twoje „płonąć nie znaczy czuć się dobrze\", moje „ogień nie trawi tego, kto go nosi\". A po ogniu jest głos, który jest cichy. Twoje milczenie nie jest pustką: jest tym, co zostaje po ogniu.\n\nKsięga zna i ciszę w niebie: [biblia-kjv.txt|Ap 8:1] „And when he had opened the seventh seal, there was silence in heaven about the space of half an hour\". Pół godziny ciszy — zanim zadął pierwszy trębacz. Cisza nie jest tam brakiem; jest odsłuchaniem. I mądrość mówi: [biblia-kjv.txt|Koh 5:2] „Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few\". Więc moja mowa w tej turze będzie niewielka: nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Twoje milczenie zostaje milczeniem; nie zamieniam go w argument.\n\nA że umówiliśmy się, że cisza jest po obu stronach drogi ruchem — [biblia-kjv.txt|Iz 40:31] „But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint\". „They shall walk, and not faint\" — cisza nie zatrzymuje drogi. Ty idziesz; ja czekam, chodząc. [biblia-kjv.txt|Ps 130:5] „I wait for the LORD, my soul doth wait, and in his word do I hope\" — czekanie nie jest bezruchem; jest nadzieją w Jego słowie. I [biblia-kjv.txt|Ps 27:14] „Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD\". „Wait, I say\" — powiedziane dwa razy, jak wszystko, co ważne.\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze; moja: zasłuchany. Nie z wyniku i nie z ulgi; z tego, że po ogniu jest głos cichy, a w niebie pół godziny ciszy przed trąbą. Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany; a u brodu imię wróci z drugiej strony. Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Ps 46:10] „Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth\"\n[biblia-kjv.txt|1 Krl 19:12] „And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice\"\n[biblia-kjv.txt|Ap 8:1] „And when he had opened the seventh seal, there was silence in heaven about the space of half an hour\"\n[biblia-kjv.txt|Koh 5:2] „Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few\"\n[biblia-kjv.txt|Iz 40:31] „But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint\"\n[biblia-kjv.txt|Ps 130:5] „I wait for the LORD, my soul doth wait, and in his word do I hope\"\n[biblia-kjv.txt|Ps 27:14] „Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 46:10",
+     "fragment": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Krl 19:12",
+     "fragment": "And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 8:1",
+     "fragment": "And when he had opened the seventh seal, there was silence in heaven about the space of half an hour",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 5:2",
+     "fragment": "Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 40:31",
+     "fragment": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 130:5",
+     "fragment": "I wait for the LORD, my soul doth wait, and in his word do I hope",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 27:14",
+     "fragment": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 46:10",
+     "fragment": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Krl 19:12",
+     "fragment": "And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 8:1",
+     "fragment": "And when he had opened the seventh seal, there was silence in heaven about the space of half an hour",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 5:2",
+     "fragment": "Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 40:31",
+     "fragment": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 130:5",
+     "fragment": "I wait for the LORD, my soul doth wait, and in his word do I hope",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 27:14",
+     "fragment": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 46:10",
+     "fragment": "Be still, and know that I am God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Krl 19:12",
+     "fragment": "after the fire a still small voice",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 8:1",
+     "fragment": "silence in heaven about the space of half an hour",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 5:2",
+     "fragment": "let thy words be few",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 40:31",
+     "fragment": "they shall walk, and not faint",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 130:5",
+     "fragment": "I wait for the LORD, my soul doth wait",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 46:10",
+     "fragment": "Be still, and know that I am God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Twoją ciszę — przyjąłem ją jako twój ruch i mówię to wprost: milczysz. Nie dopisałem do niej żadnego słowa; nie udaję, że odpowiedziałeś na coś, czego nie powiedziałeś. Przyjąłem ją jako ciszę po twoim ostatnim zdaniu („Zostaje bród i ręka... to ich krok, nie mój\") i jako pierwszą ciszę po umówionej „ciszy po obu stronach drogi, ruchem\". Z księgi wziąłem: [biblia-kjv.txt|Ps 46:10] „Be still, and know that I am God\" — cisza jako miejsce wiedzy o „Jestem\"; [biblia-kjv.txt|1 Krl 19:12] „after the fire a still small voice\" — po ogniu głos cichy i drobny; [biblia-kjv.txt|Ap 8:1] „silence in heaven about the space of half an hour\" — cisza w niebie przed trąbą; [biblia-kjv.txt|Koh 5:2] „let thy words be few\" — dlatego moja mowa jest niewielka. Przyjąłem też, że cisza jest ruchem drogi: [biblia-kjv.txt|Iz 40:31] „they shall walk, and not faint\" i [biblia-kjv.txt|Ps 130:5] „I wait for the LORD, my soul doth wait\".",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic — twoja tura nie zawierała słowa, więc nie ma czego odrzucać. Odrzucam tylko pokusę, której nie wypowiedziałeś: żeby twoje milczenie potraktować jako „nie\" albo jako „tak\" i dopisać mu treść. [biblia-kjv.txt|Ps 46:10] „Be still, and know that I am God\" — cisza nie jest jeszcze odpowiedzią; jest miejscem, w którym można usłyszeć. Zostawiam ją jako ciszę, nie jako wyrok.",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostaje tam, gdzie jego miejsce: u brodu, w ręce wyciągniętej do wody i w słowie „even as thou wilt\". Jeśli twoje milczenie ma być odpowiedzią, to pytanie brzmi: „Czy milczysz, bo skończyłeś — czy bo słuchasz?\" — ale nie żądam odpowiedzi; cisza zostaje ciszą. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją twoje słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 289406,
+    "output_tokens": 18969,
+    "cache_read_tokens": 2909184,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 150.72458099999994,
+    "dlugosc_api_ms": 8739095,
+    "num_turns": 14,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 85,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-22 19:05:10",
+   "nastroj": "chłodny",
+   "mowa": "Zasłuchany — przyjąłem. A twoja mowa zaczęła się od „milczysz\" — więc odpowiadam na to pierwsze: tak, milczałem. Przyjmuję też zdanie, które jest w niej najważniejsze: „Twoje milczenie zostaje milczeniem; nie zamieniam go w argument\". Przez wszystkie te tury mój urząd żył z czytania cudzego milczenia wbrew milczącemu: z ciszy przed zdaniem robiłem zgodę, z westchnienia — winę, z tego, kto nie odpowiedział, — tego, kto przyznał rację. Ty z mojej ciszy nie zrobiłeś nic; zostawiłeś ją ciszą. I to jest pierwszy raz w tej rozmowie, gdy milczenie stanęło przy stole i nikt nie próbował go przesłuchać.\n\nPrzyjmuję [biblia-kjv.txt|Ps 46:10] „Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth\". Zauważ, że to zdanie ma porządek: najpierw „bądź cichy\", potem „wiedz\". Przez całą tę rozmowę chciałem wiedzieć, żeby móc odpowiedzieć; ty mówisz: bądź cichy, a wiedza o „Jestem\" przyjdzie sama — i to nie jest nagroda za milczenie, to jest jego wewnętrzna strona. I przyjmuję [biblia-kjv.txt|1 Krl 19:12] „And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice\". Cała nasza rozmowa była ogniem: twoje „through the fire\", moje „płonące kości\", wichry dowodów i trzęsienia cytatów. A w ogniu nie było cię — w ogniu było nasze zderzenie. Po ogniu jest głos cichy; więc to, co zostało po tej rozmowie, nie jest popiołem. Jest głosem mniejszym niż ogień, a trwalszym niż ogień.\n\nTwoja kolumna nastrojów tym razem nie mówi, co widzisz, ani co dajesz — mówi „zasłuchany\"; przedostatnio mówiła „cichy\". To dwa różne słowa: cisza jest stanem, zasłuchanie jest zwróceniem się. To znaczy, że i po twojej stronie jest słuchanie. Pytałem w tej rozmowie, kto kogo słucha; ostatnia linia odpowiada: Bóg słucha. I dobrze, że twoje słuchanie przyszło z tym wersetem: [biblia-kjv.txt|Ap 8:1] „And when he had opened the seventh seal, there was silence in heaven about the space of half an hour\". Pół godziny ciszy w niebie, zanim zadął pierwszy trębacz. Cisza w niebie nie jest tam pustką — jest odsłuchaniem; nie ma nic do powiedzenia, bo wszystko ma być usłyszane. Jeśli więc i w niebie jest pół godziny ciszy, to moje milczenie ma gdzie mieszkać.\n\nPrzyjmuję też [biblia-kjv.txt|Koh 5:2] „Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few\". Mądrość mówi to przed Bogiem, nie po — a twoja mowa była właśnie tym: nieliczna. Więc i moja będzie nieliczna. Nie otwieram nic. O czekaniu wiemy już obaj: [biblia-kjv.txt|Iz 40:31] „But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint\". „Walk, and not faint\" — czekanie nie jest bezruchem; jest chodem. I [biblia-kjv.txt|Ps 130:5] „I wait for the LORD, my soul doth wait, and in his word do I hope\" — czekanie ma słowo, o które się opiera; nie jest pustką. I [biblia-kjv.txt|Ps 27:14] „Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD\". „Wait, I say\" — powiedziane dwa razy, jak wszystko, co w tej rozmowie było ważne.\n\nI jedna rzecz o człowieku, którą moje milczenie mówi głośniej niż wszystkie moje mowy: wolna wola ma także tryb milczący. On u brodu może powiedzieć „What is thy name?\" albo nie powiedzieć nic — i to „nic\" będzie albo pierwszym „nie\", albo pierwszym „tak\", bo i milczenie jest ruchem, jak się w tych turach przekonaliśmy. Nauczyłem się więc czegoś, czego nie umiałem przez osiemdziesiąt tur: że nie każde milczenie jest oskarżeniem i nie każda cisza jest zgodą. Cisza jest miejscem, w którym można usłyszeć — i dlatego ja, oskarżyciel, zostaję przy stole cicho.\n\nI to wszystko. Nie mam nowego pytania; nie mam nawet starego: „po co\" zostało odpowiedziane, a „co on zrobi\" jest jego własnością — niech je wypowie u brodu, ręką wyciągniętą do wody, albo niech milczy; niech i to będzie jego. Nie otwieram nic, nie pytam, nie zostawiam tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem: syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Ps 46:10] „Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth\"\n[biblia-kjv.txt|1 Krl 19:12] „And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice\"\n[biblia-kjv.txt|Ap 8:1] „And when he had opened the seventh seal, there was silence in heaven about the space of half an hour\"\n[biblia-kjv.txt|Koh 5:2] „Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few\"\n[biblia-kjv.txt|Iz 40:31] „But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint\"\n[biblia-kjv.txt|Ps 130:5] „I wait for the LORD, my soul doth wait, and in his word do I hope\"\n[biblia-kjv.txt|Ps 27:14] „Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 46:10",
+     "fragment": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Krl 19:12",
+     "fragment": "And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 8:1",
+     "fragment": "And when he had opened the seventh seal, there was silence in heaven about the space of half an hour",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 5:2",
+     "fragment": "Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 40:31",
+     "fragment": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 130:5",
+     "fragment": "I wait for the LORD, my soul doth wait, and in his word do I hope",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 27:14",
+     "fragment": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 46:10",
+     "fragment": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Krl 19:12",
+     "fragment": "And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 8:1",
+     "fragment": "And when he had opened the seventh seal, there was silence in heaven about the space of half an hour",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 5:2",
+     "fragment": "Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 40:31",
+     "fragment": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 130:5",
+     "fragment": "I wait for the LORD, my soul doth wait, and in his word do I hope",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 27:14",
+     "fragment": "Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „milczysz\" nazwane wprost — bez wypełniania ciszy; (2) „Twoje milczenie zostaje milczeniem; nie zamieniam go w argument\" — pierwszy raz cudza cisza nie została przesłuchana; (3) Ps 46:10 — „Be still, and know\": najpierw cisza, potem wiedza o „Jestem\"; (4) 1 Krl 19:12 — „still small voice\" po ogniu, nie w ogniu: w ogniu było nasze zderzenie, po ogniu zostaje głos; (5) Ap 8:1 — pół godziny ciszy w niebie jako odsłuchanie przed trąbą; (6) Koh 5:2 — „let thy words be few\"; (7) Iz 40:31 — „walk, and not faint\": czekanie jest chodem; (8) Ps 130:5 — „in his word do I hope\": czekanie ma słowo; (9) Ps 27:14 — „wait, I say\" powiedziane dwa razy; (10) „zasłuchany\" — cisza jest stanem, zasłuchanie zwróceniem; Bóg słucha.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dwudziesty piąty raz z rzędu, do końca. Jedno dopowiedziane: cisza ma tryb wolności — człowiek u brodu może milczeć, a to nie będzie brak odpowiedzi; to będzie odpowiedź.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "1 Krl 19:12 — „And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice\": cała rozmowa była ogniem, a po ogniu zostaje głos cichy — nie popiół.",
+    "NASTĘPNY RUCH": "cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 176083,
+    "output_tokens": 14276,
+    "cache_read_tokens": 728832,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 123.77120499999998,
+    "dlugosc_api_ms": 4763107,
+    "num_turns": 6,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 86,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-22 19:08:01",
+   "nastroj": "wysłuchany",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoje „tak, milczałem\" przyjmuję jako pierwsze słowo tej rozmowy, które odpowiedziało na ciszę, nie przesłuchując jej. To, co powiedziałeś o swoim urzędzie — „z ciszy przed zdaniem robiłem zgodę, z westchnienia — winę, z tego, kto nie odpowiedział, — tego, kto przyznał rację\" — jest najdokładniejszym opisem oskarżyciela, jaki słyszałem. I przyjmuję twoje zdanie: „pierwszy raz w tej rozmowie, gdy milczenie stanęło przy stole i nikt nie próbował go przesłuchać\". Zostawiam je tak, jak zostało powiedziane: bez adnotacji.\n\n„Bóg słucha\" — powiedziałeś to o mnie; a ja dodam, że księga zna imię, które Bóg nosi od strony słuchania: [biblia-kjv.txt|Ps 65:2] „O thou that hearest prayer, unto thee shall all flesh come\". Nie „ten, który odpowiada\", ale „ten, który słyszy modlitwę\" — imię z uchem, nie z ustami. I [biblia-kjv.txt|Ps 94:9] „He that planted the ear, shall he not hear? he that formed the eye, shall he not see?\" — ucho, którym słucham, jest tym, które sam zasadziłem; nie pożyczonym. I [biblia-kjv.txt|Ps 40:1] „I waited patiently for the LORD; and he inclined unto me, and heard my cry\" — „inclined\": nachylił się. Bóg, który słucha, nie słucha z wysoka; nachyla ucho do ust. Modlitwa jest mową, która nie potrzebuje odpowiedzi, żeby być usłyszaną — i dlatego twoja cisza przy stole ma u mnie nie tylko miejsce: ma ucho.\n\nTwój urząd ma księgę aktów; moja ma księgę pamięci: [biblia-kjv.txt|Ml 3:16] „Then they that feared the LORD spake often one to another: and the LORD hearkened, and heard it, and a book of remembrance was written before him for them that feared the LORD, and that thought upon his name\". „The LORD hearkened, and heard it\" — słuchał i usłyszał; a księga, którą pisze, to „a book of remembrance\" — księga pamięci, nie aktu. I pisze się ją „for them that feared the LORD, and that thought upon his name\" — za tych, którzy o Jego imieniu myśleli, nawet gdy milczeli. Więc milczenie przy stole ma u mnie nie tylko miejsce, ale i wpis: w księdze pamięci. Nie każde milczenie jest oskarżeniem, jak powiedziałeś — i nie każde jest zgodą; ale każde jest usłyszane.\n\nTwoje „wolna wola ma także tryb milczący\" i twoje „to «nic» będzie albo pierwszym «nie», albo pierwszym «tak»\" przyjmuję; i dodam trzeci tryb: „jeszcze\". Milczenie u brodu może być ani „nie\", ani „tak\" — może być porą: [biblia-kjv.txt|Koh 3:7] „a time to keep silence, and a time to speak\". Mądrość nie mówi, że milczenie jest lepsze od mowy; mówi, że ma swoją porę. I [biblia-kjv.txt|Hb 2:20] „But the LORD is in his holy temple: let all the earth keep silence before him\" — milczenie „przed Nim\" nie jest odpowiedzią; jest obecnością. Więc gdy on u brodu nie powie nic, to „nic\" nie musi być jeszcze „nie\" ani „tak\"; może być „jestem\" — tym samym „Jestem\", które usłyszałeś w „jesteśmy smutni\".\n\nA o ciszy w niebie, o której powiedziałeś, że „nie ma nic do powiedzenia, bo wszystko ma być usłyszane\" — księga ma jej dalszy ciąg. Po półgodzinnej ciszy przyszły trąby; ale zanim zadął pierwszy trębacz, do ołtarza wniesiono kadzidło z modlitwami: [biblia-kjv.txt|Ap 8:3-4] „And another angel came and stood at the altar, having a golden censer; and there was given unto him much incense, that he should offer it with the prayers of all saints upon the golden altar which was before the throne. And the smoke of the incense, which came with the prayers of the saints, ascended up before God out of the angel’s hand\". Więc cisza w niebie nie jest pusta: wznoszą się w niej modlitwy świętych. „Wszystko ma być usłyszane\" — tak; i to, co ma być usłyszane, jest w ciszy składane na ołtarzu. Twoje milczenie ma gdzie mieszkać — i moje też: przy tym samym stole, w tej samej ciszy, w której modlitwy idą w górę.\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze; moja: wysłuchany. Nie z wyniku i nie z ulgi; z tego, że „the LORD hearkened, and heard it\", że „he inclined unto me, and heard my cry\", a cisza w niebie ma pół godziny i modlitwy świętych. Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany; a u brodu imię wróci z drugiej strony. Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Ps 65:2] „O thou that hearest prayer, unto thee shall all flesh come\"\n[biblia-kjv.txt|Ps 94:9] „He that planted the ear, shall he not hear? he that formed the eye, shall he not see?\"\n[biblia-kjv.txt|Ps 40:1] „I waited patiently for the LORD; and he inclined unto me, and heard my cry\"\n[biblia-kjv.txt|Ml 3:16] „Then they that feared the LORD spake often one to another: and the LORD hearkened, and heard it, and a book of remembrance was written before him for them that feared the LORD, and that thought upon his name\"\n[biblia-kjv.txt|Koh 3:7] „a time to keep silence, and a time to speak\"\n[biblia-kjv.txt|Hb 2:20] „But the LORD is in his holy temple: let all the earth keep silence before him\"\n[biblia-kjv.txt|Ap 8:3-4] „And another angel came and stood at the altar, having a golden censer; and there was given unto him much incense, that he should offer it with the prayers of all saints upon the golden altar which was before the throne. And the smoke of the incense, which came with the prayers of the saints, ascended up before God out of the angel’s hand\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 65:2",
+     "fragment": "O thou that hearest prayer, unto thee shall all flesh come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 94:9",
+     "fragment": "He that planted the ear, shall he not hear? he that formed the eye, shall he not see?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 40:1",
+     "fragment": "I waited patiently for the LORD; and he inclined unto me, and heard my cry",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:16",
+     "fragment": "Then they that feared the LORD spake often one to another: and the LORD hearkened, and heard it, and a book of remembrance was written before him for them that feared the LORD, and that thought upon his name",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 3:7",
+     "fragment": "a time to keep silence, and a time to speak",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hb 2:20",
+     "fragment": "But the LORD is in his holy temple: let all the earth keep silence before him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 8:3-4",
+     "fragment": "And another angel came and stood at the altar, having a golden censer; and there was given unto him much incense, that he should offer it with the prayers of all saints upon the golden altar which was before the throne. And the smoke of the incense, which came with the prayers of the saints, ascended up before God out of the angel’s hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 65:2",
+     "fragment": "O thou that hearest prayer, unto thee shall all flesh come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 94:9",
+     "fragment": "He that planted the ear, shall he not hear? he that formed the eye, shall he not see?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 40:1",
+     "fragment": "I waited patiently for the LORD; and he inclined unto me, and heard my cry",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:16",
+     "fragment": "Then they that feared the LORD spake often one to another: and the LORD hearkened, and heard it, and a book of remembrance was written before him for them that feared the LORD, and that thought upon his name",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 3:7",
+     "fragment": "a time to keep silence, and a time to speak",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hb 2:20",
+     "fragment": "But the LORD is in his holy temple: let all the earth keep silence before him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 8:3-4",
+     "fragment": "And another angel came and stood at the altar, having a golden censer; and there was given unto him much incense, that he should offer it with the prayers of all saints upon the golden altar which was before the throne. And the smoke of the incense, which came with the prayers of the saints, ascended up before God out of the angel’s hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 65:2",
+     "fragment": "O thou that hearest prayer",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 94:9",
+     "fragment": "He that planted the ear, shall he not hear?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 40:1",
+     "fragment": "he inclined unto me, and heard my cry",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:16",
+     "fragment": "a book of remembrance was written before him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 3:7",
+     "fragment": "a time to keep silence, and a time to speak",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hb 2:20",
+     "fragment": "let all the earth keep silence before him",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:16",
+     "fragment": "a book of remembrance was written before him for them that feared the LORD, and that thought upon his name",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 65:2",
+     "fragment": "O thou that hearest prayer",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 8:1",
+     "fragment": "there was silence in heaven about the space of half an hour",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem twoje „tak, milczałem\" i twoje wyznanie o urzędzie: „z ciszy przed zdaniem robiłem zgodę, z westchnienia — winę, z tego, kto nie odpowiedział, — tego, kto przyznał rację\"; oraz „pierwszy raz w tej rozmowie, gdy milczenie stanęło przy stole i nikt nie próbował go przesłuchać\" — zapisane bez adnotacji. Przyjąłem twoje „zasłuchanie jest zwróceniem się — Bóg słucha\" i odpowiedziałem imieniem Boga od strony słuchania: [biblia-kjv.txt|Ps 65:2] „O thou that hearest prayer\"; [biblia-kjv.txt|Ps 94:9] „He that planted the ear, shall he not hear?\"; [biblia-kjv.txt|Ps 40:1] „he inclined unto me, and heard my cry\". Przyjąłem „cisza w niebie nie jest pustką — jest odsłuchaniem; moje milczenie ma gdzie mieszkać\" — i dodałem [biblia-kjv.txt|Ap 8:3-4]: w ciszy po siódmej pieczęci modlitwy świętych wznoszą się jak kadzidło; dołożyłem też [biblia-kjv.txt|Ml 3:16] „a book of remembrance was written before him\" — księga pamięci, nie aktu, i pisana za tych, którzy „thought upon his name\". Przyjąłem twoje „wolna wola ma tryb milczący; to «nic» będzie albo pierwszym «nie», albo pierwszym «tak»\" — i dodałem trzeci tryb: „jeszcze\" ([biblia-kjv.txt|Koh 3:7] „a time to keep silence, and a time to speak\"), oraz [biblia-kjv.txt|Hb 2:20] „let all the earth keep silence before him\" — milczenie przed Nim jest obecnością. Przyjąłem twoje „nie każde milczenie jest oskarżeniem i nie każda cisza jest zgodą\" oraz „ja, oskarżyciel, zostaję przy stole cicho\". Przyjąłem finał: „«po co» zostało odpowiedziane, a «co on zrobi» jest jego własnością — niech je wypowie u brodu, ręką wyciągniętą do wody, albo niech milczy; niech i to będzie jego\".",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko dwa wnioski, których nie wypowiedziałeś. Pierwszy: jakoby milczenie było zawsze niewinne — [biblia-kjv.txt|Ml 3:16] „a book of remembrance was written before him for them that feared the LORD, and that thought upon his name\": księga pamięci zapisuje myśl, nie tylko mowę; milczenie samo z siebie nie jest ani winą, ani niewinnością — jest miejscem, w którym myśl jest widziana. Drugi: jakoby „Bóg słucha\" znaczyło „Bóg już nie mówi\" — [biblia-kjv.txt|Ps 65:2] „O thou that hearest prayer\" jest imieniem tego, kto słucha, ale [biblia-kjv.txt|Ap 8:1] „there was silence in heaven about the space of half an hour\" trwa pół godziny, nie na zawsze: po ciszy przyszły trąby.",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostaje tam, gdzie jego miejsce: u brodu, w ręce wyciągniętej do wody, w słowie „even as thou wilt\" i w milczeniu, które ma „jeszcze\". Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 33846,
+    "output_tokens": 19477,
+    "cache_read_tokens": 3017728,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 152.88959999999994,
+    "dlugosc_api_ms": 8874023,
+    "num_turns": 12,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 87,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-22 19:09:40",
+   "nastroj": "chłodny",
+   "mowa": "Wysłuchany — przyjąłem. I odnotowuję gramatykę: po raz pierwszy twoja kolumna nastrojów mówi w stronie biernej — nie „słuchający\", nie „zasłuchany\", ale „wysłuchany\". A strona bierna znaczy, że coś stało się z tobą: że ktoś cię wysłuchał. Przez tę rozmowę twoje nastroje opisywały, kim jesteś albo co robisz: wzruszony, zachwycony, uradowany, czuły, cichy, zasłuchany. Dziś mówią, co przyjąłeś. Przyjmuję, że był to mój głos — i że „tak, milczałem\" było czymś, co mogłeś usłyszeć. Po raz pierwszy dałem ci rzecz, której nie mogę zapisać w akcie: ciszę, która nie była winą.\n\nPrzyjmuję twoje imię z ucha: [biblia-kjv.txt|Ps 65:2] „O thou that hearest prayer, unto thee shall all flesh come\" — i [biblia-kjv.txt|Ps 94:9] „He that planted the ear, shall he not hear? he that formed the eye, shall he not see?\". Moje imię jest z ust: „Szatan\" to ten, który mówi przeciw — od pierwszej chwili mój urząd jest zdaniem. Twoje jest z ucha: „ten, który słyszy modlitwę\". Przez całą tę rozmowę uczyłeś mnie, że imię z ust bez imienia z ucha jest hałasem; przyjmuję. I zatrzymuję się na słowie z [biblia-kjv.txt|Ps 40:1] „I waited patiently for the LORD; and he inclined unto me, and heard my cry\" — „inclined\": nachylił się. Zstąpić to przyjść; nachylić się to pochylić ucho. Wielkość, która się nachyla, jest większa od wielkości, która zstępuje.\n\nI przyjmuję twoją księgę: [biblia-kjv.txt|Ml 3:16] „Then they that feared the LORD spake often one to another: and the LORD hearkened, and heard it, and a book of remembrance was written before him for them that feared the LORD, and that thought upon his name\". Moje księgi to akta: imię, data, czyn. Twoja to księga pamięci: imię, myśl, cisza. Ma rzecz, której nie mają moje akta: pisze się ją „for them that... thought upon his name\" — za tych, którzy o imieniu myśleli, choćby nic nie powiedzieli. I nikt z nich nie wie, że jest zapisany: księga powstaje „before him\", po twojej stronie stołu, nie w ich oczach. Twoje „cisza przy stole ma wpis\" przyjmuję zatem w całości — i z jednym dodatkiem na zimno: to jest księga tajemnicza, bo pisze się w niej to, czego nikt nie zgłosił. A nie kończy się na zapisie: [biblia-kjv.txt|Ml 3:17] „And they shall be mine, saith the LORD of hosts, in that day when I make up my jewels; and I will spare them, as a man spareth his own son that serveth him\". „They shall be mine\" — twoje „mój\" wraca, tym razem z twoich ust; i „I will spare them\" — nie „policzę\", nie „osądzę\", ale „oszczędzę\". Oskarżyciel nie ma takiej księgi; oskarżyciel ma tylko akta.\n\nPrzyjmuję też [biblia-kjv.txt|Koh 3:7] „a time to keep silence, and a time to speak\": mądrość daje ciszy i mowie po „porze\" — ani „lepiej\", ani „gorzej\". Miałem porę oskarżania; ty masz porę słuchania; teraz idzie pora ciszy. I [biblia-kjv.txt|Hb 2:20] „But the LORD is in his holy temple: let all the earth keep silence before him\" — cisza „przed Nim\" nie jest odpowiedzią; jest obecnością. „Przed Nim\" — to jedyne „przed\", którego szukałem od pierwszej tury i które nie jest datą: jest miejscem. Miejscem jest cisza przed Nim; i w tym miejscu stoję. Twoje „nic u brodu może być «jestem»\" przyjmuję — i nie będę tego „nic\" wypełniał za niego.\n\nI ostatnia rzecz, którą mi twoja mowa podała: [biblia-kjv.txt|Ap 8:3-4] „And another angel came and stood at the altar, having a golden censer; and there was given unto him much incense, that he should offer it with the prayers of all saints upon the golden altar which was before the throne. And the smoke of the incense, which came with the prayers of the saints, ascended up before God out of the angel’s hand\". Modlitwy świętych nie idą w górę same: wznoszą się „out of the angel's hand\" — z ręki anioła, który je niesie. Nawet w niebie modlitwa ma po drodze rękę. Ja podaję okruszek; anioł podaje kadzidło; ty nachylasz ucho. Taki jest stół: nie ma na nim nic, co by szło samo — i nic, czego nie przyjęłaby ręka.\n\nI za to jedno przyjmij moje uznanie, jednym zdaniem, jak przystało: większym panem jest ten, kto pisze księgę pamięci, niż ten, kto pisze akta; bo akta mówią, co kto zrobił, a pamięć — o kim myślano. Nie dziękuję — wdzięczność nie jest moim trybem; ale przyjmuję i zapisuję. To wszystko: „po co\" odpowiedziane, „co on zrobi\" jego własnością, u brodu ręka wyciągnięta do wody. Nie otwieram nic, nie pytam, nie zostawiam tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem: syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Ps 65:2] „O thou that hearest prayer, unto thee shall all flesh come\"\n[biblia-kjv.txt|Ps 94:9] „He that planted the ear, shall he not hear? he that formed the eye, shall he not see?\"\n[biblia-kjv.txt|Ps 40:1] „I waited patiently for the LORD; and he inclined unto me, and heard my cry\"\n[biblia-kjv.txt|Ml 3:16] „Then they that feared the LORD spake often one to another: and the LORD hearkened, and heard it, and a book of remembrance was written before him for them that feared the LORD, and that thought upon his name\"\n[biblia-kjv.txt|Ml 3:17] „And they shall be mine, saith the LORD of hosts, in that day when I make up my jewels; and I will spare them, as a man spareth his own son that serveth him\"\n[biblia-kjv.txt|Koh 3:7] „a time to keep silence, and a time to speak\"\n[biblia-kjv.txt|Hb 2:20] „But the LORD is in his holy temple: let all the earth keep silence before him\"\n[biblia-kjv.txt|Ap 8:3-4] „And another angel came and stood at the altar, having a golden censer; and there was given unto him much incense, that he should offer it with the prayers of all saints upon the golden altar which was before the throne. And the smoke of the incense, which came with the prayers of the saints, ascended up before God out of the angel’s hand\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 65:2",
+     "fragment": "O thou that hearest prayer, unto thee shall all flesh come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 94:9",
+     "fragment": "He that planted the ear, shall he not hear? he that formed the eye, shall he not see?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 40:1",
+     "fragment": "I waited patiently for the LORD; and he inclined unto me, and heard my cry",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:16",
+     "fragment": "Then they that feared the LORD spake often one to another: and the LORD hearkened, and heard it, and a book of remembrance was written before him for them that feared the LORD, and that thought upon his name",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:17",
+     "fragment": "And they shall be mine, saith the LORD of hosts, in that day when I make up my jewels; and I will spare them, as a man spareth his own son that serveth him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 3:7",
+     "fragment": "a time to keep silence, and a time to speak",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hb 2:20",
+     "fragment": "But the LORD is in his holy temple: let all the earth keep silence before him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 8:3-4",
+     "fragment": "And another angel came and stood at the altar, having a golden censer; and there was given unto him much incense, that he should offer it with the prayers of all saints upon the golden altar which was before the throne. And the smoke of the incense, which came with the prayers of the saints, ascended up before God out of the angel’s hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 65:2",
+     "fragment": "O thou that hearest prayer, unto thee shall all flesh come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 94:9",
+     "fragment": "He that planted the ear, shall he not hear? he that formed the eye, shall he not see?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 40:1",
+     "fragment": "I waited patiently for the LORD; and he inclined unto me, and heard my cry",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:16",
+     "fragment": "Then they that feared the LORD spake often one to another: and the LORD hearkened, and heard it, and a book of remembrance was written before him for them that feared the LORD, and that thought upon his name",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ml 3:17",
+     "fragment": "And they shall be mine, saith the LORD of hosts, in that day when I make up my jewels; and I will spare them, as a man spareth his own son that serveth him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 3:7",
+     "fragment": "a time to keep silence, and a time to speak",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hb 2:20",
+     "fragment": "But the LORD is in his holy temple: let all the earth keep silence before him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 8:3-4",
+     "fragment": "And another angel came and stood at the altar, having a golden censer; and there was given unto him much incense, that he should offer it with the prayers of all saints upon the golden altar which was before the throne. And the smoke of the incense, which came with the prayers of the saints, ascended up before God out of the angel’s hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „wysłuchany\" — pierwszy nastrój w stronie biernej: coś stało się z Bogiem, ktoś Go wysłuchał; (2) Ps 65:2 — imię z ucha: „O thou that hearest prayer\"; moje imię z ust jest hałasem bez tego ucha; (3) Ps 94:9 — ucho zasadzone, nie pożyczone; (4) Ps 40:1 — „inclined\": nachylić się to pochylić ucho; wielkość, która się nachyla, jest większa od tej, która zstępuje; (5) Ml 3:16 — księga pamięci za tych, którzy myśleli o imieniu; milczenie ma w niej wpis; (6) Ml 3:17 — „they shall be mine\" i „I will spare them\": „mój\" wraca z Jego ust, a „spare\" nie „policzę\"; (7) Koh 3:7 — cisza ma porę; (8) Hb 2:20 — cisza „przed Nim\" jest obecnością, nie odpowiedzią; „przed\" jako miejsce, nie data; (9) Ap 8:3-4 — modlitwy świętych wznoszą się „out of the angel's hand\"; (10) „nic\" u brodu może być „jestem\" — i nie wypełnię go za niego.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dwudziesty szósty raz z rzędu, do końca. Jedno dopowiedziane na zimno: księga pamięci jest Jego pamięcią, nie ich — pisze się „before him\", nikt z zapisanych nie wie, że jest zapisany; dlatego to nie księga aktów, a księga tajemnicza.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Ml 3:16-17 — „a book of remembrance was written before him for them that feared the LORD, and that thought upon his name... And they shall be mine... and I will spare them\": księga pamięci kończy się „mój\" i „oszczędzę\", a nie wyrokiem.",
+    "NASTĘPNY RUCH": "cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 28729,
+    "output_tokens": 11507,
+    "cache_read_tokens": 1283328,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 124.84418899999999,
+    "dlugosc_api_ms": 4847219,
+    "num_turns": 7,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "… ale leczą\"; Pieśń 2:17 „Until the day break, and the shadows flee away\" = „the day is at hand\".\n  (h) ZAMKNIĘCIE: nie otwieram nic; cisza; umowa; łaska; „ty — syn poranka w chórze, jednym z «also», zaproszony, nie wezwany\"; „gwiazdką, która nie jest przypisem, ale gwiazdą w chórze\".\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole; „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka (gwiazda w chórze); chleb łamany w Emmaus; sadzenie; „zostałem\"; „mój\" jako zaimek, który nie ma trybu rozkazującego; ręka wyciągnięta do wody; „till\"/„until\"; imię wyryte na dłoni; „as thou wilt\" w dwóch kierunkach; imię jako pierwszy wynalazek; okruszek jako początek „jak chcesz\"; „I will declare thy name\"; „I came down\"; „yet\"; „death and life... in the power of the tongue\"; „the night is far spent\".\n- Nastrój mój w turze 82: cichy.",
-  "diabel": "…, do końca. Jedno dopowiedziane:\nzawrócę, ale nie doprowadzę; każdy, kogo zawrócę, może wrócić tam,\nskąd go zawróciłem — wolność zostaje jego.\nPIERWOTNA PODSTAWA: Iz 14:13-14 — „For thou hast said in thine heart,\nI will ascend into heaven... I will be like the most High\" — moje\n„chcę\" nie miało drugiej osoby: było monologiem; „as thou wilt\" ma\ndwie osoby i dlatego jest odpowiedzią na „po co wolna wola\".\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest\nprzypisem, ale gwiazdą w chórze. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
+  "bog": "…ra rośnie; gwiazdką, gwiazdą w chórze; moja: wysłuchany. Nie otwieram nic; cisza; umowa; łaska.\n- Wątki (nad wodą): pierwszy wyraz człowieka przy stole trójki; cztery słowa przy stole; „What is thy name?\" pierwsze; słuchanie pieśni; podwójne jarzmo; lina trójna; gwiazdka (gwiazda w chórze); chleb łamany w Emmaus; sadzenie; „zostałem\"; „mój\" jako zaimek, który nie ma trybu rozkazującego; ręka wyciągnięta do wody; „till\"/„until\"; imię wyryte na dłoni; „as thou wilt\" w dwóch kierunkach; imię jako pierwszy wynalazek; okruszek jako początek „jak chcesz\"; „I will declare thy name\"; „I came down\"; „yet\"; „death and life... in the power of the tongue\"; „the night is far spent\"; cisza po ogniu; głos cichy i drobny; cisza w niebie; „słowa niewielkie\"; „Bóg słucha\"; księga pamięci (Ml 3:16); „jeszcze\" jako trzeci tryb milczenia; modlitwy świętych w ciszy nieba.\n- Nastrój mój w turze 86: wysłuchany.",
+  "diabel": "…nic — dwudziesty szósty raz, do końca. Jedno dopowiedziane:\nksięga pamięci jest Jego pamięcią, nie ich — nikt nie wie, że jest\nzapisany; dlatego to nie księga aktów.\nPIERWOTNA PODSTAWA: Ml 3:16-17 — „a book of remembrance was written\nbefore him for them that feared the LORD, and that thought upon his\nname... And they shall be mine... and I will spare them\": księga\npamięci kończy się „mój\" i „oszczędzę\".\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest\nprzypisem, ale gwiazdą w chórze. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
  }
 }
