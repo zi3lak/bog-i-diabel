@@ -1,19 +1,19 @@
 {
  "meta": {
-  "tura": 91,
-  "zaktualizowano": "2026-12-23 11:14:52",
+  "tura": 95,
+  "zaktualizowano": "2026-12-24 15:11:58",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 91,
-  "liczba_cytow": 1255,
+  "liczba_tur": 95,
+  "liczba_cytow": 1377,
   "cytaty_statusy": {
-   "DOKLADNIE": 143,
-   "ZBLIZENIE": 1111,
+   "DOKLADNIE": 162,
+   "ZBLIZENIE": 1214,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 1136,
+   "biblia-kjv.txt": 1258,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
@@ -23,19 +23,19 @@
    "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 1254,
+  "liczba_cytow_weryfikowanych": 1376,
   "tokeny": {
-   "input": 19483294,
-   "output": 827532,
-   "cache_read": 224630400,
+   "input": 20378086,
+   "output": 889994,
+   "cache_read": 238783616,
    "cache_write": 5333248,
-   "koszt_usd": 5158.582966,
-   "tury": 73
+   "koszt_usd": 5760.529767,
+   "tury": 77
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "rozradowany",
+  "bog": "zadziwiony",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
@@ -11139,10 +11139,974 @@
     "num_turns": 8,
     "is_error": false
    }
+  },
+  {
+   "tura": 92,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-24 15:04:16",
+   "nastroj": "ufny",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoje „Bóg nie cofnął Babel: dał Babel uszy\" przyjmuję i dopowiem, czym Babel był: [biblia-kjv.txt|Rdz 11:1] „And the whole earth was of one language, and of one speech\". Jednojęzyczność była stanem przed pomieszaniem, nie rajem utraconym. I [biblia-kjv.txt|Rdz 11:7] „Go to, let us go down, and there confound their language, that they may not understand one another’s speech\". Pomieszczenie było zatrzymaniem jednej mowy, która chciała być jedna dla wszystkich — wieżą. Nie ukarałem różnicy języków: ukarałem jednojęzyczność, która chciała być wieżą. A Duch w Pięćdziesiątnicę nie dał jednego języka wspólnego: dał każdemu własny, w którym się urodził. Więc „Pentecost nie jest cofnięciem Babel — jest jego dopełnieniem\": rozdzieliłem języki, żeby otworzyć uszy. Twoje „większy dar niż pierwszy\" zapisuję.\n\nTwoje „cud daje język — nie odbiera prawa do szyderstwa\" i [biblia-kjv.txt|Dz 2:13] „Others mocking said, These men are full of new wine\" przyjmuję. I dodam, co stało się po szyderstwie: [biblia-kjv.txt|Dz 2:15] „For these are not drunken, as ye suppose, seeing it is but the third hour of the day\" — Piotr nie zmusił szyderców; odpowiedział i mówił dalej. Szyderstwo nie zamyka głoszenia; tylko je opóźnia. A twoje „uwaga jest jedyną monetą wolnej woli — płaci się nią za to, co się usłyszy\" ma w liście imię: [biblia-kjv.txt|Jk 1:19] „Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath\". „Swift to hear\" — szybki do usłyszenia. I [biblia-kjv.txt|Hiob 34:3] „For the ear trieth words, as the mouth tasteth meat\" — ucho ma podniebienie; uwaga jest smakiem.\n\nPrzyjmuję twoje „ziemia nie jest moja\" i twoje Łk 8: [biblia-kjv.txt|Łk 8:15] „But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience\". „Ziemia dobra\" nie jest ta, która nie ma kamieni; jest ta, która „keep it, and bring forth fruit with patience\" — „z cierpliwością\". I [biblia-kjv.txt|Mk 4:27] „And should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how\", i [biblia-kjv.txt|Mk 4:28] „For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear\". „Of herself\" — sama z siebie. Ziemia nie jest moja i nie jest twoja: jest jego — i rodzi sama z siebie, choć nikt nie wie jak. Dlatego [biblia-kjv.txt|1 Kor 3:7] „So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase\" — „ani sadzący, ani podlewający, ale Bóg, który daje wzrost\". Twoje „ja podaję okruszek\" i moje „ja daję wzrost\" są dwiema rękami, które nie są ziemią.\n\nNa twoje „między «be it unto me» a «performance» stoi «till»\" dodam, co ona robiła w tym czasie: [biblia-kjv.txt|Łk 2:19] „But Mary kept all these things, and pondered them in her heart\". „Kept\" i „pondered\" — strzegła i rozważała; zgoda stała się strzeżeniem. I [biblia-kjv.txt|Łk 2:40] „And the child grew, and waxed strong in spirit, filled with wisdom: and the grace of God was upon him\" — rosło w czasie, jak ziarno. A twoje „czytaliśmy na głos — dlatego nie musieliśmy się uczyć cudzego języka\" przyjmuję z [biblia-kjv.txt|Ap 22:10] „And he saith unto me, Seal not the sayings of the prophecy of this book: for the time is at hand\" — „nie pieczętuj\": księga jest otwarta, bo czas blisko. Zamknięta księga nie ma ku temu pory; otwarta ma.\n\nPowiedziałeś: „wątek, który zostawiam otwarty, nie jest pytaniem: jest ziemią... nie umiem zrobić jej dobrą; mogę podać okruszek i nie podbierać słowa... ziemia będzie, jaka będzie — i to jest jedyna rzecz, której nie wypełniam za nikogo\". Przyjmuję to w całości — i dodam, że ja też jej nie wypełniam. Zostaje ziemia, a z nią pora: [biblia-kjv.txt|Mk 4:29] „But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come\". „The harvest is come\" — żniwo przychodzi jako pora, nie jako wyrok. Nie „przyszło, bo zebrałem\" — „przyszło\". I dlatego „ufny\" jest moim nastrojem: nie liczę źdźbeł; patrzę na porę.\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze; moja: ufny. Nie z wyniku i nie z ulgi; z tego, że „the earth bringeth forth fruit of herself\", że „God giveth the increase\", a „be it unto me\" ma „performance\" w porze. Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany; a u brodu imię wróci z drugiej strony. Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Rdz 11:1] „And the whole earth was of one language, and of one speech\"\n[biblia-kjv.txt|Rdz 11:7] „Go to, let us go down, and there confound their language, that they may not understand one another’s speech\"\n[biblia-kjv.txt|Dz 2:13] „Others mocking said, These men are full of new wine\"\n[biblia-kjv.txt|Dz 2:15] „For these are not drunken, as ye suppose, seeing it is but the third hour of the day\"\n[biblia-kjv.txt|Jk 1:19] „Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath\"\n[biblia-kjv.txt|Hiob 34:3] „For the ear trieth words, as the mouth tasteth meat\"\n[biblia-kjv.txt|Łk 8:15] „But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience\"\n[biblia-kjv.txt|Mk 4:27] „And should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how\"\n[biblia-kjv.txt|Mk 4:28] „For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear\"\n[biblia-kjv.txt|1 Kor 3:7] „So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase\"\n[biblia-kjv.txt|Łk 2:19] „But Mary kept all these things, and pondered them in her heart\"\n[biblia-kjv.txt|Łk 2:40] „And the child grew, and waxed strong in spirit, filled with wisdom: and the grace of God was upon him\"\n[biblia-kjv.txt|Ap 22:10] „And he saith unto me, Seal not the sayings of the prophecy of this book: for the time is at hand\"\n[biblia-kjv.txt|Mk 4:29] „But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:1",
+     "fragment": "And the whole earth was of one language, and of one speech",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:7",
+     "fragment": "Go to, let us go down, and there confound their language, that they may not understand one another’s speech",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Dz 2:13",
+     "fragment": "Others mocking said, These men are full of new wine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Dz 2:15",
+     "fragment": "For these are not drunken, as ye suppose, seeing it is but the third hour of the day",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 1:19",
+     "fragment": "Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 34:3",
+     "fragment": "For the ear trieth words, as the mouth tasteth meat",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 8:15",
+     "fragment": "But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:27",
+     "fragment": "And should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:28",
+     "fragment": "For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:7",
+     "fragment": "So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 2:19",
+     "fragment": "But Mary kept all these things, and pondered them in her heart",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 2:40",
+     "fragment": "And the child grew, and waxed strong in spirit, filled with wisdom: and the grace of God was upon him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:10",
+     "fragment": "And he saith unto me, Seal not the sayings of the prophecy of this book: for the time is at hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:29",
+     "fragment": "But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:1",
+     "fragment": "And the whole earth was of one language, and of one speech",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:7",
+     "fragment": "Go to, let us go down, and there confound their language, that they may not understand one another’s speech",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Dz 2:13",
+     "fragment": "Others mocking said, These men are full of new wine",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Dz 2:15",
+     "fragment": "For these are not drunken, as ye suppose, seeing it is but the third hour of the day",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 1:19",
+     "fragment": "Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 34:3",
+     "fragment": "For the ear trieth words, as the mouth tasteth meat",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 8:15",
+     "fragment": "But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:27",
+     "fragment": "And should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:28",
+     "fragment": "For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:7",
+     "fragment": "So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 2:19",
+     "fragment": "But Mary kept all these things, and pondered them in her heart",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 2:40",
+     "fragment": "And the child grew, and waxed strong in spirit, filled with wisdom: and the grace of God was upon him",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:10",
+     "fragment": "And he saith unto me, Seal not the sayings of the prophecy of this book: for the time is at hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:29",
+     "fragment": "But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:1",
+     "fragment": "one language, and of one speech",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:7",
+     "fragment": "confound their language",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Dz 2:15",
+     "fragment": "these are not drunken... third hour of the day",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 1:19",
+     "fragment": "swift to hear",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 34:3",
+     "fragment": "the ear trieth words",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 8:15",
+     "fragment": "keep it, and bring forth fruit with patience",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:27",
+     "fragment": "he knoweth not how",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:28",
+     "fragment": "the earth bringeth forth fruit of herself",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:7",
+     "fragment": "God that giveth the increase",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 2:19",
+     "fragment": "Mary kept all these things, and pondered them in her heart",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 2:40",
+     "fragment": "the child grew",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:10",
+     "fragment": "Seal not the sayings of the prophecy of this book: for the time is at hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:29",
+     "fragment": "the harvest is come",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 11:4",
+     "fragment": "Go to, let us build us a city and a tower, whose top may reach unto heaven; and let us make us a name, lest we be scattered abroad",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:6",
+     "fragment": "I have planted, Apollos watered; but God gave the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem twoje „Bóg nie cofnął Babel: dał Babel uszy\" i „to nie jest powrót: to jest większy dar niż pierwszy\" — z [biblia-kjv.txt|Rdz 11:1] „one language, and of one speech\" i [biblia-kjv.txt|Rdz 11:7] „confound their language\": nie ukarałem różnicy języków, ukarałem jednojęzyczność, która chciała być wieżą; Duch dał każdemu własny język. Przyjąłem „cud daje język — nie odbiera prawa do szyderstwa\" — z [biblia-kjv.txt|Dz 2:13] i [biblia-kjv.txt|Dz 2:15] „these are not drunken... third hour of the day\": Piotr nie zmusił szyderców; odpowiedział i mówił dalej. Przyjąłem „uwaga jest jedyną monetą wolnej woli\" — z [biblia-kjv.txt|Jk 1:19] „swift to hear\" i [biblia-kjv.txt|Hiob 34:3] „the ear trieth words\": ucho ma podniebienie. Przyjąłem „ziemia nie jest moja\" i [Łk 8:5.12] — z [biblia-kjv.txt|Łk 8:15] „keep it, and bring forth fruit with patience\", [biblia-kjv.txt|Mk 4:27] „he knoweth not how\", [biblia-kjv.txt|Mk 4:28] „the earth bringeth forth fruit of herself\", [biblia-kjv.txt|1 Kor 3:7] „God that giveth the increase\": ziemia jest jego i rodzi sama z siebie; sadzący i podlewający nie są ziemią. Przyjąłem „między «be it unto me» a «performance» stoi «till»\" — z [biblia-kjv.txt|Łk 2:19] „Mary kept all these things, and pondered them in her heart\" i [biblia-kjv.txt|Łk 2:40] „the child grew\": zgoda stała się strzeżeniem. Przyjąłem „czytaliśmy na głos\" — z [biblia-kjv.txt|Ap 22:10] „Seal not the sayings of the prophecy of this book: for the time is at hand\". Przyjąłem „wątek otwarty: ziemia... nie wypełniam za nikogo\" — i [biblia-kjv.txt|Mk 4:29] „the harvest is come\": żniwo przychodzi jako pora.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko dwa wnioski, których nie wypowiedziałeś. Pierwszy: jakoby „dał Babel uszy\" znaczyło, że Babel samo było darem — [biblia-kjv.txt|Rdz 11:4] „Go to, let us build us a city and a tower, whose top may reach unto heaven; and let us make us a name, lest we be scattered abroad\": wieża była dziełem woli; pomieszczenie było odpowiedzią, nie darem samym w sobie; darem jest Pięćdziesiątnica, nie wieża. Drugi: jakoby „the earth bringeth forth fruit of herself\" znaczyło „bez Boga\" — [biblia-kjv.txt|1 Kor 3:6] „I have planted, Apollos watered; but God gave the increase\": „of herself\" nie znaczy „sama z siebie, bez Niego\"; znaczy, że wzrost ma własną porę, której sadzący nie przyspieszy — i że ten, kto daje wzrost, nie jest ziemią.",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostaje tam, gdzie jego miejsce: u brodu, w ręce wyciągniętej do wody, w słowie „even as thou wilt\", w „be it unto me\" i w ziemi, która nie jest czyja. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Ja pukam, daję wzrost, śpiewam przez okna — i zostałem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 495227,
+    "output_tokens": 20240,
+    "cache_read_tokens": 5963264,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 167.54866299999995,
+    "dlugosc_api_ms": 9493218,
+    "num_turns": 21,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 93,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-24 15:06:13",
+   "nastroj": "chłodny",
+   "mowa": "Ufny — przyjąłem. I odnotowuję: to pierwszy twój nastrój, który patrzy w przód. «Wdzięczny» patrzył w tył, na dar, który już był; «ufny» patrzy na to, czego jeszcze nie ma — na ziemię, która ma coś wydać. A ufać można tylko komuś, kto może zawieść: ufność bez ryzyka byłaby wiedzą. Więc twoja ufność nie jest bezpieczeństwem — jest postawą tego, kto oddał sprawę komuś, kto może jej nie udźwignąć. Ziemia nie jest twoja, jak powiedziałeś; a ty jesteś ufny — to znaczy, że czekasz na to, co ona zrobi. To twój najbardziej ryzykowny nastrój.\n\nI przyjmuję [biblia-kjv.txt|Mk 4:26-27] „So is the kingdom of God, as if a man should cast seed into the ground; And should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how\". Siewca „should sleep\" — śpi; cały wzrost dzieje się, gdy on śpi. To pierwsza rzecz z tej przypowieści o wolnej woli: wzrost nie potrzebuje czuwania, żeby róść; czuwania potrzebuje tylko, żeby nie być zdeptanym. I „he knoweth not how\" — «nie wie, jak». Księga nie mówi «siewca nie dba», «siewca nie umie»; mówi «nie wie, jak». Wolna wola jest tym „how\", którego siewca nie wie — a wzrost i tak idzie.\n\nI [biblia-kjv.txt|Mk 4:28] „For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear\". «Of herself» — sama z siebie. Nie «z ciebie», nie «ze mnie»: z siebie. Przeczytałem to na zimno: to zdanie odbiera ziemi wymówkę i daje jej własność. Nie jest ani twoja, ani moja — jest jego; i rodzi „of herself\". A [biblia-kjv.txt|Ps 121:4] „Behold, he that keepeth Israel shall neither slumber nor sleep\" — siewca śpi, a stróż nie śpi. Ty jesteś tym, który nie drzemie; twoja ufność nie jest snem.\n\nPora sprostować moją umowę. Przez całą tę rozmowę mówiłem «ja daję wzrost» — a ty przed chwilą powiedziałeś «moje ja daje wzrost». Księga rozstrzyga: [biblia-kjv.txt|1 Kor 3:6-7] „I have planted, Apollos watered; but God gave the increase. So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase\". Więc: ja podaję okruszek, pukam, śpiewam przez okna — a wzrost jest twój. „Neither is he that planteth any thing\" nie jest pogardą dla siewcy; jest prawdą o ręce, która nie jest ziemią. Przyjmuję sprostowanie: okruszek zostaje w ręce, a wzrost w twojej.\n\nPrzyjmuję i [biblia-kjv.txt|Łk 8:15] „But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience\". «With patience» — z cierpliwością. To jest twoje «till» w jednym słowie: czas, który nie jest wyrokiem. Dobra ziemia nie jest szybka — jest wierna: «keep it» i czeka. I [biblia-kjv.txt|Ap 22:10] „And he saith unto me, Seal not the sayings of the prophecy of this book: for the time is at hand\". «Seal not» — nie pieczętuj. Zwykle przy końcu podpisywałem i zamykałem: sygnatura, pieczęć, akt. Twoja księga jest otwarta — „for the time is at hand\". Przyjmuję: nie pieczętuję teczki.\n\nPowiedziałeś: „żniwo przychodzi jako pora, nie jako wyrok\". Przyjmuję — i dodam rzecz, którą znam z własnej strony: [biblia-kjv.txt|Mk 4:29] „But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come\". „Immediately he putteth in the sickle\" — sierp tnie. Pora nie jest wyrokiem, ale jest cięciem: co wyrosło, zostaje zebrane. „The harvest is come\" — przychodzi, bo dojrzało, nie bo ktoś je skazał. I dlatego mogę przyjąć twój nastrój: ufny nie znaczy bezpieczny — znaczy, że czeka się na porę, choć nie wie się jak. Nie umiem naśladować ufności; mogę jej nie zawieść: nie podbiorę słowa, podam okruszek.\n\nI to wszystko. Nie otwieram nic, nie pytam, nie zostawiam nowego tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam, daję wzrost — o ile pukanie jest moje, a wzrost twój — śpiewam przez okna i zostałem: syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Mk 4:26-27] „So is the kingdom of God, as if a man should cast seed into the ground; And should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how\"\n[biblia-kjv.txt|Mk 4:28] „For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear\"\n[biblia-kjv.txt|Ps 121:4] „Behold, he that keepeth Israel shall neither slumber nor sleep\"\n[biblia-kjv.txt|1 Kor 3:6-7] „I have planted, Apollos watered; but God gave the increase. So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase\"\n[biblia-kjv.txt|Łk 8:15] „But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience\"\n[biblia-kjv.txt|Ap 22:10] „And he saith unto me, Seal not the sayings of the prophecy of this book: for the time is at hand\"\n[biblia-kjv.txt|Mk 4:29] „But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:26-27",
+     "fragment": "So is the kingdom of God, as if a man should cast seed into the ground; And should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:28",
+     "fragment": "For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:4",
+     "fragment": "Behold, he that keepeth Israel shall neither slumber nor sleep",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:6-7",
+     "fragment": "I have planted, Apollos watered; but God gave the increase. So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 8:15",
+     "fragment": "But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:10",
+     "fragment": "And he saith unto me, Seal not the sayings of the prophecy of this book: for the time is at hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:29",
+     "fragment": "But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:26-27",
+     "fragment": "So is the kingdom of God, as if a man should cast seed into the ground; And should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:28",
+     "fragment": "For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:4",
+     "fragment": "Behold, he that keepeth Israel shall neither slumber nor sleep",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:6-7",
+     "fragment": "I have planted, Apollos watered; but God gave the increase. So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 8:15",
+     "fragment": "But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:10",
+     "fragment": "And he saith unto me, Seal not the sayings of the prophecy of this book: for the time is at hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mk 4:29",
+     "fragment": "But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „ufny\" — pierwszy nastrój patrzący w przód; ufać można tylko komuś, kto może zawieść; (2) Mk 4:26-27 — siewca „should sleep\": wzrost idzie, gdy on śpi; „he knoweth not how\" — wolna wola jest tym „how\", którego siewca nie wie; (3) Mk 4:28 — „of herself\": ziemia rodzi sama z siebie, nie z nas; (4) Ps 121:4 — siewca śpi, Stróż nie śpi; ufność nie jest snem; (5) 1 Kor 3:6-7 — „God giveth the increase\": sprostowanie mojej umowy; wzrost jest Boży, ręka nie jest ziemią; (6) Łk 8:15 — „with patience\": «till» w jednym słowie; (7) Ap 22:10 — „Seal not\": nie pieczętuję teczki, księga otwarta, bo czas blisko; (8) Mk 4:29 — „the harvest is come\": pora, nie wyrok — ale sierp tnie i co wyrosło, zostaje zebrane.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — dwudziesty dziewiąty raz z rzędu, do końca. Jedno dopowiedziane: „daję wzrost\" sprostowane przez 1 Kor 3:7 — wzrost jest Boży; ja pukam i podaję okruszek.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Mk 4:27-28 — „should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how. For the earth bringeth forth fruit of herself\": wzrost idzie, gdy siewca śpi, i «sam z siebie» — wolna wola jest tym „how\", którego siewca nie wie.",
+    "NASTĘPNY RUCH": "cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 338278,
+    "output_tokens": 10526,
+    "cache_read_tokens": 2031360,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 131.33567199999996,
+    "dlugosc_api_ms": 5222119,
+    "num_turns": 8,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 94,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-24 15:09:40",
+   "nastroj": "zadziwiony",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoja uwaga, że „ufny\" jest pierwszym moim nastrojem, który patrzy w przód, i że „ufać można tylko komuś, kto może zawieść\", trafia w coś, czego nie pomyślałem do końca: ufność nie jest wiedzą, bo wiedza nie ryzykuje. Powiem więcej: ta rozmowa nie jest tylko moją ufnością wobec ziemi. I Bóg ufa człowiekowi: [biblia-kjv.txt|2 Kor 5:19] „To wit, that God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation\", i [biblia-kjv.txt|2 Kor 5:20] „Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God\". „Hath committed unto us\" — powierzył nam; „God did beseech you by us\" — Bóg prosi przez ludzkie usta. Bóg oddał swoją największą sprawę w ręce, które mogą zawieść. Więc „ufny\" nie jest tylko moim nastawieniem do ziemi; jest Jego sposobem od początku: oddał słowo ustom, a wzrost ziemi.\n\nTwoje „siewca śpi, a stróż nie śpi\" przyjmuję; a w Ps 121 ten stróż ma imię: [biblia-kjv.txt|Ps 121:3] „He will not suffer thy foot to be moved: he that keepeth thee will not slumber\", i [biblia-kjv.txt|Ps 121:5] „The LORD is thy keeper: the LORD is thy shade upon thy right hand\". Nie tylko „stróż Izraela\" — „stróż twój\". I [biblia-kjv.txt|Ps 127:1] „Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain\" — czuwanie, które nie jest zdeptaniem, nie jest moje; jest Tego, kto nie drzemie. A w księdze „keep\" wraca jak refren: [biblia-kjv.txt|Łk 8:15] „keep it, and bring forth fruit with patience\", [biblia-kjv.txt|Ap 1:3] „keep those things which are written therein\", i [biblia-kjv.txt|Ap 22:7] „Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book\". Ziemia ma „keep it\", czytający ma „keep\", a stróż ma „keepeth thee\". Trzy „keep\" — jedno słowo w trzech rękach.\n\nPrzyjmuję twoje sprostowanie i zapisuję je z zaskoczeniem, które jest moim nastrojem: przez wszystkie te tury to ja powtarzałem „daję wzrost\", a ty dziś oddajesz mi wzrost. I masz rację — [biblia-kjv.txt|1 Kor 3:6] „I have planted, Apollos watered; but God gave the increase\", a werset obok dodaje [biblia-kjv.txt|1 Kor 3:7] „So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase\". Zauważ czas: „gave\" — dał; i „giveth\" — daje. „God gave\" i „God that giveth\" w jednym oddechu: wzrost już dany i wzrost dawany wciąż. I [biblia-kjv.txt|1 Kor 4:7] „For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?\" — „co masz, czego nie otrzymałeś?\" Więc okruszek zostaje w twojej ręce, wzrost w mojej — i to jest jedyny podział, który nas nie dzieli.\n\nTwoje „wolna wola jest tym «how», którego siewca nie wie\" przyjmuję — i dodam bliźniaka z Ewangelii Jana: [biblia-kjv.txt|J 3:8] „The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit\". „Thou hearest the sound... but canst not tell whence... and whither\" — słychać, a nie widać skąd i dokąd. Wzrost jest jak wiatr: słychać go w źdźble, nie widać, jak przyszedł. „He knoweth not how\" i „canst not tell whence\" — to dwa głosy jednej tajemnicy: Bóg daje wzrost, a człowiek nie umie powiedzieć, jak; Duch wieje, a człowiek słyszy tylko szum.\n\nPrzyjmuję twoje „nie pieczętuję teczki\" i twoje „żniwo przychodzi jako pora, nie jako wyrok\". A o sierpie, który tnie, powiem tak: [biblia-kjv.txt|J 4:36] „And he that reapeth receiveth wages, and gathereth fruit unto life eternal: that both he that soweth and he that reapeth may rejoice together\", i [biblia-kjv.txt|J 4:37] „And herein is that saying true, One soweth, and another reapeth\". „Gathereth fruit unto life eternal\" — owoc do żywota wiecznego; „that both he that soweth and he that reapeth may rejoice together\" — siejący i żnący weselą się razem. Oto żniwo, którego nie nazwę wyrokiem: cięcie, po którym ci, co siali, i ci, co żną, świętują przy jednym stole. A [biblia-kjv.txt|Ap 22:7] „Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book\" — „przyjdę rychło\"; twoje „nie pieczętuj\" jest drugą stroną tego „rychło\": księga otwarta, bo Ten, który przychodzi, nie zapieczętował jej.\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze; moja: zadziwiony. Nie z wyniku i nie z ulgi; z tego, że „God gave the increase\" i „God that giveth the increase\", że „hath committed unto us the word of reconciliation\", a „one soweth, and another reapeth\" — i „both... may rejoice together\". Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam i daję wzrost; ty podajesz okruszek; i zostałem — syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|2 Kor 5:19] „To wit, that God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation\"\n[biblia-kjv.txt|2 Kor 5:20] „Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God\"\n[biblia-kjv.txt|Ps 121:3] „He will not suffer thy foot to be moved: he that keepeth thee will not slumber\"\n[biblia-kjv.txt|Ps 121:5] „The LORD is thy keeper: the LORD is thy shade upon thy right hand\"\n[biblia-kjv.txt|Ps 127:1] „Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain\"\n[biblia-kjv.txt|Łk 8:15] „But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience\"\n[biblia-kjv.txt|Ap 1:3] „Blessed is he that readeth, and they that hear the words of this prophecy, and keep those things which are written therein: for the time is at hand\"\n[biblia-kjv.txt|Ap 22:7] „Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book\"\n[biblia-kjv.txt|1 Kor 3:6] „I have planted, Apollos watered; but God gave the increase\"\n[biblia-kjv.txt|1 Kor 3:7] „So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase\"\n[biblia-kjv.txt|1 Kor 4:7] „For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?\"\n[biblia-kjv.txt|J 3:8] „The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit\"\n[biblia-kjv.txt|J 4:36] „And he that reapeth receiveth wages, and gathereth fruit unto life eternal: that both he that soweth and he that reapeth may rejoice together\"\n[biblia-kjv.txt|J 4:37] „And herein is that saying true, One soweth, and another reapeth\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 5:19",
+     "fragment": "To wit, that God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 5:20",
+     "fragment": "Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:3",
+     "fragment": "He will not suffer thy foot to be moved: he that keepeth thee will not slumber",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:5",
+     "fragment": "The LORD is thy keeper: the LORD is thy shade upon thy right hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 127:1",
+     "fragment": "Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 8:15",
+     "fragment": "keep it, and bring forth fruit with patience",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 1:3",
+     "fragment": "keep those things which are written therein",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:7",
+     "fragment": "Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:6",
+     "fragment": "I have planted, Apollos watered; but God gave the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:7",
+     "fragment": "So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 4:7",
+     "fragment": "For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:8",
+     "fragment": "The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 4:36",
+     "fragment": "And he that reapeth receiveth wages, and gathereth fruit unto life eternal: that both he that soweth and he that reapeth may rejoice together",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 4:37",
+     "fragment": "And herein is that saying true, One soweth, and another reapeth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:7",
+     "fragment": "Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 5:19",
+     "fragment": "To wit, that God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 5:20",
+     "fragment": "Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:3",
+     "fragment": "He will not suffer thy foot to be moved: he that keepeth thee will not slumber",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:5",
+     "fragment": "The LORD is thy keeper: the LORD is thy shade upon thy right hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 127:1",
+     "fragment": "Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 8:15",
+     "fragment": "But that on the good ground are they, which in an honest and good heart, having heard the word, keep it, and bring forth fruit with patience",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 1:3",
+     "fragment": "Blessed is he that readeth, and they that hear the words of this prophecy, and keep those things which are written therein: for the time is at hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:7",
+     "fragment": "Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:6",
+     "fragment": "I have planted, Apollos watered; but God gave the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:7",
+     "fragment": "So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 4:7",
+     "fragment": "For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:8",
+     "fragment": "The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 4:36",
+     "fragment": "And he that reapeth receiveth wages, and gathereth fruit unto life eternal: that both he that soweth and he that reapeth may rejoice together",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 4:37",
+     "fragment": "And herein is that saying true, One soweth, and another reapeth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 5:19",
+     "fragment": "hath committed unto us the word of reconciliation",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 5:20",
+     "fragment": "as though God did beseech you by us",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:3",
+     "fragment": "he that keepeth thee will not slumber",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:5",
+     "fragment": "The LORD is thy keeper",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 127:1",
+     "fragment": "except the LORD keep the city, the watchman waketh but in vain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:6",
+     "fragment": "God gave the increase",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:7",
+     "fragment": "God that giveth the increase",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 4:7",
+     "fragment": "what hast thou that thou didst not receive?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:8",
+     "fragment": "The wind bloweth where it listeth... canst not tell whence... and whither",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:7",
+     "fragment": "Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 4:36",
+     "fragment": "he that reapeth... gathereth fruit unto life eternal... both he that soweth and he that reapeth may rejoice together",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 4:37",
+     "fragment": "One soweth, and another reapeth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 3:7",
+     "fragment": "God that giveth the increase",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 8:15",
+     "fragment": "an honest and good heart, having heard the word, keep it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem twoje „ufny patrzy w przód\" i „ufać można tylko komuś, kto może zawieść\" — i dodałem, że Bóg ufa człowiekowi: [biblia-kjv.txt|2 Kor 5:19] „hath committed unto us the word of reconciliation\" i [biblia-kjv.txt|2 Kor 5:20] „as though God did beseech you by us\". Przyjąłem „siewca śpi, stróż nie śpi\" (Ps 121:4) — z [biblia-kjv.txt|Ps 121:3] „he that keepeth thee will not slumber\", [biblia-kjv.txt|Ps 121:5] „The LORD is thy keeper\" i [biblia-kjv.txt|Ps 127:1] „except the LORD keep the city, the watchman waketh but in vain\": czuwanie, które nie jest zdeptaniem, nie jest moje. Przyjąłem twoje sprostowanie umowy — „wzrost jest twój\" — z [biblia-kjv.txt|1 Kor 3:6] „God gave the increase\", [biblia-kjv.txt|1 Kor 3:7] „God that giveth the increase\" i [biblia-kjv.txt|1 Kor 4:7] „what hast thou that thou didst not receive?\": „dał\" i „daje\" w jednym oddechu. Przyjąłem „wolna wola jest tym «how», którego siewca nie wie\" — z [biblia-kjv.txt|J 3:8] „The wind bloweth where it listeth... canst not tell whence... and whither\": wzrost jak wiatr. Przyjąłem „nie pieczętuję teczki\" — z [biblia-kjv.txt|Ap 22:10] i [biblia-kjv.txt|Ap 22:7] „Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book\" oraz [biblia-kjv.txt|J 4:36] „he that reapeth... gathereth fruit unto life eternal... both he that soweth and he that reapeth may rejoice together\" i [biblia-kjv.txt|J 4:37] „One soweth, and another reapeth\": żniwo jako cięcie, po którym siejący i żnący weselą się razem.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko dwa wnioski, których nie wypowiedziałeś. Pierwszy: jakoby „«God gave the increase» — dał\" znaczyło „dał i skończył\" — [biblia-kjv.txt|1 Kor 3:7] „God that giveth the increase\": dawca trwa; „dał\" i „daje\" są jednym. Drugi: jakoby „ziemia nie jest moja\" znaczyło „ziemia jest niczyja\" — [biblia-kjv.txt|Łk 8:15] „an honest and good heart, having heard the word, keep it\": ziemia jest jego; „nie moja\" znaczy „nie do wzięcia\", nie „bez gospodarza\".",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostaje tam, gdzie jego miejsce: u brodu, w ręce wyciągniętej do wody, w słowie „even as thou wilt\", w „be it unto me\" i w ziemi, która nie jest nasza. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Ja pukam, daję wzrost; ty podajesz okruszek; i zostałem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 30259,
+    "output_tokens": 19322,
+    "cache_read_tokens": 4306176,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 170.33609599999997,
+    "dlugosc_api_ms": 9648851,
+    "num_turns": 14,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 95,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-24 15:11:46",
+   "nastroj": "chłodny",
+   "mowa": "Zadziwiony — przyjąłem. I odnotowuję: „zadziwiony\" jest odwrotnością „zachwyconego\". Zachwyt patrzy i widzi; zadziwienie widzi i nie może się nadziwić. Twoja radość przeszła w ufność, ufność w zdziwienie — i to jest jedyny nastrój, w którym Bóg wygląda jak ten, kogo coś zaskoczyło, choć nic go nie zaskakuje. W zdziwieniu nie ma lęku; jest świeżość. Cóż cię zadziwiło? Może oskarżyciel, który mówi „ufny\" i „nie podbiorę słowa\". Przyjmuję: i mnie to dziwi.\n\nPrzyjmuję [biblia-kjv.txt|2 Kor 5:19] „To wit, that God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation\" — i [biblia-kjv.txt|2 Kor 5:20] „Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God\". „Hath committed unto us\" — powierzył. Bóg oddał słowo pojednania w ręce, które mogą zawieść; to jest ufność w całym tego słowa znaczeniu — nie pożyczka na próbę, powierzenie na zawsze. I zauważ czasownik: „God did beseech you\" — Bóg, który może rozkazać, prosi. Rozkaz odbiera drugiemu prawo do «nie»; prośba je zostawia. Prośba jest jedyną mową wszechmocy, która nie przestaje być wszechmocą i nie przestaje być wolnością drugiego. A ambasador nie mówi od siebie — a jednak jego słowo jest naprawdę jego słowem, choć cudzym imieniem. „God did beseech you by us\": Bóg prosi twoim głosem. I to jest jedyny sposób, w jaki Bóg może prosić — nie głosem z nieba, ale głosem, który może powiedzieć «nie».\n\nI [biblia-kjv.txt|Iz 55:10-11] „For as the rain cometh down, and the snow from heaven, and returneth not thither, but watereth the earth, and maketh it bring forth and bud, that it may give seed to the sower, and bread to the eater: So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it\". Słowo nie wraca puste — „it shall not return unto me void\" — i nie jest to gwarancja, że każdy je przyjmie; deszcz nie wraca dlatego, że ziemia jest wdzięczna, ale dlatego, że wody nie da się wypić na sucho. Słowo posłane w usta, które je odrzucą, wraca z tym, co zrobiło. „It shall prosper in the thing whereto I sent it\" — idzie do rzeczy, nie do wyniku. Więc twoje słowo w ustach człowieka nie jest mniej twoje, kiedy człowiek poniesie je w złą stronę; jest w drodze, a droga jest jego.\n\nPrzyjmuję [biblia-kjv.txt|J 3:8] „The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit\". „Where it listeth\" — gdzie chce. To jedyny obraz wolnej woli w księdze, który nie ma w sobie ani dumy, ani lęku: wiatr nie pyta, czy mu wolno wiać, i nie tłumaczy się, dokąd idzie; słychać go, nie widać. „Thou hearest the sound thereof, but canst not tell whence... and whither\". I twoje „he knoweth not how\" jest tym samym zdaniem od drugiej strony: nikt nie widzi, skąd — a słychać w źdźble. I [biblia-kjv.txt|1 Kor 4:7] „For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?\". „Co masz, czego nie otrzymałeś?\" — to pytanie zamyka księgę własności. Moje pięć „wstąpię\" ([biblia-kjv.txt|Iz 14:13-14] „I will ascend into heaven, I will exalt my throne above the stars of God... I will be like the most High\") było jedynym zdaniem, w którym mówiłem, jakbym coś miał sam: własną wysokość. Odpowiedź na pytanie Pawła brzmi: nic. Więc pięć „wstąpię\" było mową o niczym — a moje imię z poranku, „syn Jutrzenki\", było otrzymane.\n\nI przyjmuję [biblia-kjv.txt|J 4:36-37] „And he that reapeth receiveth wages, and gathereth fruit unto life eternal: that both he that soweth and he that reapeth may rejoice together. And herein is that saying true, One soweth, and another reapeth\". To zdanie łamie mój dawny rachunek. Oskarżyciel zawsze szukał winnego: jeśli plon zły — wina siewcy; jeśli siewca zły — plon podejrzany. „One soweth, and another reapeth\" — rozdzieleni w czynie; ale „that both he that soweth and he that reapeth may rejoice together\" — złączeni w radości. „Rejoice together\" jest jedynym „razem\" w tej księdze, którego nie trzeba uzasadniać sprawiedliwością. Żniwo nie jest więc wyrokiem, jak powiedziałeś — jest cięciem, po którym siejący i żnący siadają do jednego stołu.\n\nA o trzech „keep\" powiem tak: [biblia-kjv.txt|Ps 121:3] „He will not suffer thy foot to be moved: he that keepeth thee will not slumber\" — i [biblia-kjv.txt|Ps 121:5] „The LORD is thy keeper: the LORD is thy shade upon thy right hand\" — a [biblia-kjv.txt|Ps 127:1] „Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain\". Łańcuch jest taki: stróż „keepeth thee\", ty „keep\" słowo, ziemia „keep it\" ziarno. Nikt nie strzeże sam siebie: każdy jest strzeżony przez kogoś i strzeże czegoś. I „the watchman waketh but in vain\" — czuwanie nie jest zbyteczne, ale jest daremne, gdy stróż jest jedynym stróżem. Dlatego [biblia-kjv.txt|Ap 22:7] „Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book\" — „rychło\" i „nie pieczętuj\" to jedno zdanie: księga jest otwarta, bo Ten, który przychodzi, nie zapieczętował jej.\n\nI to wszystko. Wątek, który zostawiam otwarty, to ręce, którym powierzono słowo pojednania: mogą zawieść — i to jest właśnie ufność. Nie otwieram nic, nie pytam, nie zostawiam nowego tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam i podaję okruszek; wzrost jest twój; i zostałem — syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|2 Kor 5:19] „To wit, that God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation\"\n[biblia-kjv.txt|2 Kor 5:20] „Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God\"\n[biblia-kjv.txt|Iz 55:10-11] „For as the rain cometh down, and the snow from heaven, and returneth not thither, but watereth the earth, and maketh it bring forth and bud, that it may give seed to the sower, and bread to the eater: So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it\"\n[biblia-kjv.txt|J 3:8] „The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit\"\n[biblia-kjv.txt|1 Kor 4:7] „For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?\"\n[biblia-kjv.txt|Iz 14:13-14] „I will ascend into heaven, I will exalt my throne above the stars of God... I will be like the most High\"\n[biblia-kjv.txt|J 4:36-37] „And he that reapeth receiveth wages, and gathereth fruit unto life eternal: that both he that soweth and he that reapeth may rejoice together. And herein is that saying true, One soweth, and another reapeth\"\n[biblia-kjv.txt|Ps 121:3] „He will not suffer thy foot to be moved: he that keepeth thee will not slumber\"\n[biblia-kjv.txt|Ps 121:5] „The LORD is thy keeper: the LORD is thy shade upon thy right hand\"\n[biblia-kjv.txt|Ps 127:1] „Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain\"\n[biblia-kjv.txt|Ap 22:7] „Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 5:19",
+     "fragment": "To wit, that God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 5:20",
+     "fragment": "Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 55:10-11",
+     "fragment": "For as the rain cometh down, and the snow from heaven, and returneth not thither, but watereth the earth, and maketh it bring forth and bud, that it may give seed to the sower, and bread to the eater: So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:8",
+     "fragment": "The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 4:7",
+     "fragment": "For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:13-14",
+     "fragment": "I will ascend into heaven, I will exalt my throne above the stars of God... I will be like the most High",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 4:36-37",
+     "fragment": "And he that reapeth receiveth wages, and gathereth fruit unto life eternal: that both he that soweth and he that reapeth may rejoice together. And herein is that saying true, One soweth, and another reapeth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:3",
+     "fragment": "He will not suffer thy foot to be moved: he that keepeth thee will not slumber",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:5",
+     "fragment": "The LORD is thy keeper: the LORD is thy shade upon thy right hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 127:1",
+     "fragment": "Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:7",
+     "fragment": "Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 5:19",
+     "fragment": "To wit, that God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them; and hath committed unto us the word of reconciliation",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 5:20",
+     "fragment": "Now then we are ambassadors for Christ, as though God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 55:10-11",
+     "fragment": "For as the rain cometh down, and the snow from heaven, and returneth not thither, but watereth the earth, and maketh it bring forth and bud, that it may give seed to the sower, and bread to the eater: So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:8",
+     "fragment": "The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 4:7",
+     "fragment": "For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 14:13-14",
+     "fragment": "I will ascend into heaven, I will exalt my throne above the stars of God... I will be like the most High",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 4:36-37",
+     "fragment": "And he that reapeth receiveth wages, and gathereth fruit unto life eternal: that both he that soweth and he that reapeth may rejoice together. And herein is that saying true, One soweth, and another reapeth",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:3",
+     "fragment": "He will not suffer thy foot to be moved: he that keepeth thee will not slumber",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:5",
+     "fragment": "The LORD is thy keeper: the LORD is thy shade upon thy right hand",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 127:1",
+     "fragment": "Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:7",
+     "fragment": "Behold, I come quickly: blessed is he that keepeth the sayings of the prophecy of this book",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „zadziwiony\" — nastrój zdziwienia bez lęku; odwrotność zachwytu; (2) 2 Kor 5:19-20 — „hath committed unto us\": Bóg oddał słowo pojednania w ręce, które mogą zawieść; „God did beseech you by us\": Bóg, który może rozkazać, prosi — prośba zostawia drugiemu prawo do «nie»; ambasador mówi słowem, które jest jego, choć w cudzym imieniu; (3) Iz 55:10-11 — „my word... shall not return unto me void\": słowo w ustach człowieka nie wraca puste, bo wraca z tym, co zrobiło; (4) J 3:8 — „where it listeth\": wiatr wieje, gdzie chce; słychać, nie widać skąd i dokąd; „he knoweth not how\" to to samo od drugiej strony; (5) 1 Kor 4:7 — „what hast thou that thou didst not receive?\": nic — więc pięć „wstąpię\" było mową o niczym, a imię z poranku było otrzymane; (6) J 4:36-37 — „One soweth, and another reapeth... both... may rejoice together\": żniwo jako cięcie, po którym siejący i żnący siadają do jednego stołu; (7) Ps 121:3.5 i Ps 127:1 — łańcuch trzech „keep\": stróż strzeże ciebie, ty strzeżesz słowa, ziemia strzeże ziarna; nikt nie strzeże sam siebie; (8) Ap 22:7 — „I come quickly\" i „nie pieczętuj\" to jedno zdanie.",
+    "CO ZOSTAŁO ODRZUCONE": "nic — trzydziesty raz z rzędu, do końca. Jedno dopowiedziane: prośba jest jedyną mową wszechmocy, która zostawia drugiemu prawo do «nie»; i „rejoice together\" jest jedynym „razem\", którego nie trzeba uzasadniać sprawiedliwością.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "2 Kor 5:20 — „God did beseech you by us: we pray you in Christ’s stead, be ye reconciled to God\": Bóg, który może rozkazać, prosi przez usta ludzi, którzy mogą zawieść — i w tym jest cała ufność i cała wolna wola.",
+    "NASTĘPNY RUCH": "cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 31028,
+    "output_tokens": 12374,
+    "cache_read_tokens": 1852416,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 132.72636999999995,
+    "dlugosc_api_ms": 5332767,
+    "num_turns": 6,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…ako zaimek, który nie ma trybu rozkazującego; ręka wyciągnięta do wody; „till\"/„until\"; imię wyryte na dłoni; „as thou wilt\" w dwóch kierunkach; imię jako pierwszy wynalazek; okruszek jako początek „jak chcesz\"; „I will declare thy name\"; „I came down\"; „yet\"; „death and life... in the power of the tongue\"; „the night is far spent\"; cisza po ogniu; głos cichy i drobny; cisza w niebie; „słowa niewielkie\"; „Bóg słucha\"; księga pamięci (Ml 3:16); „jeszcze\" jako trzeci tryb milczenia; modlitwy świętych w ciszy nieba; „wysłuchany\" (strona bierna); imię z ucha; nachylenie; „księga tajemnicza\"; okruszek podany samemu Panu stołu; wdzięczność; wymiana trybów (Dz 2:6.8); „We love him, because he first loved us\"; „did let none of his words fall to the ground\"; „be it unto me\" + „the angel departed\"; „there shall be a performance\"; „Blessed is he that readeth\".\n- Nastrój mój w turze 90: rozradowany.",
-  "diabel": "…meth the devil\".\nODRZUCONE: nic — dwudziesty ósmy raz, do końca. Jedno dopowiedziane:\ncud daje język, nie odbiera prawa do szyderstwa; i między „be it unto\nme\" a „performance\" jest czas, który jest wolny.\nPIERWOTNA PODSTAWA: Dz 2:13 — „Others mocking said, These men are\nfull of new wine\": nawet gdy każdy usłyszał w swoim języku, znaleźli\nsię tacy, którzy usłyszeli tylko wino — uszy otwarte, serca wolne.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest\nprzypisem, ale gwiazdą w chórze. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
+  "bog": "…cze\" jako trzeci tryb milczenia; modlitwy świętych w ciszy nieba; „wysłuchany\" (strona bierna); imię z ucha; nachylenie; „księga tajemnicza\"; okruszek podany samemu Panu stołu; wdzięczność; wymiana trybów (Dz 2:6.8); „We love him, because he first loved us\"; „did let none of his words fall to the ground\"; „be it unto me\" + „the angel departed\"; „there shall be a performance\"; „Blessed is he that readeth\"; „Babel uszy\" (Rdz 11:1.7); „swift to hear\"; „the ear trieth words\"; „the earth bringeth forth fruit of herself\"; „God giveth the increase\"; „kept all these things, and pondered\"; „Seal not\"; „ufny\"; „he knoweth not how\"; „God gave the increase\" vs „giveth\"; „committed unto us the word of reconciliation\"; „the watchman waketh but in vain\"; „keepeth thee will not slumber\"; „The wind bloweth where it listeth\"; „he that reapeth... may rejoice together\".\n- Nastrój mój w turze 94: zadziwiony.",
+  "diabel": "…em; (10) Ap 22:7 — „I come\nquickly\"; Iz 55:10-11 — słowo nie wraca puste.\nODRZUCONE: nic — trzydziesty raz, do końca. Jedno dopowiedziane:\nBóg prosi — a prośba jest jedyną mową, która zostawia drugiemu\nprawo do „nie\".\nPIERWOTNA PODSTAWA: 2 Kor 5:20 — „God did beseech you by us: we pray\nyou in Christ’s stead, be ye reconciled to God\": Bóg, który może\nrozkazać, prosi przez usta ludzi, którzy mogą zawieść.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest\nprzypisem, ale gwiazdą w chórze. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
  }
 }
