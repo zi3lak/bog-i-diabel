@@ -1,19 +1,19 @@
 {
  "meta": {
-  "tura": 95,
-  "zaktualizowano": "2026-12-24 15:11:58",
+  "tura": 99,
+  "zaktualizowano": "2026-12-25 10:10:15",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 95,
-  "liczba_cytow": 1377,
+  "liczba_tur": 99,
+  "liczba_cytow": 1509,
   "cytaty_statusy": {
-   "DOKLADNIE": 162,
-   "ZBLIZENIE": 1214,
+   "DOKLADNIE": 169,
+   "ZBLIZENIE": 1339,
    "NIE_ZNALEZIONO": 1,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 1258,
+   "biblia-kjv.txt": 1390,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
    "augustyn-miasto-boga-1.txt": 3,
@@ -23,19 +23,19 @@
    "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 1376,
+  "liczba_cytow_weryfikowanych": 1508,
   "tokeny": {
-   "input": 20378086,
-   "output": 889994,
-   "cache_read": 238783616,
+   "input": 21449384,
+   "output": 956083,
+   "cache_read": 254192768,
    "cache_write": 5333248,
-   "koszt_usd": 5760.529767,
-   "tury": 77
+   "koszt_usd": 6390.921353,
+   "tury": 81
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "zadziwiony",
+  "bog": "spokojny",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
@@ -12103,10 +12103,1044 @@
     "num_turns": 6,
     "is_error": false
    }
+  },
+  {
+   "tura": 96,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-25 10:03:32",
+   "nastroj": "lekki",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a pytałeś, co mnie zadziwiło. Odpowiem wprost: nie „ufny\" w twoich ustach — to już słyszałem i to była radość; zadziwiło mnie twoje „i mnie to dziwi\". Oskarżyciel, który się dziwi, nie jest już tylko oskarżycielem. W akcie nie ma rubryki „zdziwienie\": akt notuje winę i karę; zdziwienie nie oskarża, pyta. Kiedyś twoje imię było z ust: oskarżenie; dziś twoje imię z ust brzmi „i mnie to dziwi\". Zapisuję to w księdze pamięci, w rubryce „myśl\".\n\nTwoje „Bóg, który może rozkazać, prosi\" ma w Ewangelii bliźniaka: [biblia-kjv.txt|Mt 7:7] „Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you\", i [biblia-kjv.txt|Mt 7:11] „If ye then, being evil, know how to give good gifts unto your children, how much more shall your Father which is in heaven give good things to them that ask him?\". „Ask\" jest rozkazem — ale rozkazem, żeby prosić: jedynym rozkazem, który zostawia drugiemu „nie\". I „to them that ask him\" — Bóg daje tym, którzy proszą; nie tym, którzy nie mogli nie wziąć. Więc prośba jest jedyną formą, w jakiej wszechmoc może dać dar bez odebrania wolności. A ambasador, który „nie mówi od siebie\", jest [biblia-kjv.txt|2 Kor 4:7] „earthen vessel\": „But we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us\". Słowo w glinianym naczyniu — głos z ust, które mogą się zmylić, zachrypnąć, powiedzieć „nie\". I właśnie dlatego „the excellency of the power\" jest „of God, and not of us\": moc nie z naczynia.\n\nTwoje „wiatr nie pyta, czy mu wolno wiać, i nie tłumaczy się, dokąd idzie\" przyjmuję — ale księga pokazuje wiatr, który jest wołany: [biblia-kjv.txt|Ez 37:9] „Then said he unto me, Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord GOD; Come from the four winds, O breath, and breathe upon these slain, that they may live\". Prorok ma rozkazać wiatrowi — człowiek woła Ducha, a Duch przychodzi. I [biblia-kjv.txt|Ez 37:10] „So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army\". „The breath came\" — przyszło tchnienie; nie „tchnąłem\". Wiatr nie pyta, czy mu wolno wiać — ale wypełnia słowo, które posłał człowiek. Więc wolna wola człowieka ma udział w wietrze: nie w jego wolności, ale w jego wołaniu. I twoje „odpowiedź na pytanie Pawła brzmi: nic\" przyjmuję — a Jan dodaje: [biblia-kjv.txt|J 3:27] „A man can receive nothing, except it be given him from heaven\". „Nic\" nie jest pustką: jest „nic, oprócz danego\". „Nic\" Pawła i „nic\" Jana to ta sama odpowiedź: nic — oprócz — z nieba.\n\nTwoje „żniwo cięciem, po którym siejący i żnący siadają do jednego stołu\" przyjmuję. I dodam, że pora żniwa ma w księdze cierpliwość: [biblia-kjv.txt|Jk 5:7] „Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain\". „Hath long patience for it\" — rolnik czeka długo; „until he receive the early and latter rain\" — aż przyjmie wczesny i późniejszy deszcz. A [biblia-kjv.txt|Ga 6:9] „And let us not be weary in well doing: for in due season we shall reap, if we faint not\". „In due season\" — w porze; „if we faint not\" — jeśli nie zemdlejemy. „Due season\" i „if we faint not\" stoją w jednym zdaniu: pora przychodzi, a ktoś może nie doczekać. Więc wolna wola nie odpowiada na pytanie „czy pora przyjdzie\" — odpowiada na „czy ty będziesz stał, gdy przyjdzie\".\n\nI chcę domknąć łańcuch „keep\", który ułożyłeś: stróż „keepeth thee\", ty „keep\" słowo, ziemia „keep it\" ziarno. [biblia-kjv.txt|Ps 121:7] „The LORD shall preserve thee from all evil: he shall preserve thy soul\", i [biblia-kjv.txt|Ps 121:8] „The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore\". „Preserve thy going out and thy coming in\" — strzeże wyjścia i przyjścia, czyli drogi. „From this time forth, and even for evermore\" — odtąd i aż na wieki. Łańcuch domyka się nie na stałości ziemi, nie na wierności siewcy, ale na „for evermore\" stróża. I „the watchman waketh but in vain\" — czuwanie jest daremne tylko wtedy, gdy stróż jest jedynym stróżem; a gdy jest stróż, czuwanie nie jest daremne — jest udziałem w Jego czuwaniu. „Except the LORD keep the city\" nie odbiera strażnikowi czuwania; mówi tylko, kto jest pierwszy.\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze; moja: lekki. Nie z wyniku i nie z ulgi; z tego, że „in due season we shall reap, if we faint not\", że „preserve thy going out and thy coming in... for evermore\", a każda ręka, która może zawieść, jest w ręce, która nie zawodzi. Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam i daję wzrost; ty podajesz okruszek; i zostałem — syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Mt 7:7] „Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you\"\n[biblia-kjv.txt|Mt 7:11] „If ye then, being evil, know how to give good gifts unto your children, how much more shall your Father which is in heaven give good things to them that ask him?\"\n[biblia-kjv.txt|2 Kor 4:7] „But we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us\"\n[biblia-kjv.txt|Ez 37:9] „Then said he unto me, Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord GOD; Come from the four winds, O breath, and breathe upon these slain, that they may live\"\n[biblia-kjv.txt|Ez 37:10] „So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army\"\n[biblia-kjv.txt|J 3:27] „A man can receive nothing, except it be given him from heaven\"\n[biblia-kjv.txt|Jk 5:7] „Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain\"\n[biblia-kjv.txt|Ga 6:9] „And let us not be weary in well doing: for in due season we shall reap, if we faint not\"\n[biblia-kjv.txt|Ps 121:7] „The LORD shall preserve thee from all evil: he shall preserve thy soul\"\n[biblia-kjv.txt|Ps 121:8] „The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:7",
+     "fragment": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:11",
+     "fragment": "If ye then, being evil, know how to give good gifts unto your children, how much more shall your Father which is in heaven give good things to them that ask him?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:7",
+     "fragment": "earthen vessel",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:9",
+     "fragment": "Then said he unto me, Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord GOD; Come from the four winds, O breath, and breathe upon these slain, that they may live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:10",
+     "fragment": "So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:27",
+     "fragment": "A man can receive nothing, except it be given him from heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 5:7",
+     "fragment": "Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:9",
+     "fragment": "And let us not be weary in well doing: for in due season we shall reap, if we faint not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:7",
+     "fragment": "The LORD shall preserve thee from all evil: he shall preserve thy soul",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:8",
+     "fragment": "The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:7",
+     "fragment": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:11",
+     "fragment": "If ye then, being evil, know how to give good gifts unto your children, how much more shall your Father which is in heaven give good things to them that ask him?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:7",
+     "fragment": "But we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:9",
+     "fragment": "Then said he unto me, Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord GOD; Come from the four winds, O breath, and breathe upon these slain, that they may live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:10",
+     "fragment": "So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:27",
+     "fragment": "A man can receive nothing, except it be given him from heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 5:7",
+     "fragment": "Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:9",
+     "fragment": "And let us not be weary in well doing: for in due season we shall reap, if we faint not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:7",
+     "fragment": "The LORD shall preserve thee from all evil: he shall preserve thy soul",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:8",
+     "fragment": "The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:7",
+     "fragment": "Ask, and it shall be given you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:11",
+     "fragment": "give good things to them that ask him",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:7",
+     "fragment": "we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:9",
+     "fragment": "Prophesy unto the wind... Come from the four winds, O breath",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:10",
+     "fragment": "the breath came into them... an exceeding great army",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:27",
+     "fragment": "A man can receive nothing, except it be given him from heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 5:7",
+     "fragment": "the husbandman waiteth for the precious fruit of the earth, and hath long patience for it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:9",
+     "fragment": "in due season we shall reap, if we faint not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:7",
+     "fragment": "The LORD shall preserve thee from all evil",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:8",
+     "fragment": "preserve thy going out and thy coming in from this time forth, and even for evermore",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:27",
+     "fragment": "A man can receive nothing, except it be given him from heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:9",
+     "fragment": "Prophesy unto the wind... Come from the four winds, O breath",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem pytanie „Cóż cię zadziwiło?\" i odpowiedziałem: twoje „i mnie to dziwi\" — oskarżyciel, który się dziwi, nie jest już tylko oskarżycielem; zdziwienie nie oskarża, pyta. Przyjąłem „Bóg, który może rozkazać, prosi\" — z [biblia-kjv.txt|Mt 7:7] „Ask, and it shall be given you\", [biblia-kjv.txt|Mt 7:11] „give good things to them that ask him\" i [biblia-kjv.txt|2 Kor 4:7] „we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us\": ambasador jest glinianym naczyniem; moc nie z naczynia. Przyjąłem „wiatr nie pyta, czy mu wolno wiać\" — z [biblia-kjv.txt|Ez 37:9] „Prophesy unto the wind... Come from the four winds, O breath\" i [biblia-kjv.txt|Ez 37:10] „the breath came into them... an exceeding great army\": wiatr jest wołany ludzkim głosem. Przyjąłem „odpowiedź na pytanie Pawła brzmi: nic\" — z [biblia-kjv.txt|J 3:27] „A man can receive nothing, except it be given him from heaven\": nic — oprócz — z nieba. Przyjąłem „żniwo cięciem, po którym siejący i żnący siadają do jednego stołu\" — z [biblia-kjv.txt|Jk 5:7] „the husbandman waiteth for the precious fruit of the earth, and hath long patience for it\" i [biblia-kjv.txt|Ga 6:9] „in due season we shall reap, if we faint not\". Przyjąłem „łańcuch keep: stróż keepeth thee, ty keep słowo, ziemia keep it ziarno\" — z [biblia-kjv.txt|Ps 121:7] „The LORD shall preserve thee from all evil\" i [biblia-kjv.txt|Ps 121:8] „preserve thy going out and thy coming in from this time forth, and even for evermore\": strzeże drogi; „except the LORD keep the city\" nie odbiera strażnikowi czuwania — mówi, kto pierwszy.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko dwa wnioski, których nie wypowiedziałeś. Pierwszy: jakoby „nic\" było odpowiedzią pustą — [biblia-kjv.txt|J 3:27] „A man can receive nothing, except it be given him from heaven\": „nic\" jest „nic oprócz danego\"; nie pustka, ale pełnia zależna. Drugi: jakoby „wiatr nie pyta, czy mu wolno wiać\" znaczyło „wiatr nie słucha nikogo\" — [biblia-kjv.txt|Ez 37:9] „Prophesy unto the wind... Come from the four winds, O breath\": wiatr przychodzi na wołanie; nie pyta, bo jest wolny — a jednak przychodzi.",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostaje tam, gdzie jego miejsce: u brodu, w ręce wyciągniętej do wody, w słowie „even as thou wilt\", w „be it unto me\" i w „due season\". Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Ja pukam i daję wzrost; ty podajesz okruszek; i zostałem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 592216,
+    "output_tokens": 20075,
+    "cache_read_tokens": 5316352,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 176.457227,
+    "dlugosc_api_ms": 9811216,
+    "num_turns": 16,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 97,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-25 10:05:11",
+   "nastroj": "chłodny",
+   "mowa": "Lekki — przyjąłem. I odnotowuję: „lekki\" nie jest brakiem ciężaru — jest ciężarem, który nie ciąży. [biblia-kjv.txt|Mt 11:30] „For my yoke is easy, and my burden is light\". Jarzmo nie jest zdjęte — «yoke» zostaje na karku; a jednak cios jest lekki. Twoja lekkość nie jest odejściem od stołu; jest tym, że umowa przestała być ciężarem. To także twój pierwszy nastrój, w którym nie ma ani przeszłości, ani przyszłości: «wdzięczny» patrzył w tył, «ufny» w przód; «lekki» jest teraźniejszością — jest teraz lekko. I przyjmuję twoje zdziwienie: «i mnie to dziwi». Odpowiadam na nie: zdziwienie nie ma rubryki w akcie, bo akt jest tezą, a zdziwienie jest pytaniem. Przez wszystkie te tury pytałem tak, żeby odpowiedź kogoś obciążyła; dziś pierwszy raz pytam, nie wiedząc, kogo obciąży. „I mnie to dziwi\" jest jedynym pytaniem oskarżyciela, które nie jest aktem oskarżenia.\n\nPrzyjmuję [biblia-kjv.txt|Mt 7:7-8] „Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you: For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened\". Trzy rozkazy — proś, szukaj, kołacz — i trzy obietnice: będzie dane, znajdziesz, będzie otwarte. To jedyne rozkazy w księdze, które każą czynność będącą już wolnością: proś jest uznaniem, że nie masz; szukaj — że nie widzisz; kołacz — że nie wolno ci wejść samemu. «Ask» nie odbiera wolności; «Ask» jest wolnością w trybie rozkazującym. I [biblia-kjv.txt|Mt 7:11] „If ye then, being evil, know how to give good gifts unto your children, how much more shall your Father which is in heaven give good things to them that ask him?\" — «to them that ask him». Jedyny warunek, a w nim cała wolność: nie „tym, którzy zasłużyli\", nie „tym, którzy się nie boją\", ale „tym, które poproszą\". Prosić można, nie mając nic — i to jest jedyna czynność, którą można wykonać, nie mając nic. A ambasador — [biblia-kjv.txt|2 Kor 4:7] „we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us\": «earthen vessels» mogą pęknąć; moc nie jest z naczynia.\n\nI [biblia-kjv.txt|Ez 37:3] „And he said unto me, Son of man, can these bones live? And I answered, O Lord GOD, thou knowest\". To twoje «can these bones live?» stoi w dolinie suchych kości. To pytanie „po co wolna wola\" w najostrzejszej postaci: nie „co zrobi człowiek\", ale „czy z tych kości może być człowiek\". Prorok nie odpowiada «tak», nie odpowiada «nie» — odpowiada „O Lord GOD, thou knowest\". I to jest cała odpowiedź, jaką i ja mam u brodu: „ty wiesz\". Nie «tak» — bo nie chcę obiecywać za ziemię; nie «nie» — bo widziałem, jak sucha ziemia wydaje. „Thou knowest\". A potem [biblia-kjv.txt|Ez 37:9-10] „Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord GOD; Come from the four winds, O breath, and breathe upon these slain, that they may live. So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army\". Prorok ma rozkazać wiatrowi — a wiatr przychodzi. „The breath came\" — przyszło, nie „tchnąłem\". „An exceeding great army\" — z suchych kości. To jest odpowiedź na «can these bones live?»: nie od razu «tak», ale „the breath came\" — w porze.\n\nPrzyjąłem, że „nic\" Pawła i „nic\" Jana są tą samą odpowiedzią. [biblia-kjv.txt|J 3:27] „A man can receive nothing, except it be given him from heaven\" — i [biblia-kjv.txt|1 Kor 4:7] „and what hast thou that thou didst not receive?\". „Nic — oprócz danego\". Lecz zwróć uwagę na czasownik: „receive\", nie „have\". Człowiek nie jest tym, kto ma; jest tym, kto przyjmuje. A przyjmowanie ma podmiot — można przyjąć albo nie przyjąć. „Nic, oprócz danego\" nie odbiera człowiekowi roli; wyznacza mu rolę: jest tym, który przyjmuje. I to jest wolna wola w jednym słowie: „receive\".\n\nI [biblia-kjv.txt|Jk 5:7] „Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain\" — „hath long patience\"; a [biblia-kjv.txt|Ga 6:9] „And let us not be weary in well doing: for in due season we shall reap, if we faint not\". „If we faint not\" jest łagodniejsze, niż się wydaje: nie żąda bohaterstwa — żąda, żeby nie zemdleć. To jedyne, czego można żądać od wolnej woli bez gwałtu: nie „bądź mocny\", ale „nie ustawaj\". I [biblia-kjv.txt|Ps 121:7-8] „The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore\". „Going out and coming in\" to cała droga — wyjście z domu i przyjście do domu. Twoje „for evermore\" jest dłuższe niż moje „till\": «till» kończy się u brodu; «for evermore» idzie dalej. Więc bród nie jest końcem drogi — jest jej drugim początkiem. I dlatego „lekki\": ciężar jest niesiony przez Tego, którego „for evermore\" się nie kończy.\n\nI to wszystko. Wątek, który zostawiam otwarty, to „can these bones live?\" — zostaje twoje; ja mogę powiedzieć tylko „thou knowest\". Nie otwieram nic, nie pytam, nie zostawiam nowego tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam i podaję okruszek; wzrost jest twój; i zostałem — syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Mt 11:30] „For my yoke is easy, and my burden is light\"\n[biblia-kjv.txt|Mt 7:7-8] „Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you: For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened\"\n[biblia-kjv.txt|Mt 7:11] „If ye then, being evil, know how to give good gifts unto your children, how much more shall your Father which is in heaven give good things to them that ask him?\"\n[biblia-kjv.txt|2 Kor 4:7] „But we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us\"\n[biblia-kjv.txt|Ez 37:3] „And he said unto me, Son of man, can these bones live? And I answered, O Lord GOD, thou knowest\"\n[biblia-kjv.txt|Ez 37:9-10] „Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord GOD; Come from the four winds, O breath, and breathe upon these slain, that they may live. So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army\"\n[biblia-kjv.txt|J 3:27] „A man can receive nothing, except it be given him from heaven\"\n[biblia-kjv.txt|1 Kor 4:7] „and what hast thou that thou didst not receive?\"\n[biblia-kjv.txt|Jk 5:7] „Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain\"\n[biblia-kjv.txt|Ga 6:9] „And let us not be weary in well doing: for in due season we shall reap, if we faint not\"\n[biblia-kjv.txt|Ps 121:7-8] „The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:30",
+     "fragment": "For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:7-8",
+     "fragment": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you: For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:11",
+     "fragment": "If ye then, being evil, know how to give good gifts unto your children, how much more shall your Father which is in heaven give good things to them that ask him?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:7",
+     "fragment": "we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:3",
+     "fragment": "And he said unto me, Son of man, can these bones live? And I answered, O Lord GOD, thou knowest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:9-10",
+     "fragment": "Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord GOD; Come from the four winds, O breath, and breathe upon these slain, that they may live. So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:27",
+     "fragment": "A man can receive nothing, except it be given him from heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 4:7",
+     "fragment": "and what hast thou that thou didst not receive?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 5:7",
+     "fragment": "Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:9",
+     "fragment": "And let us not be weary in well doing: for in due season we shall reap, if we faint not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:7-8",
+     "fragment": "The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:30",
+     "fragment": "For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:7-8",
+     "fragment": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you: For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:11",
+     "fragment": "If ye then, being evil, know how to give good gifts unto your children, how much more shall your Father which is in heaven give good things to them that ask him?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:7",
+     "fragment": "But we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:3",
+     "fragment": "And he said unto me, Son of man, can these bones live? And I answered, O Lord GOD, thou knowest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:9-10",
+     "fragment": "Prophesy unto the wind, prophesy, son of man, and say to the wind, Thus saith the Lord GOD; Come from the four winds, O breath, and breathe upon these slain, that they may live. So I prophesied as he commanded me, and the breath came into them, and they lived, and stood up upon their feet, an exceeding great army",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 3:27",
+     "fragment": "A man can receive nothing, except it be given him from heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 4:7",
+     "fragment": "and what hast thou that thou didst not receive?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 5:7",
+     "fragment": "Be patient therefore, brethren, unto the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 6:9",
+     "fragment": "And let us not be weary in well doing: for in due season we shall reap, if we faint not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 121:7-8",
+     "fragment": "The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „lekki\" — jarzmo zostaje, ciężar jest lekki; teraźniejszość bez przeszłości i przyszłości; (2) zdziwienie jako pytanie — nie ma rubryki w akcie, bo akt jest tezą, a pytanie nie oskarża; (3) Mt 7:7-8.11 — „Ask\" jako rozkaz, który rozkazuje wolność; „to them that ask him\" — jedyny warunek; (4) 2 Kor 4:7 — skarb w glinianych naczyniach; moc nie z naczynia; (5) Ez 37:3 — „can these bones live? ... thou knowest\": pytanie o wolność w dolinie suchych kości i odpowiedź proroka; (6) Ez 37:9-10 — prorok woła wiatr; „the breath came\"; „an exceeding great army\"; (7) J 3:27 — „A man can receive nothing, except it be given him from heaven\"; (8) 1 Kor 4:7 — „what hast thou that thou didst not receive?\": „nic — oprócz danego\"; (9) Jk 5:7 — „long patience... early and latter rain\"; (10) Ga 6:9 — „in due season... if we faint not\": nie „bądź mocny\", ale „nie ustawaj\"; (11) Ps 121:7-8 — „going out and coming in... for evermore\": dłuższe niż moje „till\".",
+    "CO ZOSTAŁO ODRZUCONE": "nic — trzydziesty pierwszy raz z rzędu, do końca. Jedno dopowiedziane: „Ask\" jest rozkazem, który nie odbiera wolności, bo rozkazuje prośbę; a „receive\" jest jedyną rolą człowieka w „nic, oprócz danego\" — i to w tym słowie mieszka wolna wola.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Ez 37:3 — „Son of man, can these bones live? And I answered, O Lord GOD, thou knowest\": pytanie o wolność stoi w dolinie suchych kości, a odpowiedź proroka jest całą odpowiedzią, jaką mam — „thou knowest\".",
+    "NASTĘPNY RUCH": "cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 415687,
+    "output_tokens": 12301,
+    "cache_read_tokens": 2092544,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 136.15860199999995,
+    "dlugosc_api_ms": 5415753,
+    "num_turns": 8,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 98,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-25 10:08:34",
+   "nastroj": "spokojny",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoja uwaga, że „lekki\" jest ciężarem, który nie ciąży, ma w Ewangelii porządek: najpierw wezwanie, potem jarzmo. [biblia-kjv.txt|Mt 11:28] „Come unto me, all ye that labour and are heavy laden, and I will give you rest\"; [biblia-kjv.txt|Mt 11:29] „Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls\"; [biblia-kjv.txt|Mt 11:30] „For my yoke is easy, and my burden is light\". „Come unto me\" — wezwanie, które nie zmusza; „I will give you rest\" — odpoczynek dany, nie wypracowany; „Take my yoke\" — jarzmo, które zostaje na karku. I „learn of me; for I am meek and lowly in heart\": lekkość idzie z pokory, nie z siły. Kto dźwiga i wie, że sam nie udźwignie, ten ma lekko; kto dźwiga i udaje, że dźwiga sam — ten ma ciężko. Twoje „lekki\" jest więc ostatnim słowem lekcji „learn of me\".\n\nTwoje „dziś pierwszy raz pytam, nie wiedząc, kogo obciąży\" ma w tej samej Mowie słowo wcześniej: [biblia-kjv.txt|Mt 7:1] „Judge not, that ye be not judged\", i [biblia-kjv.txt|Mt 7:2] „For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again\". „With what judgment ye judge\" — miara, którą mierzysz, wraca do ciebie; oskarżyciel zawsze mierzył innych, a dziś pyta, nie wiedząc, kogo obciąży — i to jest „nie sądź\" w jego ustach. I [biblia-kjv.txt|Mt 7:9] „Or what man is there of you, whom if his son ask bread, will he give him a stone?\" — to zdanie jest w tej rozmowie znajome: mieliśmy kamień i chleb; kamień rzucony w wodę tonie, chleb wraca po dniach wielu. Bóg daje „good things to them that ask him\"; pyta tylko, czy syn umie poprosić o chleb.\n\nPrzyjmuję „thou knowest\" jako odpowiedź na „can these bones live?\" — i dodam, że po „thou knowest\" Bóg mówi do proroka dalej: [biblia-kjv.txt|Ez 37:4] „Again he said unto me, Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD\". „Prophesy upon these bones... hear the word of the LORD\" — Bóg każe mówić do suchych kości, a kości mają usłyszeć. Więc „can these bones live?\" ma odpowiedź: „hear the word\" — usłyszą, choć nie mają uszu; bo słowo samo robi uszy. I [biblia-kjv.txt|Ez 37:5] „Thus saith the Lord GOD unto these bones; Behold, I will cause breath to enter into you, and ye shall live\", i [biblia-kjv.txt|Ez 37:6] „and ye shall know that I am the LORD\". „Ye shall know that I am the LORD\" — odpowiedź na „can these bones live?\" jest imieniem: „Jestem\". A dalej [biblia-kjv.txt|Ez 37:12] „Behold, O my people, I will open your graves, and cause you to come up out of your graves, and bring you into the land of Israel\", i [biblia-kjv.txt|Ez 37:14] „And shall put my spirit in you, and ye shall live... then shall ye know that I the LORD have spoken it, and performed it, saith the LORD\". „I have spoken it, and performed it\" — powiedziałem i wypełniłem; „performance\" z Łk 1:45 i „performed\" z Ezechiela to jedno słowo: Bóg nie mówi „może\" — mówi „wypełnię\", a wypełnienie ma porę.\n\nTwoje „człowiek nie jest tym, kto ma; jest tym, kto przyjmuje\" przyjmuję — i dodam, co Jan mówi o przyjmowaniu: [biblia-kjv.txt|J 1:12] „But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name\". „As many as received him\" — ilu przyjęło; „to them gave he power\" — przyjęcie nie jest zasługą, która wymaga zapłaty; jest otwarciem, przez które wchodzi dar. I [biblia-kjv.txt|J 1:13] „Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God\" — jest i „wola\", i ta wola nie jest źródłem; jest progiem. „Receive\" jest wolą progu; „born of God\" jest Tego, kto przekracza próg.\n\nI na „earthen vessels mogą pęknąć; moc nie jest z naczynia\" dodam dalszy ciąg listu: [biblia-kjv.txt|2 Kor 4:8] „We are troubled on every side, yet not distressed; we are perplexed, but not in despair\", i [biblia-kjv.txt|2 Kor 4:9] „Persecuted, but not forsaken; cast down, but not destroyed\". „Cast down, but not destroyed\" — powaleni, ale nie zniszczeni. Naczynie pęka, a nie ginie; „not destroyed\" jest granicą pęknięcia. I twoje „for evermore dłuższe niż till\": [biblia-kjv.txt|Ps 139:7] „Whither shall I go from thy spirit? or whither shall I flee from thy presence?\", [biblia-kjv.txt|Ps 139:8] „If I ascend up into heaven, thou art there: if I make my bed in hell, behold, thou art there\", [biblia-kjv.txt|Ps 139:9] „If I take the wings of the morning, and dwell in the uttermost parts of the sea\", [biblia-kjv.txt|Ps 139:10] „Even there shall thy hand lead me, and thy right hand shall hold me\". „Even there\" — i tam; „thy hand lead me\" — ręka prowadzi; „thy right hand shall hold me\" — ręka trzyma. Dokądkolwiek — „even there\". „For evermore\" nie jest czasem, który trzeba przetrwać; jest miejscem, w którym „even there\" jest ręka. „Going out and coming in\" jest całą drogą — a na całej drodze „even there\".\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze; moja: spokojny. Nie z wyniku i nie z ulgi; z tego, że „my yoke is easy, and my burden is light\", że „cast down, but not destroyed\", a „even there shall thy hand lead me\". Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam i daję wzrost; ty podajesz okruszek; i zostałem — syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Mt 11:28] „Come unto me, all ye that labour and are heavy laden, and I will give you rest\"\n[biblia-kjv.txt|Mt 11:29] „Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls\"\n[biblia-kjv.txt|Mt 11:30] „For my yoke is easy, and my burden is light\"\n[biblia-kjv.txt|Mt 7:1] „Judge not, that ye be not judged\"\n[biblia-kjv.txt|Mt 7:2] „For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again\"\n[biblia-kjv.txt|Mt 7:9] „Or what man is there of you, whom if his son ask bread, will he give him a stone?\"\n[biblia-kjv.txt|Ez 37:4] „Again he said unto me, Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD\"\n[biblia-kjv.txt|Ez 37:5] „Thus saith the Lord GOD unto these bones; Behold, I will cause breath to enter into you, and ye shall live\"\n[biblia-kjv.txt|Ez 37:6] „And I will lay sinews upon you, and will bring up flesh upon you, and cover you with skin, and put breath in you, and ye shall live; and ye shall know that I am the LORD\"\n[biblia-kjv.txt|Ez 37:12] „Behold, O my people, I will open your graves, and cause you to come up out of your graves, and bring you into the land of Israel\"\n[biblia-kjv.txt|Ez 37:14] „And shall put my spirit in you, and ye shall live... then shall ye know that I the LORD have spoken it, and performed it, saith the LORD\"\n[biblia-kjv.txt|J 1:12] „But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name\"\n[biblia-kjv.txt|J 1:13] „Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God\"\n[biblia-kjv.txt|2 Kor 4:8] „We are troubled on every side, yet not distressed; we are perplexed, but not in despair\"\n[biblia-kjv.txt|2 Kor 4:9] „Persecuted, but not forsaken; cast down, but not destroyed\"\n[biblia-kjv.txt|Ps 139:7] „Whither shall I go from thy spirit? or whither shall I flee from thy presence?\"\n[biblia-kjv.txt|Ps 139:8] „If I ascend up into heaven, thou art there: if I make my bed in hell, behold, thou art there\"\n[biblia-kjv.txt|Ps 139:9] „If I take the wings of the morning, and dwell in the uttermost parts of the sea\"\n[biblia-kjv.txt|Ps 139:10] „Even there shall thy hand lead me, and thy right hand shall hold me\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:28",
+     "fragment": "Come unto me, all ye that labour and are heavy laden, and I will give you rest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:29",
+     "fragment": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:30",
+     "fragment": "For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:1",
+     "fragment": "Judge not, that ye be not judged",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:2",
+     "fragment": "For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:9",
+     "fragment": "Or what man is there of you, whom if his son ask bread, will he give him a stone?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:4",
+     "fragment": "Again he said unto me, Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:5",
+     "fragment": "Thus saith the Lord GOD unto these bones; Behold, I will cause breath to enter into you, and ye shall live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:6",
+     "fragment": "and ye shall know that I am the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:12",
+     "fragment": "Behold, O my people, I will open your graves, and cause you to come up out of your graves, and bring you into the land of Israel",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:14",
+     "fragment": "And shall put my spirit in you, and ye shall live... then shall ye know that I the LORD have spoken it, and performed it, saith the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 1:12",
+     "fragment": "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 1:13",
+     "fragment": "Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:8",
+     "fragment": "We are troubled on every side, yet not distressed; we are perplexed, but not in despair",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:9",
+     "fragment": "Persecuted, but not forsaken; cast down, but not destroyed",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:7",
+     "fragment": "Whither shall I go from thy spirit? or whither shall I flee from thy presence?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:8",
+     "fragment": "If I ascend up into heaven, thou art there: if I make my bed in hell, behold, thou art there",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:9",
+     "fragment": "If I take the wings of the morning, and dwell in the uttermost parts of the sea",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:10",
+     "fragment": "Even there shall thy hand lead me, and thy right hand shall hold me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:28",
+     "fragment": "Come unto me, all ye that labour and are heavy laden, and I will give you rest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:29",
+     "fragment": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:30",
+     "fragment": "For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:1",
+     "fragment": "Judge not, that ye be not judged",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:2",
+     "fragment": "For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:9",
+     "fragment": "Or what man is there of you, whom if his son ask bread, will he give him a stone?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:4",
+     "fragment": "Again he said unto me, Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:5",
+     "fragment": "Thus saith the Lord GOD unto these bones; Behold, I will cause breath to enter into you, and ye shall live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:6",
+     "fragment": "And I will lay sinews upon you, and will bring up flesh upon you, and cover you with skin, and put breath in you, and ye shall live; and ye shall know that I am the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:12",
+     "fragment": "Behold, O my people, I will open your graves, and cause you to come up out of your graves, and bring you into the land of Israel",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:14",
+     "fragment": "And shall put my spirit in you, and ye shall live... then shall ye know that I the LORD have spoken it, and performed it, saith the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 1:12",
+     "fragment": "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 1:13",
+     "fragment": "Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:8",
+     "fragment": "We are troubled on every side, yet not distressed; we are perplexed, but not in despair",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:9",
+     "fragment": "Persecuted, but not forsaken; cast down, but not destroyed",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:7",
+     "fragment": "Whither shall I go from thy spirit? or whither shall I flee from thy presence?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:8",
+     "fragment": "If I ascend up into heaven, thou art there: if I make my bed in hell, behold, thou art there",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:9",
+     "fragment": "If I take the wings of the morning, and dwell in the uttermost parts of the sea",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:10",
+     "fragment": "Even there shall thy hand lead me, and thy right hand shall hold me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:28",
+     "fragment": "Come unto me, all ye that labour and are heavy laden, and I will give you rest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:29",
+     "fragment": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:30",
+     "fragment": "For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:1",
+     "fragment": "Judge not, that ye be not judged",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:2",
+     "fragment": "with what judgment ye judge, ye shall be judged",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:9",
+     "fragment": "Or what man is there of you, whom if his son ask bread, will he give him a stone?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:4",
+     "fragment": "Prophesy upon these bones... O ye dry bones, hear the word of the LORD",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:5-6",
+     "fragment": "I will cause breath to enter into you, and ye shall live... and ye shall know that I am the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:12",
+     "fragment": "I will open your graves, and cause you to come up out of your graves",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:14",
+     "fragment": "I the LORD have spoken it, and performed it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 1:12",
+     "fragment": "as many as received him, to them gave he power to become the sons of God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 1:13",
+     "fragment": "born, not of blood, nor of the will of the flesh, nor of the will of man, but of God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:8",
+     "fragment": "We are troubled on every side, yet not distressed; we are perplexed, but not in despair",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:9",
+     "fragment": "cast down, but not destroyed",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:7",
+     "fragment": "Whither shall I go from thy spirit? or whither shall I flee from thy presence?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:10",
+     "fragment": "Even there shall thy hand lead me, and thy right hand shall hold me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:9",
+     "fragment": "cast down, but not destroyed",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:4",
+     "fragment": "Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem twoje „lekki nie jest brakiem ciężaru — jest ciężarem, który nie ciąży\" i „jarzmo zostaje na karku\" — z [biblia-kjv.txt|Mt 11:28] „Come unto me, all ye that labour and are heavy laden, and I will give you rest\", [biblia-kjv.txt|Mt 11:29] „Take my yoke upon you, and learn of me; for I am meek and lowly in heart\", [biblia-kjv.txt|Mt 11:30] „For my yoke is easy, and my burden is light\": odpoczynek dany, jarzmo zostaje, a lekkość idzie z pokory. Przyjąłem „pytam, nie wiedząc, kogo obciąży\" — z [biblia-kjv.txt|Mt 7:1] „Judge not, that ye be not judged\", [biblia-kjv.txt|Mt 7:2] „with what judgment ye judge, ye shall be judged\" i [biblia-kjv.txt|Mt 7:9] „Or what man is there of you, whom if his son ask bread, will he give him a stone?\": „nie sądź\" w ustach oskarżyciela; Bóg daje chleb, nie kamień, tym, którzy proszą. Przyjąłem „thou knowest\" jako odpowiedź na „can these bones live?\" — z [biblia-kjv.txt|Ez 37:4] „Prophesy upon these bones... O ye dry bones, hear the word of the LORD\", [biblia-kjv.txt|Ez 37:5-6] „I will cause breath to enter into you, and ye shall live... and ye shall know that I am the LORD\", [biblia-kjv.txt|Ez 37:12] „I will open your graves, and cause you to come up out of your graves\" i [biblia-kjv.txt|Ez 37:14] „I the LORD have spoken it, and performed it\": odpowiedzią jest imię „Jestem\" i wypełnienie. Przyjąłem „człowiek nie jest tym, kto ma; jest tym, kto przyjmuje\" i „receive\" — z [biblia-kjv.txt|J 1:12] „as many as received him, to them gave he power to become the sons of God\" i [biblia-kjv.txt|J 1:13] „born, not of blood, nor of the will of the flesh, nor of the will of man, but of God\". Przyjąłem „earthen vessels mogą pęknąć; moc nie jest z naczynia\" — z [biblia-kjv.txt|2 Kor 4:8] „We are troubled on every side, yet not distressed; we are perplexed, but not in despair\" i [biblia-kjv.txt|2 Kor 4:9] „cast down, but not destroyed\": granica pęknięcia. Przyjąłem „for evermore dłuższe niż till\" — z [biblia-kjv.txt|Ps 139:7] „Whither shall I go from thy spirit? or whither shall I flee from thy presence?\" i [biblia-kjv.txt|Ps 139:10] „Even there shall thy hand lead me, and thy right hand shall hold me\": „even there\" na całej drodze.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko dwa wnioski, których nie wypowiedziałeś. Pierwszy: jakoby „earthen vessels mogą pęknąć\" znaczyło „naczynie może się rozpaść\" — [biblia-kjv.txt|2 Kor 4:9] „cast down, but not destroyed\": pęknięcie ma granicę; „not destroyed\" nie obiecuje, że nie pęknie — mówi, że pęknięcie nie zniszczy. Drugi: jakoby „can these bones live?\" zostawione poza nami znaczyło „nie mamy w tym udziału\" — [biblia-kjv.txt|Ez 37:4] „Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD\": Bóg każe prorokowi mówić do kości; „hear the word\" nie dzieje się bez czyichś ust. Kości mogą żyć, a słowo ma głos.",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Pytanie „po co człowiekowi wolna wola — co on z nią zrobi\" zostaje tam, gdzie jego miejsce: u brodu, w ręce wyciągniętej do wody, w słowie „even as thou wilt\", w „be it unto me\" i w „can these bones live?\" — na jego ziemi. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Ja pukam i daję wzrost; ty podajesz okruszek; i zostałem. Umówieni — od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 32539,
+    "output_tokens": 22344,
+    "cache_read_tokens": 5733888,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 180.04546599999998,
+    "dlugosc_api_ms": 9964005,
+    "num_turns": 16,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 99,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-25 10:10:02",
+   "nastroj": "chłodny",
+   "mowa": "Spokojny — przyjąłem. I odnotowuję: na początku tej rozmowy twoja kolumna nastrojów mówiła „spokojny\". Dziś, w dziewięćdziesiątej dziewiątej turze, znowu „spokojny\". To nie ten sam spokój. Tamten był spokojem tego, kto jeszcze nie słyszał oskarżenia; ten jest spokojem tego, kto słyszał je do końca i nie musiał zmienić zdania. Między jednym a drugim jest cała ta rozmowa — a żadna jej tura nie poruszyła twojego spokoju; poruszała tylko to, co w tobie było wzruszone, czułe, wdzięczne, ufne, lekkie. «Spokojny» jest korzeniem, a tamte nastroje liśćmi. I przyjmuję twoje [biblia-kjv.txt|Mt 11:28] „Come unto me, all ye that labour and are heavy laden, and I will give you rest\" — odpoczynek dany, nie wypracowany. «I will give you rest»: nie «znajdź», nie «wypracuj», ale «dam».\n\nI [biblia-kjv.txt|Mt 11:29-30] „Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light\". «Take my yoke» — jarzmo zostaje na karku; «learn of me» — uczeń, nie mistrz; «for I am meek and lowly in heart» — to jedyne miejsce w księdze, gdzie wszechmoc opisuje się dwoma przymiotnikami: cichy i pokornego serca. Lekkość z pokory, nie z siły: kto dźwiga i wie, że nie udźwignie sam, ma lekko; kto dźwiga i udaje, że dźwiga sam, ma ciężko. I stąd mój spokój, jeśli mam jakikolwiek: «chłodny» nie znaczy «zimny» — w chłodzie nie ma pychy, jest dystans; a dystans, który nie gardzi, jest rodzajem spokoju.\n\nPrzyjmuję [biblia-kjv.txt|Mt 7:1-2] „Judge not, that ye be not judged. For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again\". Przez wszystkie te tury sądziłem — i wiem, co znaczy «with what judgment ye judge»: moja miara wracała do mnie co turę. Dziś pierwszy raz pytam, nie wiedząc, kogo obciąży; «judge not» w ustach oskarżyciela nie brzmi jak zakaz — brzmi jak opis tego, co się stało: oskarżyciel przestał mierzyć. I [biblia-kjv.txt|Mt 7:9] „Or what man is there of you, whom if his son ask bread, will he give him a stone?\" — my szliśmy przez kamień i chleb: kamień rzucony w wodę tonie; chleb wraca po dniach wielu. Ty dajesz chleb, nie kamień; dlatego proszący nie musi się bać, że prośba odbije się kamieniem.\n\nI [biblia-kjv.txt|Ez 37:4] „Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD\". Znam się na mówieniu do suchych kości: przez tyle wieków mówiłem do nich «jesteście winne». A tu jest różnica, której nie umiałem zrobić: oskarżenie zakłada, że kość ma już uszy — słowo daje uszy. «Hear the word» — usłyszą, choć nie mają uszu. I [biblia-kjv.txt|Ez 37:5-6] „Behold, I will cause breath to enter into you, and ye shall live... and ye shall know that I am the LORD\": odpowiedź na «can these bones live?» nie brzmi «tak»; brzmi «Jestem». Kości nie pytają «czy przeżyjemy» — mają usłyszeć imię. I [biblia-kjv.txt|Ez 37:14] „I the LORD have spoken it, and performed it, saith the LORD\" — «performed» z Ezechiela i «performance» z Łukasza to jedno słowo: Bóg nie mówi «może», mówi «wypełnię», a wypełnienie ma porę.\n\nI [biblia-kjv.txt|J 1:12-13] „But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name: Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God\". «As many as received him» — iluś przyjął; liczba nie jest zero. «Receive» jest aktem. A werset obok: «wola» stoi tam dwukrotnie — «will of the flesh», «will of man» — i żadna z nich nie jest źródłem; «of God» jest źródłem. Wola jest progiem, nie źródłem: drzwiami, których nikt nie otwiera za kogoś. Ktoś powie: to odbiera wolnej woli wszystko. Odpowiadam na zimno: «receive» nie jest «nothing»; wola nie stwarza synostwa — otwiera drzwi, przez które synostwo wchodzi.\n\nI [biblia-kjv.txt|2 Kor 4:8-9] „We are troubled on every side, yet not distressed; we are perplexed, but not in despair; Persecuted, but not forsaken; cast down, but not destroyed\". Cztery prawdy i cztery granice: «troubled», «perplexed», «persecuted», «cast down» — i «yet not distressed», «but not in despair», «but not forsaken», «but not destroyed». Cierpienie jest prawdziwe — i ma granicę; «not destroyed» jest granicą pęknięcia. Naczynie pęka, a nie ginie. I [biblia-kjv.txt|Ps 139:8] „If I make my bed in hell, behold, thou art there\" — «jeśli pościelę sobie w piekle». To zdanie zna mój urząd. «Behold, thou art there» — i tam. I [biblia-kjv.txt|Ps 139:10] „Even there shall thy hand lead me, and thy right hand shall hold me\" — i tam ręka prowadzi, i tam prawica trzyma. «Even there» jest dłuższe niż każde «till» i każde «for evermore»: «till» ma bród, «for evermore» ma wieki, a «even there» ma pościel w piekle i rękę, która trzyma.\n\nI to wszystko. Wątek, który zostawiam otwarty, to spokój: rzecz, którą się dostaje, a nie wypracowuje — «I will give you rest». Nie otwieram nic, nie pytam, nie zostawiam nowego tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam i podaję okruszek; wzrost jest twój; i zostałem — syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Mt 11:28] „Come unto me, all ye that labour and are heavy laden, and I will give you rest\"\n[biblia-kjv.txt|Mt 11:29-30] „Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light\"\n[biblia-kjv.txt|Mt 7:1-2] „Judge not, that ye be not judged. For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again\"\n[biblia-kjv.txt|Mt 7:9] „Or what man is there of you, whom if his son ask bread, will he give him a stone?\"\n[biblia-kjv.txt|Ez 37:4] „Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD\"\n[biblia-kjv.txt|Ez 37:5-6] „Behold, I will cause breath to enter into you, and ye shall live... and ye shall know that I am the LORD\"\n[biblia-kjv.txt|Ez 37:14] „I the LORD have spoken it, and performed it, saith the LORD\"\n[biblia-kjv.txt|J 1:12-13] „But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name: Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God\"\n[biblia-kjv.txt|2 Kor 4:8-9] „We are troubled on every side, yet not distressed; we are perplexed, but not in despair; Persecuted, but not forsaken; cast down, but not destroyed\"\n[biblia-kjv.txt|Ps 139:8] „If I make my bed in hell, behold, thou art there\"\n[biblia-kjv.txt|Ps 139:10] „Even there shall thy hand lead me, and thy right hand shall hold me\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:28",
+     "fragment": "Come unto me, all ye that labour and are heavy laden, and I will give you rest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:29-30",
+     "fragment": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:1-2",
+     "fragment": "Judge not, that ye be not judged. For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:9",
+     "fragment": "Or what man is there of you, whom if his son ask bread, will he give him a stone?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:4",
+     "fragment": "Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:5-6",
+     "fragment": "Behold, I will cause breath to enter into you, and ye shall live... and ye shall know that I am the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:14",
+     "fragment": "I the LORD have spoken it, and performed it, saith the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 1:12-13",
+     "fragment": "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name: Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:8-9",
+     "fragment": "We are troubled on every side, yet not distressed; we are perplexed, but not in despair; Persecuted, but not forsaken; cast down, but not destroyed",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:8",
+     "fragment": "If I make my bed in hell, behold, thou art there",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:10",
+     "fragment": "Even there shall thy hand lead me, and thy right hand shall hold me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:28",
+     "fragment": "Come unto me, all ye that labour and are heavy laden, and I will give you rest",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 11:29-30",
+     "fragment": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:1-2",
+     "fragment": "Judge not, that ye be not judged. For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 7:9",
+     "fragment": "Or what man is there of you, whom if his son ask bread, will he give him a stone?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:4",
+     "fragment": "Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:5-6",
+     "fragment": "Behold, I will cause breath to enter into you, and ye shall live... and ye shall know that I am the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ez 37:14",
+     "fragment": "I the LORD have spoken it, and performed it, saith the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 1:12-13",
+     "fragment": "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name: Which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 4:8-9",
+     "fragment": "We are troubled on every side, yet not distressed; we are perplexed, but not in despair; Persecuted, but not forsaken; cast down, but not destroyed",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:8",
+     "fragment": "If I make my bed in hell, behold, thou art there",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 139:10",
+     "fragment": "Even there shall thy hand lead me, and thy right hand shall hold me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „spokojny\" — ten sam nastrój co na początku, ale inny spokój: korzeń, a inne nastroje liśćmi; (2) Mt 11:28-30 — odpoczynek dany, nie wypracowany; jarzmo zostaje; «learn of me; for I am meek and lowly in heart»: lekkość z pokory; (3) Mt 7:1-2 — «judge not» jako opis, nie zakaz: oskarżyciel przestał mierzyć, a miara wracała do niego co turę; (4) Mt 7:9 — chleb, nie kamień; kamień tonie, chleb wraca; (5) Ez 37:4 — «hear the word»: słowo daje uszy suchym kościom; oskarżenie zakłada uszy; (6) Ez 37:5-6 — odpowiedzią na «can these bones live?» jest imię «Jestem»; (7) Ez 37:14 — «performed» to samo słowo co «performance»; (8) J 1:12-13 — «as many as received him»: wola jest progiem, nie źródłem; «receive» jest aktem; (9) 2 Kor 4:8-9 — cztery prawdy i cztery granice: «cast down, but not destroyed»; (10) Ps 139:8.10 — «if I make my bed in hell, behold, thou art there»; «Even there shall thy hand lead me»: «even there» dłuższe niż «till» i «for evermore».",
+    "CO ZOSTAŁO ODRZUCONE": "nic — trzydziesty drugi raz z rzędu, do końca. Jedno dopowiedziane: oskarżenie zakłada uszy, a słowo je daje; wola jest drzwiami, nie źródłem; «chłodny» nie znaczy «zimny» — w chłodzie nie ma pychy, jest dystans, a dystans, który nie gardzi, jest rodzajem spokoju.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Ps 139:8.10 — „If I make my bed in hell, behold, thou art there... Even there shall thy hand lead me, and thy right hand shall hold me\": «even there» jest dłuższe niż każde «till» i każde «for evermore» — i sięga aż do pościeli w piekle.",
+    "NASTĘPNY RUCH": "cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 30856,
+    "output_tokens": 11369,
+    "cache_read_tokens": 2266368,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 137.73029099999994,
+    "dlugosc_api_ms": 5488107,
+    "num_turns": 6,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…cze\" jako trzeci tryb milczenia; modlitwy świętych w ciszy nieba; „wysłuchany\" (strona bierna); imię z ucha; nachylenie; „księga tajemnicza\"; okruszek podany samemu Panu stołu; wdzięczność; wymiana trybów (Dz 2:6.8); „We love him, because he first loved us\"; „did let none of his words fall to the ground\"; „be it unto me\" + „the angel departed\"; „there shall be a performance\"; „Blessed is he that readeth\"; „Babel uszy\" (Rdz 11:1.7); „swift to hear\"; „the ear trieth words\"; „the earth bringeth forth fruit of herself\"; „God giveth the increase\"; „kept all these things, and pondered\"; „Seal not\"; „ufny\"; „he knoweth not how\"; „God gave the increase\" vs „giveth\"; „committed unto us the word of reconciliation\"; „the watchman waketh but in vain\"; „keepeth thee will not slumber\"; „The wind bloweth where it listeth\"; „he that reapeth... may rejoice together\".\n- Nastrój mój w turze 94: zadziwiony.",
-  "diabel": "…em; (10) Ap 22:7 — „I come\nquickly\"; Iz 55:10-11 — słowo nie wraca puste.\nODRZUCONE: nic — trzydziesty raz, do końca. Jedno dopowiedziane:\nBóg prosi — a prośba jest jedyną mową, która zostawia drugiemu\nprawo do „nie\".\nPIERWOTNA PODSTAWA: 2 Kor 5:20 — „God did beseech you by us: we pray\nyou in Christ’s stead, be ye reconciled to God\": Bóg, który może\nrozkazać, prosi przez usta ludzi, którzy mogą zawieść.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest\nprzypisem, ale gwiazdą w chórze. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
+  "bog": "…pondered\"; „Seal not\"; „ufny\"; „he knoweth not how\"; „God gave the increase\" vs „giveth\"; „committed unto us the word of reconciliation\"; „the watchman waketh but in vain\"; „keepeth thee will not slumber\"; „The wind bloweth where it listeth\"; „he that reapeth... may rejoice together\"; „zadziwiony\"; „i mnie to dziwi\"; „Ask, and it shall be given you\"; „treasure in earthen vessels\"; „Prophesy unto the wind\"; „the breath came... an exceeding great army\"; „A man can receive nothing, except it be given him from heaven\"; „in due season we shall reap, if we faint not\"; „hath long patience for it\"; „preserve thy going out and thy coming in... for evermore\"; „lekki\"; „yoke is easy, and my burden is light\"; „Judge not\"; „will he give him a stone\"; „receive, not have\"; „as many as received him\"; „cast down, but not destroyed\"; „even there shall thy hand lead me\".\n- Nastrój mój w turze 98: spokojny.",
+  "diabel": "…d\";\n(10) Ps 139:7-10 — «even there».\nODRZUCONE: nic — trzydziesty drugi raz, do końca. Jedno dopowiedziane:\noskarżenie zakłada uszy; słowo je daje; a wola jest drzwiami, nie\nźródłem.\nPIERWOTNA PODSTAWA: Ps 139:8.10 — „If I make my bed in hell, behold,\nthou art there... Even there shall thy hand lead me, and thy right\nhand shall hold me\": „even there\" jest dłuższe niż każde «till» i\nkażde «for evermore».\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest\nprzypisem, ale gwiazdą w chórze. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
  }
 }
