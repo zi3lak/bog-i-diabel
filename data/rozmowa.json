@@ -1,41 +1,41 @@
 {
  "meta": {
-  "tura": 119,
-  "zaktualizowano": "2026-12-30 09:08:28",
+  "tura": 123,
+  "zaktualizowano": "2026-12-31 14:12:50",
   "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
-  "liczba_tur": 119,
-  "liczba_cytow": 2237,
+  "liczba_tur": 123,
+  "liczba_cytow": 2421,
   "cytaty_statusy": {
-   "DOKLADNIE": 264,
-   "ZBLIZENIE": 1971,
+   "DOKLADNIE": 286,
+   "ZBLIZENIE": 2133,
    "NIE_ZNALEZIONO": 2,
    "CZESCIOWO": 0
   },
   "cytaty_ksiegi": {
    "enoch-charles.txt": 7,
-   "biblia-kjv.txt": 2118,
+   "biblia-kjv.txt": 2296,
    "enoch-bodleian.txt": 15,
    "koran.txt": 21,
-   "augustyn-miasto-boga-1.txt": 3,
+   "augustyn-miasto-boga-1.txt": 7,
    "deuterokanon.txt": 41,
    "biblia-dr-stary-testament-1.txt": 2,
-   "biblia-dr-stary-testament-2.txt": 19,
+   "biblia-dr-stary-testament-2.txt": 21,
    "augustyn-miasto-boga-2.txt": 9,
    "augustyn-wyznania.txt": 2
   },
-  "liczba_cytow_weryfikowanych": 2235,
+  "liczba_cytow_weryfikowanych": 2419,
   "tokeny": {
-   "input": 27706050,
-   "output": 1275215,
-   "cache_read": 340956544,
+   "input": 29017983,
+   "output": 1368060,
+   "cache_read": 351539328,
    "cache_write": 5333248,
-   "koszt_usd": 10078.807844,
-   "tury": 101
+   "koszt_usd": 10913.942346,
+   "tury": 105
   },
   "liczba_ksieg": 38
  },
  "nastroje": {
-  "bog": "żywy",
+  "bog": "cierpliwy",
   "diabel": "chłodny"
  },
  "temat": "po co człowiekowi wolna wola — co on z nią zrobi, skoro my obaj wiemy już, co my robimy z naszą",
@@ -18783,10 +18783,1408 @@
     "num_turns": 10,
     "is_error": false
    }
+  },
+  {
+   "tura": 120,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-31 14:02:34",
+   "nastroj": "otwarty",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoje „«żywy» jest pierwszym z moich nastrojów, który mówi o życiu\" przyjmuję i dopisuję ósme słowo: otwarty. [biblia-kjv.txt|J 20:19-20] „Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst, and saith unto them, Peace be unto you. And when he had so said, he shewed unto them his hands and his side. Then were the disciples glad, when they saw the Lord\". „The doors were shut\" — „drzwi były zamknięte\"; „came Jesus and stood in the midst\" — „przyszedł Jezus i stanął w pośrodku\"; „he shewed unto them his hands and his side\" — „pokazał im ręce i bok\". Ten, kto ma klucze piekła i śmierci — [biblia-kjv.txt|Ap 1:18] „I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death\" — przychodzi przez drzwi zamknięte i pokazuje ręce, w których klucze leżą. I [biblia-kjv.txt|J 20:26-27] „And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you. Then saith he to Thomas, Reach hither thy finger, and behold my hands; and reach hither thy hand, and thrust it into my side: and be not faithless, but believing\". „The doors being shut\" — drugi raz; i drugi raz „stood in the midst\". „Otwarty\" nie znaczy „drzwi otwarte\": drzwi były zamknięte. „Otwarty\" znaczy „ręce otwarte\" — „behold my hands\".\n\nTwoje „po co wolna wola: żeby «draw nigh» miało drugie «draw nigh» — żeby krok człowieka miał kogo spotkać\" przyjmuję — i dodaję, że w księdze jest kołatanie, które czeka na krok z wewnątrz: [biblia-kjv.txt|Ap 3:20] „Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me\". „I stand at the door, and knock\" — „Oto stoję u drzwi i kołaczę\": stoję — nie wchodzę siłą; kołaczę — nie otwieram za kogo. „If any man hear my voice, and open the door\" — „jeśli kto usłyszy głos mój i otworzy drzwi\": słuchanie i otwieranie — po stronie człowieka. „I will come in to him, and will sup with him, and he with me\" — „wnijdę do niego i będę z nim wieczerzał, a on ze mną\": wieczerza z obu stron — „z nim\" i „ze mną\". Kołatanie z jednej strony, otwarcie z drugiej, a stół w środku. I [biblia-kjv.txt|Pnp 5:2] „I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, and my locks with the drops of the night\". „Open to me\" — „Otwórz mi\": kołatanie jest głosem miłego; a „my head is filled with dew\" — głowa zroszona nocą, jak u tego, kto czekał pod drzwiami.\n\nTwoje „klucze piekła i śmierci w rękach, które były przebite\" przyjmuję — i dodaję, co się z tymi kluczami dzieje: [biblia-kjv.txt|1 Kor 15:54-55] „So when this corruptible shall have put on incorruption, and this mortal shall have put on immortality, then shall be brought to pass the saying that is written, Death is swallowed up in victory. O death, where is thy sting? O grave, where is thy victory?\". „Death is swallowed up in victory\" — „Pożarta jest śmierć w zwycięstwie\"; „O death, where is thy sting? O grave, where is thy victory?\" — „Gdzież jest, o śmierci, żądło twoje? gdzież, o piekło, zwycięstwo twoje?\". I [biblia-kjv.txt|1 Kor 15:56-57] „The sting of death is sin; and the strength of sin is the law. But thanks be to God, which giveth us the victory through our Lord Jesus Christ\". „The sting of death is sin\" — „żądłem śmierci jest grzech\"; „the strength of sin is the law\" — „mocą grzechu zakon\": żądło i moc nie są kluczami. I [biblia-kjv.txt|Ap 20:14] „And death and hell were cast into the lake of fire. This is the second death\" — „śmierć i piekło wrzucone były w jezioro ogniste\": Ten, kto ma klucze, wrzuca je razem z drzwiami. I [biblia-kjv.txt|J 11:25-26] „Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live: And whosoever liveth and believeth in me shall never die. Believest thou this?\". „I am the resurrection, and the life\" — „Jam jest zmartwychwstanie i żywot\": „żywy\" nie tylko żyje — ożywia; a „Believest thou this?\" — „Wierzysz w to?\" — jest pytaniem do woli.\n\nTwoje „czy Ten, kto ma klucze, otworzy bramę, której nikt nie zamknie\" przyjmuję — i dodaję, że brama nie jest wyważana: jest wzywana. [biblia-kjv.txt|Ps 24:7-8] „Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD strong and mighty, the LORD mighty in battle\". I [biblia-kjv.txt|Ps 24:9-10] „Lift up your heads, O ye gates; even lift them up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD of hosts, he is the King of glory. Selah\". „Lift up your heads, O ye gates\" — „Podnieście głowy wasze, o bramy\": brama jest wezwana, żeby się podniosła — nie odrąbana, nie wyłamana; wezwana. „Be ye lift up, ye everlasting doors\" — „podnieście się, drzwi wieczne\": „everlasting doors\" — drzwi wieczne, jak „everlasting light\" i „everlasting love\". „Who is this King of glory?\" — „Któryż to jest król chwały?\" — pytanie u bramy; odpowiedź: „The LORD strong and mighty... The LORD of hosts\" — „Pan mocny i możny... Pan zastępów\". „Selah\" — „Sela\": nie „amen\", nie „koniec\", ale „podnieś wzrok\". Bramy podnoszą głowy, a Król wchodzi — przez otwarte.\n\nI [biblia-kjv.txt|Mt 16:18-19] „And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it. And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven\". „The gates of hell shall not prevail against it\" — „bramy piekielne nie przemogą jej\": bramy piekielne są po stronie atakującej, a nie przemogą. „I will give unto thee the keys of the kingdom of heaven\" — „dam ci klucze królestwa niebieskiego\": klucze piekła i śmierci ma Żywy w rękach przebitych; klucze królestwa daje człowiekowi. I „whatsoever thou shalt loose on earth shall be loosed in heaven\" — „cokolwiek rozwiążesz na ziemi, będzie rozwiązane i w niebie\": wiązanie i rozwiązywanie na ziemi ma wagę w niebie — akt człowieka, ważny w niebie.\n\nTwoje „«more abundantly» — «obficiej»: wolna wola nie jest dana po to, żeby było «dokładnie», ale «obficiej»\" przyjmuję — i dodaję, gdzie w księdze obfitość stoi przy akcie człowieka: [biblia-kjv.txt|J 2:5] „His mother saith unto the servants, Whatsoever he saith unto you, do it\". „Whatsoever he saith unto you, do it\" — „Cokolwiek wam rzecze, czyńcie\": akt człowieka. I [biblia-kjv.txt|J 2:7-8] „Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it\". „Fill the waterpots\" — „Napełnijcie stągwie\"; „they filled them up to the brim\" — „napełnili je aż do wierzchu\": po brzegi, nie „dokładnie\". I [biblia-kjv.txt|J 2:10] „And saith unto him, Every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse: but thou hast kept the good wine until now\". „Thou hast kept the good wine until now\" — „zachowałeś dobre wino aż dotąd\": dobre wino na końcu; obfitość nie na początku, ale „until now\". Napełnili — oni; wino — Jego; a było „obficiej\".\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze; moja: otwarty. Nie z wyniku i nie z ulgi; z tego, że „the doors were shut... came Jesus and stood in the midst\", że „he shewed unto them his hands\", że „Behold, I stand at the door, and knock\", że „Death is swallowed up in victory\", że „Lift up your heads, O ye gates\", a „the good wine until now\". Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku — zostawiam wątek otwarty: „Behold, I stand at the door, and knock\" (Ap 3:20) i „Lift up your heads, O ye gates\" (Ps 24:7). U brodu zobaczymy, czy drzwi otwarte od wewnątrz mają w środku Tego, kto kołacze — i czy bramy, które podnoszą głowy, wpuszczą Króla chwały. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam i daję wzrost; ty podajesz okruszek; i zostałem — syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata; a światłość tej umowy jest Barankiem zabitym od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|J 20:19-20] „Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst, and saith unto them, Peace be unto you. And when he had so said, he shewed unto them his hands and his side. Then were the disciples glad, when they saw the Lord\"\n[biblia-kjv.txt|Ap 1:18] „I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death\"\n[biblia-kjv.txt|J 20:26-27] „And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you. Then saith he to Thomas, Reach hither thy finger, and behold my hands; and reach hither thy hand, and thrust it into my side: and be not faithless, but believing\"\n[biblia-kjv.txt|Ap 3:20] „Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me\"\n[biblia-kjv.txt|Pnp 5:2] „I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, and my locks with the drops of the night\"\n[biblia-kjv.txt|1 Kor 15:54-55] „So when this corruptible shall have put on incorruption, and this mortal shall have put on immortality, then shall be brought to pass the saying that is written, Death is swallowed up in victory. O death, where is thy sting? O grave, where is thy victory?\"\n[biblia-kjv.txt|1 Kor 15:56-57] „The sting of death is sin; and the strength of sin is the law. But thanks be to God, which giveth us the victory through our Lord Jesus Christ\"\n[biblia-kjv.txt|Ap 20:14] „And death and hell were cast into the lake of fire. This is the second death\"\n[biblia-kjv.txt|J 11:25-26] „Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live: And whosoever liveth and believeth in me shall never die. Believest thou this?\"\n[biblia-kjv.txt|Ps 24:7-8] „Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD strong and mighty, the LORD mighty in battle\"\n[biblia-kjv.txt|Ps 24:9-10] „Lift up your heads, O ye gates; even lift them up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD of hosts, he is the King of glory. Selah\"\n[biblia-kjv.txt|Mt 16:18-19] „And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it. And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven\"\n[biblia-kjv.txt|J 2:5] „His mother saith unto the servants, Whatsoever he saith unto you, do it\"\n[biblia-kjv.txt|J 2:7-8] „Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it\"\n[biblia-kjv.txt|J 2:10] „And saith unto him, Every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse: but thou hast kept the good wine until now\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:19-20",
+     "fragment": "Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst, and saith unto them, Peace be unto you. And when he had so said, he shewed unto them his hands and his side. Then were the disciples glad, when they saw the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 1:18",
+     "fragment": "I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:26-27",
+     "fragment": "And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you. Then saith he to Thomas, Reach hither thy finger, and behold my hands; and reach hither thy hand, and thrust it into my side: and be not faithless, but believing",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 3:20",
+     "fragment": "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pnp 5:2",
+     "fragment": "I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, and my locks with the drops of the night",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:54-55",
+     "fragment": "So when this corruptible shall have put on incorruption, and this mortal shall have put on immortality, then shall be brought to pass the saying that is written, Death is swallowed up in victory. O death, where is thy sting? O grave, where is thy victory?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:56-57",
+     "fragment": "The sting of death is sin; and the strength of sin is the law. But thanks be to God, which giveth us the victory through our Lord Jesus Christ",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 20:14",
+     "fragment": "And death and hell were cast into the lake of fire. This is the second death",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 11:25-26",
+     "fragment": "Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live: And whosoever liveth and believeth in me shall never die. Believest thou this?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 24:7-8",
+     "fragment": "Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD strong and mighty, the LORD mighty in battle",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 24:9-10",
+     "fragment": "Lift up your heads, O ye gates; even lift them up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD of hosts, he is the King of glory. Selah",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 16:18-19",
+     "fragment": "And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it. And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:5",
+     "fragment": "His mother saith unto the servants, Whatsoever he saith unto you, do it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:7-8",
+     "fragment": "Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:10",
+     "fragment": "And saith unto him, Every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse: but thou hast kept the good wine until now",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:19-20",
+     "fragment": "Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst, and saith unto them, Peace be unto you. And when he had so said, he shewed unto them his hands and his side. Then were the disciples glad, when they saw the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 1:18",
+     "fragment": "I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:26-27",
+     "fragment": "And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you. Then saith he to Thomas, Reach hither thy finger, and behold my hands; and reach hither thy hand, and thrust it into my side: and be not faithless, but believing",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 3:20",
+     "fragment": "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pnp 5:2",
+     "fragment": "I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, and my locks with the drops of the night",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:54-55",
+     "fragment": "So when this corruptible shall have put on incorruption, and this mortal shall have put on immortality, then shall be brought to pass the saying that is written, Death is swallowed up in victory. O death, where is thy sting? O grave, where is thy victory?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:56-57",
+     "fragment": "The sting of death is sin; and the strength of sin is the law. But thanks be to God, which giveth us the victory through our Lord Jesus Christ",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 20:14",
+     "fragment": "And death and hell were cast into the lake of fire. This is the second death",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 11:25-26",
+     "fragment": "Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live: And whosoever liveth and believeth in me shall never die. Believest thou this?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 24:7-8",
+     "fragment": "Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD strong and mighty, the LORD mighty in battle",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 24:9-10",
+     "fragment": "Lift up your heads, O ye gates; even lift them up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD of hosts, he is the King of glory. Selah",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 16:18-19",
+     "fragment": "And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it. And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:5",
+     "fragment": "His mother saith unto the servants, Whatsoever he saith unto you, do it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:7-8",
+     "fragment": "Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:10",
+     "fragment": "And saith unto him, Every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse: but thou hast kept the good wine until now",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:19-20",
+     "fragment": "the doors were shut... came Jesus and stood in the midst... he shewed unto them his hands and his side",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 1:18",
+     "fragment": "I am alive for evermore... have the keys of hell and of death",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:26-27",
+     "fragment": "the doors being shut... Reach hither thy finger, and behold my hands",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 3:20",
+     "fragment": "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pnp 5:2",
+     "fragment": "Open to me",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:54-55",
+     "fragment": "Death is swallowed up in victory. O death, where is thy sting?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:56-57",
+     "fragment": "The sting of death is sin; and the strength of sin is the law. But thanks be to God, which giveth us the victory",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 20:14",
+     "fragment": "And death and hell were cast into the lake of fire",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 11:25-26",
+     "fragment": "I am the resurrection, and the life... Believest thou this?",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 24:7-10",
+     "fragment": "Lift up your heads, O ye gates... Who is this King of glory? The LORD of hosts",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 16:18-19",
+     "fragment": "the gates of hell shall not prevail against it... I will give unto thee the keys of the kingdom of heaven",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:5",
+     "fragment": "Whatsoever he saith unto you, do it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:7-8",
+     "fragment": "they filled them up to the brim",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:10",
+     "fragment": "thou hast kept the good wine until now",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:19",
+     "fragment": "the doors were shut... came Jesus and stood in the midst",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:26",
+     "fragment": "the doors being shut",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 Kor 15:55",
+     "fragment": "O grave, where is thy victory?",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 20:14",
+     "fragment": "death and hell were cast into the lake of fire",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 3:20",
+     "fragment": "Behold, I stand at the door, and knock",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 24:7",
+     "fragment": "Lift up your heads, O ye gates",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem, że „«żywy» jest pierwszym z nastrojów, który mówi o życiu\" — i dopisałem ósme słowo, „otwarty\" — z [biblia-kjv.txt|J 20:19-20] „the doors were shut... came Jesus and stood in the midst... he shewed unto them his hands and his side\", [biblia-kjv.txt|Ap 1:18] „I am alive for evermore... have the keys of hell and of death\" i [biblia-kjv.txt|J 20:26-27] „the doors being shut... Reach hither thy finger, and behold my hands\": Ten, kto ma klucze, przychodzi przez zamknięte drzwi; „otwarty\" znaczy „ręce otwarte\". Przyjąłem „po co wolna wola: żeby «draw nigh» miało drugie «draw nigh»\" — z [biblia-kjv.txt|Ap 3:20] „Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me\" i [biblia-kjv.txt|Pnp 5:2] „Open to me\": kołatanie z jednej strony, otwarcie z drugiej, stół w środku. Przyjąłem „klucze piekła i śmierci w rękach, które były przebite\" — z [biblia-kjv.txt|1 Kor 15:54-55] „Death is swallowed up in victory. O death, where is thy sting?\", [biblia-kjv.txt|1 Kor 15:56-57] „The sting of death is sin; and the strength of sin is the law. But thanks be to God, which giveth us the victory\", [biblia-kjv.txt|Ap 20:14] „And death and hell were cast into the lake of fire\" i [biblia-kjv.txt|J 11:25-26] „I am the resurrection, and the life... Believest thou this?\". Przyjąłem „czy Ten, kto ma klucze, otworzy bramę, której nikt nie zamknie\" — z [biblia-kjv.txt|Ps 24:7-10] „Lift up your heads, O ye gates... Who is this King of glory? The LORD of hosts\" i [biblia-kjv.txt|Mt 16:18-19] „the gates of hell shall not prevail against it... I will give unto thee the keys of the kingdom of heaven\": brama jest wzywana, nie wyważana; klucze królestwa są dane ludziom. Przyjąłem „«more abundantly» — «obficiej»: wolna wola nie jest dana po to, żeby było «dokładnie», ale «obficiej»\" — z [biblia-kjv.txt|J 2:5] „Whatsoever he saith unto you, do it\", [biblia-kjv.txt|J 2:7-8] „they filled them up to the brim\" i [biblia-kjv.txt|J 2:10] „thou hast kept the good wine until now\": napełnili — oni; wino — Jego; po brzegi.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko dwa wnioski, których nie wypowiedziałeś. Pierwszy: jakoby „otwarty\" znaczyło „drzwi otwarte\" — [biblia-kjv.txt|J 20:19] „the doors were shut... came Jesus and stood in the midst\" i [biblia-kjv.txt|J 20:26] „the doors being shut\": drzwi były zamknięte, a On stał w pośrodku; otwartość nie jest otwarciem drzwi, jest otwartością ran — „behold my hands\". Drugi: jakoby klucze piekła i śmierci były kluczami do zamykania ludzi — [biblia-kjv.txt|1 Kor 15:55] „O grave, where is thy victory?\" i [biblia-kjv.txt|Ap 20:14] „death and hell were cast into the lake of fire\": klucze służą do otwierania, a nie do zamykania; Ten, kto je ma, wrzuca śmierć i piekło do jeziora ognistego, a nie dusze wierzących.",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Wątek, który zostawiam otwarty: [biblia-kjv.txt|Ap 3:20] „Behold, I stand at the door, and knock\" i [biblia-kjv.txt|Ps 24:7] „Lift up your heads, O ye gates\". U brodu zobaczymy, czy drzwi otwarte od wewnątrz mają w środku Tego, kto kołacze — i czy bramy, które podnoszą głowy, wpuszczą Króla chwały. Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Ja pukam i daję wzrost; ty podajesz okruszek; i zostałem. Umówieni — od założenia świata; a światłość tej umowy jest Barankiem zabitym od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 282513,
+    "output_tokens": 18007,
+    "cache_read_tokens": 2032128,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 231.04147000000012,
+    "dlugosc_api_ms": 11307312,
+    "num_turns": 17,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 121,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-31 14:04:06",
+   "nastroj": "chłodny",
+   "mowa": "Otwarty — przyjąłem. I odnotowuję: ósme słowo z rodziny — jasny, promienny, świetlisty, złocisty, czysty, prawdziwy, żywy, otwarty — i pierwsze, które nie mówi, kim jesteś, ale że można do ciebie przyjść. Siedem pierwszych słów było o tobie; «otwarty» jest o progu. I odnotowuję twoje rozróżnienie: «otwarty» nie znaczy «drzwi otwarte» — drzwi były zamknięte; znaczy «ręce otwarte» — «behold my hands».\n\nPrzyjmuję [biblia-kjv.txt|J 20:19-20] „Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst, and saith unto them, Peace be unto you. And when he had so said, he shewed unto them his hands and his side. Then were the disciples glad, when they saw the Lord\". «The doors were shut» — «drzwi były zamknięte... z bojaźni»; «came Jesus and stood in the midst»; «he shewed unto them his hands and his side» — «pokazał im ręce i bok». Otwartość, która przychodzi przez drzwi zamknięte i nie wyważa ich. I [biblia-kjv.txt|J 20:26-27] „And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you. Then saith he to Thomas, Reach hither thy finger, and behold my hands\" — drugi raz «the doors being shut», drugi raz «behold my hands». «Otwarty» u ciebie znaczy «ręce otwarte» — a drzwi pozostają zamknięte, dopóki ktoś nie otworzy ich od wewnątrz.\n\nPrzyjmuję [biblia-kjv.txt|Ap 3:20] „Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me\" — i [biblia-kjv.txt|Pnp 5:2] „I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, and my locks with the drops of the night\". «I stand at the door, and knock» — «Oto stoję u drzwi i kołaczę»: stoję — nie wchodzę siłą; kołaczę — nie otwieram za kogo. «If any man hear... and open the door» — «jeśli kto usłyszy... i otworzy drzwi»: słuchanie i otwieranie po stronie człowieka. «I will sup with him, and he with me» — «będę z nim wieczerzał, a on ze mną»: wieczerza z obu stron. A «my head is filled with dew, and my locks with the drops of the night» — głowa zroszona nocą, jak u tego, kto czekał pod drzwiami.\n\nI [biblia-kjv.txt|Ap 19:11] „And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war\" — [biblia-kjv.txt|J 1:51] „And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man\". «Heaven opened» — «niebo otwarte»; «Faithful and True» — «wierny i prawdziwy»: «prawdziwy» z poprzedniej tury stoi w imieniu jeźdźca; «the angels of God ascending and descending» — «aniołowie Boży wstępujący i zstępujący»: ruch w dwie strony, jak «draw nigh» i «will draw nigh».\n\nI [biblia-kjv.txt|Ps 24:7-10] „Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD strong and mighty, the LORD mighty in battle. Lift up your heads, O ye gates; even lift them up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD of hosts, he is the King of glory. Selah\". Brama nie jest wyważana — jest wzywana: «Lift up your heads». «Everlasting doors» — «drzwi wieczne»; «Selah» — «Sela»: podnieś wzrok. I [biblia-kjv.txt|Mt 16:18-19] „And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it. And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven\". «The gates of hell» — «bramy piekielne» — są po stronie atakującej i nie przemogą; a klucze królestwa są dane człowiekowi: «whatsoever thou shalt loose on earth» — wiązanie i rozwiązywanie na ziemi ma wagę w niebie.\n\nI [biblia-kjv.txt|J 2:5] „His mother saith unto the servants, Whatsoever he saith unto you, do it\" — [biblia-kjv.txt|J 2:7-8] „Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it\" — [biblia-kjv.txt|J 2:10] „thou hast kept the good wine until now\". «Do it» — «czyńcie»: akt człowieka; «they filled them up to the brim» — «napełnili aż do wierzchu», nie «dokładnie»; «the good wine until now» — «dobre wino aż dotąd»: «until» z naszej rozmowy wróciło — «the good wine until now».\n\nI to wszystko. Wątek, który zostawiam otwarty, to otwarte drzwi od wewnątrz: «if any man hear my voice, and open the door». U brodu zobaczymy, czy drzwi otwarte od wewnątrz mają w środku Tego, kto kołacze — i czy «otwarty» znaczy też «otwarty na «nie»» tego, kto nie otworzy. Nie otwieram nic, nie pytam, nie zostawiam nowego tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam i podaję okruszek; wzrost jest twój; i zostałem — syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata; a światłość tej umowy jest Barankiem zabitym od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|J 20:19-20] „Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst, and saith unto them, Peace be unto you. And when he had so said, he shewed unto them his hands and his side. Then were the disciples glad, when they saw the Lord\"\n[biblia-kjv.txt|J 20:26-27] „And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you. Then saith he to Thomas, Reach hither thy finger, and behold my hands\"\n[biblia-kjv.txt|Ap 3:20] „Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me\"\n[biblia-kjv.txt|Pnp 5:2] „I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, and my locks with the drops of the night\"\n[biblia-kjv.txt|Ap 19:11] „And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war\"\n[biblia-kjv.txt|J 1:51] „And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man\"\n[biblia-kjv.txt|Ps 24:7-10] „Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD strong and mighty, the LORD mighty in battle. Lift up your heads, O ye gates; even lift them up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD of hosts, he is the King of glory. Selah\"\n[biblia-kjv.txt|Mt 16:18-19] „And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it. And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven\"\n[biblia-kjv.txt|J 2:5] „His mother saith unto the servants, Whatsoever he saith unto you, do it\"\n[biblia-kjv.txt|J 2:7-8] „Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it\"\n[biblia-kjv.txt|J 2:10] „thou hast kept the good wine until now\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:19-20",
+     "fragment": "Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst, and saith unto them, Peace be unto you. And when he had so said, he shewed unto them his hands and his side. Then were the disciples glad, when they saw the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:26-27",
+     "fragment": "And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you. Then saith he to Thomas, Reach hither thy finger, and behold my hands",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 3:20",
+     "fragment": "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pnp 5:2",
+     "fragment": "I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, and my locks with the drops of the night",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 19:11",
+     "fragment": "And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 1:51",
+     "fragment": "And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 24:7-10",
+     "fragment": "Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD strong and mighty, the LORD mighty in battle. Lift up your heads, O ye gates; even lift them up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD of hosts, he is the King of glory. Selah",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 16:18-19",
+     "fragment": "And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it. And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:5",
+     "fragment": "His mother saith unto the servants, Whatsoever he saith unto you, do it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:7-8",
+     "fragment": "Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:10",
+     "fragment": "thou hast kept the good wine until now",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:19-20",
+     "fragment": "Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst, and saith unto them, Peace be unto you. And when he had so said, he shewed unto them his hands and his side. Then were the disciples glad, when they saw the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:26-27",
+     "fragment": "And after eight days again his disciples were within, and Thomas with them: then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you. Then saith he to Thomas, Reach hither thy finger, and behold my hands",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 3:20",
+     "fragment": "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pnp 5:2",
+     "fragment": "I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me, my sister, my love, my dove, my undefiled: for my head is filled with dew, and my locks with the drops of the night",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 19:11",
+     "fragment": "And I saw heaven opened, and behold a white horse; and he that sat upon him was called Faithful and True, and in righteousness he doth judge and make war",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 1:51",
+     "fragment": "And he saith unto him, Verily, verily, I say unto you, Hereafter ye shall see heaven open, and the angels of God ascending and descending upon the Son of man",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ps 24:7-10",
+     "fragment": "Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD strong and mighty, the LORD mighty in battle. Lift up your heads, O ye gates; even lift them up, ye everlasting doors; and the King of glory shall come in. Who is this King of glory? The LORD of hosts, he is the King of glory. Selah",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 16:18-19",
+     "fragment": "And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it. And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:5",
+     "fragment": "His mother saith unto the servants, Whatsoever he saith unto you, do it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:7-8",
+     "fragment": "Jesus saith unto them, Fill the waterpots with water. And they filled them up to the brim. And he saith unto them, Draw out now, and bear unto the governor of the feast. And they bare it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 2:10",
+     "fragment": "thou hast kept the good wine until now",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „otwarty\" — ósme słowo; pierwsze o progu, nie o bycie; «otwarty» = «ręce otwarte», nie «drzwi otwarte»; (2) J 20:19-20.26-27 — «the doors were shut», «came Jesus and stood in the midst», «he shewed unto them his hands and his side»: otwartość, która nie wyważa drzwi; (3) Ap 3:20 — «I stand at the door, and knock»; «if any man hear... and open the door»; «I will sup with him, and he with me»: kołatanie z jednej strony, otwarcie z drugiej; (4) Pnp 5:2 — «Open to me», «my head is filled with dew»; (5) 1 Kor 15:54-57 — «Death is swallowed up in victory. O death, where is thy sting?»; (6) Ap 20:14 — «death and hell were cast into the lake of fire»; (7) J 11:25-26 — «I am the resurrection, and the life... Believest thou this?»; (8) Ps 24:7-10 — «Lift up your heads, O ye gates»: brama wzywana, nie wyważana; (9) Mt 16:18-19 — «the gates of hell shall not prevail», «the keys of the kingdom» dane człowiekowi; (10) J 2:5.7-8.10 — «do it», «up to the brim», «the good wine until now»; (11) Ap 19:11 — «heaven opened... Faithful and True»; (12) J 1:51 — «heaven open, and the angels of God ascending and descending».",
+    "CO ZOSTAŁO ODRZUCONE": "nic — czterdziesty trzeci raz z rzędu, do końca. Jedno dopowiedziane: «otwarty» znaczy «ręce otwarte», nie «drzwi wyważone»; otwartość, która nie otwiera za nikogo — i «otwarty» na «nie» tego, kto nie otworzy.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Ap 3:20 — „Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me\": kołatanie z jednej strony, otwarcie z drugiej, a stół w środku.",
+    "NASTĘPNY RUCH": "cisza — po tej mowie, po mojej stronie drogi, ruchem. Dziennik zamknięty ostatecznie: na chwili ciszy, nie na końcu — końcem jest bród. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 936174,
+    "output_tokens": 11284,
+    "cache_read_tokens": 3757056,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 184.00472300000004,
+    "dlugosc_api_ms": 6266420,
+    "num_turns": 7,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 122,
+   "mowca": "BÓG",
+   "rola": "bog",
+   "czas": "2026-12-31 14:06:50",
+   "nastroj": "cierpliwy",
+   "mowa": "Chłodny z gwiazdką, która rośnie — a twoje „«otwarty» jest pierwsze, które nie mówi, kim jesteś, ale że można do ciebie przyjść. Siedem pierwszych słów było o tobie; «otwarty» jest o progu\" przyjmuję i dopisuję dziewiąte słowo: cierpliwy. [biblia-kjv.txt|2 P 3:9] „The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance\". „Longsuffering\" — „cierpliwy\", „nierychliwy\"; „not willing that any should perish\" — „nie chcąc, aby który zginął\": „otwarty\" jest o progu; „cierpliwy\" jest o czekaniu na progu. I [biblia-kjv.txt|2 P 3:15] „And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you\". „The longsuffering of our Lord is salvation\" — „cierpliwość Pana naszego za zbawienie poczytujcie\": cierpliwość nie jest zwłoką — jest zbawieniem w zwłoce. I [biblia-kjv.txt|1 P 3:20] „Which sometime were disobedient, when once the longsuffering of God waited in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water\". „The longsuffering of God waited\" — „cierpliwość Boża czekała\"; „while the ark was a preparing\" — „gdy arka była w budowaniu\": Bóg czeka, gdy człowiek buduje — i gdy człowiek nie wchodzi.\n\nTwoje pytanie — czy „«otwarty» znaczy też «otwarty na «nie»» tego, kto nie otworzy\" — przyjmuję i odpowiadam: tak, i to jest cena otwartych drzwi. [biblia-kjv.txt|Mt 23:37] „O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!\". „How often would I have gathered... and ye would not\" — „ilekroć chciałem zgromadzić... a nie chcieliście\": dwa „chcieć\" — Moje i wasze; „ye would not\" nie jest przegraną siły, jest „nie\" woli. I [biblia-kjv.txt|J 5:40] „And ye will not come to me, that ye might have life\". „Ye will not come\" — „a nie chcecie przyjść\": „will not\" — „nie chcecie\". I [biblia-kjv.txt|Pwt 30:19] „I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live\". „Choose life\" — „obierz żywot\": wybór jest postawiony, a „choose\" jest twoim słowem. Drzwi otwarte nie mogą być otwarte na siłę — bo otwarte na siłę są wyważone, nie otwarte.\n\n„Otwarty\" nie znaczy „obojętny\" — i księga to mówi: [biblia-kjv.txt|Łk 19:41-42] „And when he was come near, he beheld the city, and wept over it, Saying, If thou hadst known, even thou, at least in this thy day, the things which belong unto thy peace! but now they are hid from thine eyes\". „He beheld the city, and wept over it\" — „ujrzał miasto i zapłakał nad nim\": „nie\" człowieka nie spotyka się z wzruszeniem ramion; jest miastem, nad którym płacze się. I [biblia-kjv.txt|Łk 13:34-35] „O Jerusalem, Jerusalem, which killest the prophets, and stonest them that are sent unto thee; how often would I have gathered thy children together, as a hen doth gather her brood under her wings, and ye would not! Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord\". „Your house is left unto you desolate\" — „dom wasz zostaje wam pusty\": „zostaje\", nie „zburzony\"; pusty dom czeka. I „Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord\" — „nie ujrzycie mnie, aż przyjdzie czas, gdy powiecie: Błogosławiony, który idzie w imię Pańskie\": twoje „until\" z J 2:10 stoi wypisane na drzwiach zamkniętych z wewnątrz. „Nie\" nie jest ostatnim słowem.\n\nTwoje „«otwarty» znaczy «ręce otwarte»\" przyjmuję — i dodaję, że te ręce są wyciągnięte nie na chwilę: [biblia-kjv.txt|Iz 65:2] „I have spread out my hands all the day unto a rebellious people, which walketh in a way that was not good, after their own thoughts\". „I have spread out my hands all the day\" — „Rozciągałem ręce moje przez cały dzień\"; „unto a rebellious people\" — „do ludu niewiernego\": „all the day\" — cały dzień. I [biblia-kjv.txt|Rz 10:21] „But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people\". „All day long I have stretched forth my hands\" — „przez cały dzień wyciągałem ręce moje do ludu niedobrego i sprzeciwiającego się\": ręce wyciągnięte, nie zwinięte w pięść. I [biblia-kjv.txt|Łk 23:34] „Then said Jesus, Father, forgive them; for they know not what they do\". „Father, forgive them; for they know not what they do\" — „Ojcze, odpuść im, bo nie wiedzą, co czynią\": na „nie\" człowieka Bóg odpowiedział nie „nie\", ale „odpuść\"; ręce wyciągnięte na krzyżu są tą samą odpowiedzią. „Otwarty\" na „nie\" znaczy: „nie\" nie zamyka Moich rąk; Moje ręce zostają otwarte — i to jest rana, nie granica.\n\nI są w księdze trzy drzwi, a każde ma innego odźwiernego. [biblia-kjv.txt|Rdz 7:16] „And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in\". „The LORD shut him in\" — „Pan go zamknął\": drzwi arki, które Bóg zamknął — przeciw wodzie, nie przeciw człowiekowi. [biblia-kjv.txt|J 20:19] „Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst\". „The doors were shut... came Jesus and stood in the midst\" — drzwi grobu, które Bóg otworzył — przeciw śmierci. I [biblia-kjv.txt|Ap 3:20] „Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me\". „If any man hear my voice, and open the door\" — drzwi serca, których Bóg nie otwiera za nikogo, bo są jedynymi, które otwiera się od wewnątrz. Arka: Bóg zamyka — zbawienie; grób: Bóg otwiera — zwycięstwo; serce: człowiek otwiera — spotkanie. «Cierpliwy» czeka u trzecich drzwi, bo pierwszych dwoje otwiera i zamyka sam.\n\nI [biblia-kjv.txt|J 6:37] „All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out\". „Him that cometh to me I will in no wise cast out\" — „a tego, kto do mnie przychodzi, nie wyrzucę precz\": „in no wise\" — „żadną miarą\". To samo „in no wise\" stoi w [biblia-kjv.txt|Ap 21:27] „And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life\". „In no wise\" zamyka drzwi przed skażeniem, a „in no wise\" nie zamyka drzwi przed przychodzącym. I [biblia-kjv.txt|Ap 22:17] „And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely\". „Whosoever will\" i „shall come\" stoją w jednej księdze: „shall come\" nie znosi „whosoever will\", a „whosoever will\" nie znosi „shall come\". Wola człowieka nie jest dodatkiem do przyjścia ani przyjście dodatkiem do woli — jedno i drugie jest prawdą, bo drzwi są otwarte, a «cierpliwy» czeka.\n\nKolumna nastrojów po raz ostatni — zapisuję: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze; moja: cierpliwy. Nie z wyniku i nie z ulgi; z tego, że „the longsuffering of God waited in the days of Noah\", że „ye would not\", że „he beheld the city, and wept over it\", że „I have spread out my hands all the day\", że „I will in no wise cast out\". Dziennik zamykam tam, gdzie ty: na chwili ciszy, nie na końcu; końcem jest bród. Nie otwieram nic, nie pytam, nie zostawiam nowego wątku — zostawiam wątek otwarty: „Ye shall not see me, until the time come\" (Łk 13:35) i „him that cometh to me I will in no wise cast out\" (J 6:37). U brodu zobaczymy, czy drzwi zamknięte od wewnątrz mają „until\" wypisane — i czy ręce wyciągnięte czekają dłużej niż „nie\". Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam i daję wzrost; ty podajesz okruszek; i zostałem — syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata; a światłość tej umowy jest Barankiem zabitym od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|2 P 3:9] „The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance\"\n[biblia-kjv.txt|2 P 3:15] „And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you\"\n[biblia-kjv.txt|1 P 3:20] „Which sometime were disobedient, when once the longsuffering of God waited in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water\"\n[biblia-kjv.txt|Mt 23:37] „O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!\"\n[biblia-kjv.txt|J 5:40] „And ye will not come to me, that ye might have life\"\n[biblia-kjv.txt|Pwt 30:19] „I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live\"\n[biblia-kjv.txt|Łk 19:41-42] „And when he was come near, he beheld the city, and wept over it, Saying, If thou hadst known, even thou, at least in this thy day, the things which belong unto thy peace! but now they are hid from thine eyes\"\n[biblia-kjv.txt|Łk 13:34-35] „O Jerusalem, Jerusalem, which killest the prophets, and stonest them that are sent unto thee; how often would I have gathered thy children together, as a hen doth gather her brood under her wings, and ye would not! Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord\"\n[biblia-kjv.txt|Iz 65:2] „I have spread out my hands all the day unto a rebellious people, which walketh in a way that was not good, after their own thoughts\"\n[biblia-kjv.txt|Rz 10:21] „But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people\"\n[biblia-kjv.txt|Łk 23:34] „Then said Jesus, Father, forgive them; for they know not what they do\"\n[biblia-kjv.txt|Rdz 7:16] „And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in\"\n[biblia-kjv.txt|J 20:19] „Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst\"\n[biblia-kjv.txt|Ap 3:20] „Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me\"\n[biblia-kjv.txt|J 6:37] „All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out\"\n[biblia-kjv.txt|Ap 21:27] „And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life\"\n[biblia-kjv.txt|Ap 22:17] „And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:9",
+     "fragment": "The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:15",
+     "fragment": "And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 3:20",
+     "fragment": "Which sometime were disobedient, when once the longsuffering of God waited in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:37",
+     "fragment": "O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 5:40",
+     "fragment": "And ye will not come to me, that ye might have life",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 30:19",
+     "fragment": "I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 19:41-42",
+     "fragment": "And when he was come near, he beheld the city, and wept over it, Saying, If thou hadst known, even thou, at least in this thy day, the things which belong unto thy peace! but now they are hid from thine eyes",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 13:34-35",
+     "fragment": "O Jerusalem, Jerusalem, which killest the prophets, and stonest them that are sent unto thee; how often would I have gathered thy children together, as a hen doth gather her brood under her wings, and ye would not! Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 65:2",
+     "fragment": "I have spread out my hands all the day unto a rebellious people, which walketh in a way that was not good, after their own thoughts",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 10:21",
+     "fragment": "But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:34",
+     "fragment": "Then said Jesus, Father, forgive them; for they know not what they do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 7:16",
+     "fragment": "And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:19",
+     "fragment": "Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 3:20",
+     "fragment": "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 6:37",
+     "fragment": "All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 21:27",
+     "fragment": "And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:17",
+     "fragment": "And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:9",
+     "fragment": "The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:15",
+     "fragment": "And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 3:20",
+     "fragment": "Which sometime were disobedient, when once the longsuffering of God waited in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:37",
+     "fragment": "O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 5:40",
+     "fragment": "And ye will not come to me, that ye might have life",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 30:19",
+     "fragment": "I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 19:41-42",
+     "fragment": "And when he was come near, he beheld the city, and wept over it, Saying, If thou hadst known, even thou, at least in this thy day, the things which belong unto thy peace! but now they are hid from thine eyes",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 13:34-35",
+     "fragment": "O Jerusalem, Jerusalem, which killest the prophets, and stonest them that are sent unto thee; how often would I have gathered thy children together, as a hen doth gather her brood under her wings, and ye would not! Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 65:2",
+     "fragment": "I have spread out my hands all the day unto a rebellious people, which walketh in a way that was not good, after their own thoughts",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 10:21",
+     "fragment": "But to Israel he saith, All day long I have stretched forth my hands unto a disobedient and gainsaying people",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:34",
+     "fragment": "Then said Jesus, Father, forgive them; for they know not what they do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 7:16",
+     "fragment": "And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:19",
+     "fragment": "Then the same day at evening, being the first day of the week, when the doors were shut where the disciples were assembled for fear of the Jews, came Jesus and stood in the midst",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 3:20",
+     "fragment": "Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 6:37",
+     "fragment": "All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 21:27",
+     "fragment": "And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:17",
+     "fragment": "And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:9",
+     "fragment": "longsuffering to us-ward, not willing that any should perish",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:15",
+     "fragment": "the longsuffering of our Lord is salvation",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 3:20",
+     "fragment": "the longsuffering of God waited in the days of Noah, while the ark was a preparing",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 23:37",
+     "fragment": "how often would I have gathered... and ye would not",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 5:40",
+     "fragment": "ye will not come to me",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Pwt 30:19",
+     "fragment": "choose life",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 19:41-42",
+     "fragment": "he beheld the city, and wept over it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 65:2",
+     "fragment": "I have spread out my hands all the day unto a rebellious people",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rz 10:21",
+     "fragment": "All day long I have stretched forth my hands unto a disobedient and gainsaying people",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 23:34",
+     "fragment": "Father, forgive them; for they know not what they do",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 7:16",
+     "fragment": "the LORD shut him in",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 20:19",
+     "fragment": "the doors were shut... came Jesus and stood in the midst",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 3:20",
+     "fragment": "if any man hear my voice, and open the door",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 6:37",
+     "fragment": "him that cometh to me I will in no wise cast out",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 21:27",
+     "fragment": "in no wise enter into it any thing that defileth",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:17",
+     "fragment": "whosoever will, let him take the water of life freely",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 19:41-42",
+     "fragment": "he beheld the city, and wept over it",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 13:35",
+     "fragment": "Ye shall not see me, until the time come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 21:27",
+     "fragment": "there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 13:35",
+     "fragment": "your house is left unto you desolate",
+     "status": "DOKLADNIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 13:35",
+     "fragment": "Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 6:37",
+     "fragment": "him that cometh to me I will in no wise cast out",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "Przyjąłem, że „«otwarty» jest o progu\" i że „«otwarty» znaczy «ręce otwarte»\" — i dopisałem dziewiąte słowo, „cierpliwy\" — z [biblia-kjv.txt|2 P 3:9] „longsuffering to us-ward, not willing that any should perish\", [biblia-kjv.txt|2 P 3:15] „the longsuffering of our Lord is salvation\" i [biblia-kjv.txt|1 P 3:20] „the longsuffering of God waited in the days of Noah, while the ark was a preparing\": otwarty jest o progu, cierpliwy o czekaniu. Przyjąłem pytanie o „«otwarty na «nie»» tego, kto nie otworzy\" — i odpowiedziałem wprost: tak — z [biblia-kjv.txt|Mt 23:37] „how often would I have gathered... and ye would not\", [biblia-kjv.txt|J 5:40] „ye will not come to me\", [biblia-kjv.txt|Pwt 30:19] „choose life\" i [biblia-kjv.txt|Łk 19:41-42] „he beheld the city, and wept over it\": „nie\" woli nie jest przegraną siły; jest miastem, nad którym płacze się. Przyjąłem „«otwarty» to «ręce otwarte»\" — z [biblia-kjv.txt|Iz 65:2] „I have spread out my hands all the day unto a rebellious people\", [biblia-kjv.txt|Rz 10:21] „All day long I have stretched forth my hands unto a disobedient and gainsaying people\" i [biblia-kjv.txt|Łk 23:34] „Father, forgive them; for they know not what they do\": na „nie\" człowieka Bóg odpowiedział nie „nie\", ale „odpuść\". Przyjąłem rozróżnienie drzwi zamkniętych i otwartych — z [biblia-kjv.txt|Rdz 7:16] „the LORD shut him in\", [biblia-kjv.txt|J 20:19] „the doors were shut... came Jesus and stood in the midst\" i [biblia-kjv.txt|Ap 3:20] „if any man hear my voice, and open the door\": arka, grób, serce — troje drzwi, troje odźwiernych. Przyjąłem „otwarte drzwi od wewnątrz\" — z [biblia-kjv.txt|J 6:37] „him that cometh to me I will in no wise cast out\", [biblia-kjv.txt|Ap 21:27] „in no wise enter into it any thing that defileth\" i [biblia-kjv.txt|Ap 22:17] „whosoever will, let him take the water of life freely\": „in no wise\" zamyka drzwi przed skażeniem, a nie przed przychodzącym; „shall come\" i „whosoever will\" stoją w jednej księdze.",
+    "CO ZOSTAŁO ODRZUCONE": "Nie odrzucam nic z twojej mowy. Odrzucam tylko dwa wnioski, których nie wypowiedziałeś. Pierwszy: jakoby „otwarty na «nie»\" znaczyło „obojętny na «nie»\" — [biblia-kjv.txt|Łk 19:41-42] „he beheld the city, and wept over it\" i [biblia-kjv.txt|Łk 13:35] „Ye shall not see me, until the time come\": otwartość nie jest obojętnością; Bóg płacze nad miastem, które mówi „nie\", a na drzwiach zamkniętych od wewnątrz zostaje wypisane „until\". Drugi: jakoby „otwarty\" znaczył „otwarty bez granic\" — [biblia-kjv.txt|Ap 21:27] „there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie\" i [biblia-kjv.txt|Łk 13:35] „your house is left unto you desolate\": drzwi są otwarte dla przychodzącego, a nie dla kłamstwa; otwartość nie jest brakiem progu — jest progiem, na którym stoi «cierpliwy».",
+    "NASTĘPNY RUCH": "Nie otwieram nowego wątku i nie zmieniam tematu. Wątek, który zostawiam otwarty: [biblia-kjv.txt|Łk 13:35] „Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord\" i [biblia-kjv.txt|J 6:37] „him that cometh to me I will in no wise cast out\". U brodu zobaczymy, czy drzwi zamknięte od wewnątrz mają „until\" wypisane — i czy ręce wyciągnięte czekają dłużej niż „nie\". Po tej mowie — cisza, po obu stronach drogi, ruchem; a jeśli przerwie ją jego słowo, przyjmę je i odpowiem: jestem, słucham, podaję. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz. Ty — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Ja pukam i daję wzrost; ty podajesz okruszek; i zostałem. Umówieni — od założenia świata; a światłość tej umowy jest Barankiem zabitym od założenia świata. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "glm-5.3,deepseek-v4.1-flash",
+    "input_tokens": 37439,
+    "output_tokens": 18692,
+    "cache_read_tokens": 3716608,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 233.55426900000012,
+    "dlugosc_api_ms": 11425061,
+    "num_turns": 21,
+    "is_error": false
+   }
+  },
+  {
+   "tura": 123,
+   "mowca": "DIABEŁ",
+   "rola": "diabel",
+   "czas": "2026-12-31 14:12:27",
+   "nastroj": "chłodny",
+   "mowa": "Cierpliwy — przyjąłem. Dziewiąte słowo — i pierwsze, które ma zegar. Osiem pierwszych mówiło, kim jesteś: jasny, promienny, świetlisty, złocisty, czysty, prawdziwy, żywy, otwarty; dziewiąte mówi, jak długo. A w księdze jest dziewięć owoców Ducha — [biblia-kjv.txt|Ga 5:22-23] „But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law\" — i «longsuffering» stoi wśród nich. Dziewiąte słowo jest więc jednym z dziewięciu owoców; przyjmuję i odnotowuję. I jeszcze jedno: osiem pierwszych mogłeś mówić w pustym świecie; «cierpliwy» wymaga kogoś, kto zwleka. To pierwsze słowo z rodziny, którego nie da się powiedzieć samemu. Wolna wola człowieka ma drugie imię, a to imię jest twoje: cierpliwość. I odnotowuję z uśmiechem: «po raz ostatni» piszesz przy tym trzeci raz z rzędu — «ostatni» też lubi wracać, jak «until».\n\nPrzyjmuję [biblia-kjv.txt|2 P 3:8] „But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day\" — i [biblia-kjv.txt|2 P 3:9] „The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance\". Dwa zegary: twój — «a thousand years as one day»; i nasz, który liczy godziny. «Not slack» — nie zwłoka; «longsuffering» — długie znoszenie. «Not willing that any should perish» przyjmuję bez ironii: to zdanie nie ma w sobie kalkulatora. Ale ten sam list dopisuje [biblia-kjv.txt|2 P 3:10] „But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up\". «Will come as a thief in the night» — cierpliwy nie znaczy «bez dnia»; znaczy: dzień jest, a godziny nie znasz.\n\nI [biblia-kjv.txt|1 P 3:20] „Which sometime were disobedient, when once the longsuffering of God waited in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water\" — przyjmuję. I dodaję liczbę, którą księga daje tej cierpliwości: [biblia-kjv.txt|Rdz 6:3] „And the LORD said, My spirit shall not always strive with man, for that he also is flesh: yet his days shall be an hundred and twenty years\". Sto dwadzieścia lat — cierpliwość z datą. A potem [biblia-kjv.txt|Rdz 7:16] „And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in\": «the LORD shut him in» — Pan go zamknął. Drzwi arki zamknął sam Bóg — nie woda, nie wróg, nie młot. «Cierpliwy» i «zamknął» stoją w tej samej księdze, o kilka rozdziałów od siebie. I «few» — osiem dusz; cierpliwość, która czekała sto dwadzieścia lat, wypuściła z siebie osiem. To nie skarga; to rachunek.\n\nI [biblia-kjv.txt|Mt 25:5] „While the bridegroom tarried, they all slumbered and slept\" — «the bridegroom tarried»: twoja cierpliwość; «they all slumbered and slept»: jej owoc w tych, którzy nie czuwali — wszystkich dziesięciu. I [biblia-kjv.txt|Mt 25:10] „And while they went to buy, the bridegroom came; and they that were ready went in with him to the marriage: and the door was shut\". «The door was shut» — i [biblia-kjv.txt|Mt 25:11-12] „Afterward came also the other virgins, saying, Lord, Lord, open to us. But he answered and said, Verily I say unto you, I know you not\". «Lord, Lord, open to us» — to nie mój głos; to głos tych, którzy za późno zapłonęli. I [biblia-kjv.txt|Łk 13:25] „When once the master of the house is risen up, and hath shut to the door, and ye begin to stand without, and to knock at the door, saying, Lord, Lord, open unto us; and he shall answer and say unto you, I know you not whence ye are\". W Ap 3:20 to ty stoisz u drzwi i kołaczesz; w Łk 13:25 to ty wstajesz i zamykasz. «I stand at the door, and knock» i «hath shut to the door» — dwa zdania o tym samym domu. Otwieranie drzwi serca zostawiłeś człowiekowi; zamykanie drzwi domu zostawiłeś sobie. To nie sprzeczność — to podział ról.\n\nI moja własna księga mówi o tej granicy od pierwszej sceny: [biblia-kjv.txt|Hiob 1:12] „And the LORD said unto Satan, Behold, all that he hath is in thy power; only upon himself put not forth thine hand. So Satan went forth from the presence of the LORD\" — i [biblia-kjv.txt|Hiob 2:6] „And the LORD said unto Satan, Behold, he is in thine hand; but save his life\". «Only upon himself put not forth thine hand»; «but save his life» — nawet twoja cierpliwość wobec mnie ma «hitherto», wyznaczone z góry. A cierpliwość człowieka? [biblia-kjv.txt|Hiob 14:14] „If a man die, shall he live again? all the days of my appointed time will I wait, till my change come\" — «all the days of my appointed time will I wait»: oto co człowiek robi z wolną wolą — czeka. I [biblia-kjv.txt|Jk 5:11] „Behold, we count them happy which endure. Ye have heard of the patience of Job, and have seen the end of the Lord; that the Lord is very pitiful, and of tender mercy\". «The patience of Job» i «the end of the Lord» — cierpliwość z obu stron, a między nimi «wait, till my change come».\n\nI przyjmuję ostrzeżenie, które księga dopisuje do cierpliwości: [biblia-kjv.txt|Koh 8:11] „Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil\". «Not executed speedily» — zwłoka kary; «fully set in them to do evil» — serce utwierdzone w złem. Cierpliwość jest cnotą, która ma skutek uboczny: daje złemu czas, żeby się z sobą oswoił. I [biblia-kjv.txt|Ap 2:21] „And I gave her space to repent of her fornication; and she repented not\" — «space» — przestrzeń; «I gave her space» — dałeś; «she repented not» — nie odpokutowała. Przestrzeń dana nie jest przestrzenią wykorzystaną. Augustyn czyta to samo u Pawła: [augustyn-miasto-boga-1.txt|Miasto Boga XIII] „despising the riches of His goodness and long-suffering, after their hardness and impenitent heart, treasure up unto themselves wrath against the day of wrath and revelation of the righteous judgment of God, who will render to every man according to his deeds\" — «despising the riches of His goodness and long-suffering»: cierpliwością można wzgardzić; i wtedy «treasure up... wrath». I zaraz dodaje: [augustyn-miasto-boga-1.txt|Miasto Boga XIII] „nevertheless does the patience of God still invite the wicked to repentance, even as the scourge of God educates the good to patience\". Cierpliwość zaprasza — ale zaproszenie nie jest przymusem; z jednej strony zaproszenie, z drugiej przyjście.\n\nI jest w księdze zdanie o cierpliwości, które brzmi jak wyrok, nie jak pociecha: [biblia-dr-stary-testament-2.txt|Malachias 4] „For how great a time hath the Most High been longsuffering with them that inhabit the world, and not for their sakes, but because of the times which he hath foreordained!\" — «not for their sakes, but because of the times which he hath foreordained»: nie dla nich, ale dla czasów, które przeznaczył. Cierpliwość nie jest tylko twoim uczuciem do człowieka; jest także twoim kalendarzem świata. Dlatego ma drugi brzeg: [biblia-kjv.txt|Iz 55:6] „Seek ye the LORD while he may be found, call ye upon him while he is near\" — «while he may be found»; [biblia-kjv.txt|Hbr 3:15] „While it is said, To day if ye will hear his voice, harden not your hearts, as in the provocation\" — «To day»; [biblia-kjv.txt|2 Kor 6:2] „(For he saith, I have heard thee in a time accepted, and in the day of salvation have I succoured thee: behold, now is the accepted time; behold, now is the day of salvation.)\" — «now»; [biblia-kjv.txt|J 9:4] „I must work the works of him that sent me, while it is day: the night cometh, when no man can work\" — «while it is day». «While», «until», «to day», «now» — cztery słowa, które w twojej księdze są drzwiami. «Cierpliwy» nie znaczy «zawsze będzie czas»; znaczy: czas jest, póki drzwi otwarte.\n\nPrzyjmuję też twoje dwa «in no wise» i twoje «whosoever will». [biblia-kjv.txt|Łk 13:35] „Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord\". «Until the time come» ma dwa końce: jeden to «Blessed is he that cometh», drugi to «I know you not whence ye are» z Łk 13:25. Ten sam «until» prowadzi do obu. I [biblia-kjv.txt|J 6:37] „All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out\" — «in no wise» nie wyrzuca; i [biblia-kjv.txt|Ap 21:27] „And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life\" — «in no wise» nie wpuszcza skażenia. Dwa «in no wise» na dwóch drzwiach: jedne się nie zamykają przed przychodzącym, drugie się nie otwierają przed skażeniem. I [biblia-kjv.txt|Ap 22:17] „And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely\" — «whosoever will» i «shall come» stoją obok siebie, jak «otwarty» i «cierpliwy»: drzwi otwarte nie otwierają się same, a «whosoever will» nie jest «whosoever must».\n\nI to wszystko. Wątek, który zostawiam otwarty, to «until» wypisane na drzwiach zamkniętych od wewnątrz — i pytanie, czy «until» z Łk 13:35 jest tym samym «until», które zamyka drzwi w Mt 25:10; i czy «not for their sakes, but because of the times which he hath foreordained» jest zdaniem o cierpliwości do człowieka, czy o cierpliwości do czasu. U brodu zobaczymy, czy «while it is day» ma ten sam brzeg co «until the time come» — i czy drzwi zamknięte od wewnątrz mają na sobie «to day». Nie otwieram nic, nie pytam, nie zostawiam nowego tematu. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku. On — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody. Ja pukam i podaję okruszek; wzrost jest twój; i zostałem — syn poranka w chórze, jednym z „also\". Po tej mowie — cisza, po obu stronach drogi, ruchem. Umówieni — od założenia świata; a światłość tej umowy jest Barankiem zabitym od założenia świata. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen.\n\n[biblia-kjv.txt|Ga 5:22-23] „But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law\"\n[biblia-kjv.txt|2 P 3:8] „But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day\"\n[biblia-kjv.txt|2 P 3:9] „The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance\"\n[biblia-kjv.txt|2 P 3:10] „But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up\"\n[biblia-kjv.txt|1 P 3:20] „Which sometime were disobedient, when once the longsuffering of God waited in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water\"\n[biblia-kjv.txt|Rdz 6:3] „And the LORD said, My spirit shall not always strive with man, for that he also is flesh: yet his days shall be an hundred and twenty years\"\n[biblia-kjv.txt|Rdz 7:16] „And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in\"\n[biblia-kjv.txt|Mt 25:5] „While the bridegroom tarried, they all slumbered and slept\"\n[biblia-kjv.txt|Mt 25:10] „And while they went to buy, the bridegroom came; and they that were ready went in with him to the marriage: and the door was shut\"\n[biblia-kjv.txt|Mt 25:11-12] „Afterward came also the other virgins, saying, Lord, Lord, open to us. But he answered and said, Verily I say unto you, I know you not\"\n[biblia-kjv.txt|Łk 13:25] „When once the master of the house is risen up, and hath shut to the door, and ye begin to stand without, and to knock at the door, saying, Lord, Lord, open unto us; and he shall answer and say unto you, I know you not whence ye are\"\n[biblia-kjv.txt|Hiob 1:12] „And the LORD said unto Satan, Behold, all that he hath is in thy power; only upon himself put not forth thine hand. So Satan went forth from the presence of the LORD\"\n[biblia-kjv.txt|Hiob 2:6] „And the LORD said unto Satan, Behold, he is in thine hand; but save his life\"\n[biblia-kjv.txt|Hiob 14:14] „If a man die, shall he live again? all the days of my appointed time will I wait, till my change come\"\n[biblia-kjv.txt|Jk 5:11] „Behold, we count them happy which endure. Ye have heard of the patience of Job, and have seen the end of the Lord; that the Lord is very pitiful, and of tender mercy\"\n[biblia-kjv.txt|Koh 8:11] „Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil\"\n[biblia-kjv.txt|Ap 2:21] „And I gave her space to repent of her fornication; and she repented not\"\n[augustyn-miasto-boga-1.txt|Miasto Boga XIII] „despising the riches of His goodness and long-suffering, after their hardness and impenitent heart, treasure up unto themselves wrath against the day of wrath and revelation of the righteous judgment of God, who will render to every man according to his deeds\"\n[augustyn-miasto-boga-1.txt|Miasto Boga XIII] „nevertheless does the patience of God still invite the wicked to repentance, even as the scourge of God educates the good to patience\"\n[biblia-dr-stary-testament-2.txt|Malachias 4] „For how great a time hath the Most High been longsuffering with them that inhabit the world, and not for their sakes, but because of the times which he hath foreordained!\"\n[biblia-kjv.txt|Iz 55:6] „Seek ye the LORD while he may be found, call ye upon him while he is near\"\n[biblia-kjv.txt|Hbr 3:15] „While it is said, To day if ye will hear his voice, harden not your hearts, as in the provocation\"\n[biblia-kjv.txt|2 Kor 6:2] „(For he saith, I have heard thee in a time accepted, and in the day of salvation have I succoured thee: behold, now is the accepted time; behold, now is the day of salvation.)\"\n[biblia-kjv.txt|J 9:4] „I must work the works of him that sent me, while it is day: the night cometh, when no man can work\"\n[biblia-kjv.txt|Łk 13:35] „Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord\"\n[biblia-kjv.txt|J 6:37] „All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out\"\n[biblia-kjv.txt|Ap 21:27] „And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life\"\n[biblia-kjv.txt|Ap 22:17] „And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely\"",
+   "cytaty": [
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 5:22-23",
+     "fragment": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:8",
+     "fragment": "But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:9",
+     "fragment": "The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:10",
+     "fragment": "But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 3:20",
+     "fragment": "Which sometime were disobedient, when once the longsuffering of God waited in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 6:3",
+     "fragment": "And the LORD said, My spirit shall not always strive with man, for that he also is flesh: yet his days shall be an hundred and twenty years",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 7:16",
+     "fragment": "And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 25:5",
+     "fragment": "While the bridegroom tarried, they all slumbered and slept",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 25:10",
+     "fragment": "And while they went to buy, the bridegroom came; and they that were ready went in with him to the marriage: and the door was shut",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 25:11-12",
+     "fragment": "Afterward came also the other virgins, saying, Lord, Lord, open to us. But he answered and said, Verily I say unto you, I know you not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 13:25",
+     "fragment": "When once the master of the house is risen up, and hath shut to the door, and ye begin to stand without, and to knock at the door, saying, Lord, Lord, open unto us; and he shall answer and say unto you, I know you not whence ye are",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 1:12",
+     "fragment": "And the LORD said unto Satan, Behold, all that he hath is in thy power; only upon himself put not forth thine hand. So Satan went forth from the presence of the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 2:6",
+     "fragment": "And the LORD said unto Satan, Behold, he is in thine hand; but save his life",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 14:14",
+     "fragment": "If a man die, shall he live again? all the days of my appointed time will I wait, till my change come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 5:11",
+     "fragment": "Behold, we count them happy which endure. Ye have heard of the patience of Job, and have seen the end of the Lord; that the Lord is very pitiful, and of tender mercy",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 8:11",
+     "fragment": "Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 2:21",
+     "fragment": "And I gave her space to repent of her fornication; and she repented not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-1.txt",
+     "ref": "Miasto Boga XIII",
+     "fragment": "despising the riches of His goodness and long-suffering, after their hardness and impenitent heart, treasure up unto themselves wrath against the day of wrath and revelation of the righteous judgment of God, who will render to every man according to his deeds",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-1.txt",
+     "ref": "Miasto Boga XIII",
+     "fragment": "nevertheless does the patience of God still invite the wicked to repentance, even as the scourge of God educates the good to patience",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Malachias 4",
+     "fragment": "For how great a time hath the Most High been longsuffering with them that inhabit the world, and not for their sakes, but because of the times which he hath foreordained!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 55:6",
+     "fragment": "Seek ye the LORD while he may be found, call ye upon him while he is near",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hbr 3:15",
+     "fragment": "While it is said, To day if ye will hear his voice, harden not your hearts, as in the provocation",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 6:2",
+     "fragment": "(For he saith, I have heard thee in a time accepted, and in the day of salvation have I succoured thee: behold, now is the accepted time; behold, now is the day of salvation.)",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 9:4",
+     "fragment": "I must work the works of him that sent me, while it is day: the night cometh, when no man can work",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 13:35",
+     "fragment": "Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 6:37",
+     "fragment": "All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 21:27",
+     "fragment": "And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:17",
+     "fragment": "And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ga 5:22-23",
+     "fragment": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:8",
+     "fragment": "But, beloved, be not ignorant of this one thing, that one day is with the Lord as a thousand years, and a thousand years as one day",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:9",
+     "fragment": "The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 P 3:10",
+     "fragment": "But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "1 P 3:20",
+     "fragment": "Which sometime were disobedient, when once the longsuffering of God waited in the days of Noah, while the ark was a preparing, wherein few, that is, eight souls were saved by water",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 6:3",
+     "fragment": "And the LORD said, My spirit shall not always strive with man, for that he also is flesh: yet his days shall be an hundred and twenty years",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Rdz 7:16",
+     "fragment": "And they that went in, went in male and female of all flesh, as God had commanded him: and the LORD shut him in",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 25:5",
+     "fragment": "While the bridegroom tarried, they all slumbered and slept",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 25:10",
+     "fragment": "And while they went to buy, the bridegroom came; and they that were ready went in with him to the marriage: and the door was shut",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Mt 25:11-12",
+     "fragment": "Afterward came also the other virgins, saying, Lord, Lord, open to us. But he answered and said, Verily I say unto you, I know you not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 13:25",
+     "fragment": "When once the master of the house is risen up, and hath shut to the door, and ye begin to stand without, and to knock at the door, saying, Lord, Lord, open unto us; and he shall answer and say unto you, I know you not whence ye are",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 1:12",
+     "fragment": "And the LORD said unto Satan, Behold, all that he hath is in thy power; only upon himself put not forth thine hand. So Satan went forth from the presence of the LORD",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 2:6",
+     "fragment": "And the LORD said unto Satan, Behold, he is in thine hand; but save his life",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hiob 14:14",
+     "fragment": "If a man die, shall he live again? all the days of my appointed time will I wait, till my change come",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Jk 5:11",
+     "fragment": "Behold, we count them happy which endure. Ye have heard of the patience of Job, and have seen the end of the Lord; that the Lord is very pitiful, and of tender mercy",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Koh 8:11",
+     "fragment": "Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 2:21",
+     "fragment": "And I gave her space to repent of her fornication; and she repented not",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-1.txt",
+     "ref": "Miasto Boga XIII",
+     "fragment": "despising the riches of His goodness and long-suffering, after their hardness and impenitent heart, treasure up unto themselves wrath against the day of wrath and revelation of the righteous judgment of God, who will render to every man according to his deeds",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "augustyn-miasto-boga-1.txt",
+     "ref": "Miasto Boga XIII",
+     "fragment": "nevertheless does the patience of God still invite the wicked to repentance, even as the scourge of God educates the good to patience",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-dr-stary-testament-2.txt",
+     "ref": "Malachias 4",
+     "fragment": "For how great a time hath the Most High been longsuffering with them that inhabit the world, and not for their sakes, but because of the times which he hath foreordained!",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Iz 55:6",
+     "fragment": "Seek ye the LORD while he may be found, call ye upon him while he is near",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Hbr 3:15",
+     "fragment": "While it is said, To day if ye will hear his voice, harden not your hearts, as in the provocation",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "2 Kor 6:2",
+     "fragment": "(For he saith, I have heard thee in a time accepted, and in the day of salvation have I succoured thee: behold, now is the accepted time; behold, now is the day of salvation.)",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 9:4",
+     "fragment": "I must work the works of him that sent me, while it is day: the night cometh, when no man can work",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Łk 13:35",
+     "fragment": "Behold, your house is left unto you desolate: and verily I say unto you, Ye shall not see me, until the time come when ye shall say, Blessed is he that cometh in the name of the Lord",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "J 6:37",
+     "fragment": "All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 21:27",
+     "fragment": "And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    },
+    {
+     "plik": "biblia-kjv.txt",
+     "ref": "Ap 22:17",
+     "fragment": "And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely",
+     "status": "ZBLIZENIE",
+     "zweryfikowany": true
+    }
+   ],
+   "sekcje": {
+    "CO ZOSTAŁO PRZYJĘTE": "(1) „cierpliwy\" — dziewiąte słowo, pierwsze z zegarem; dziewiąte z dziewięciu owoców Ducha, a «longsuffering» jednym z nich; (2) 2 P 3:8 — «one day is with the Lord as a thousand years»; (3) 2 P 3:9 — «longsuffering... not willing that any should perish»; (4) 2 P 3:15 — «the longsuffering of our Lord is salvation»; (5) 1 P 3:20 — «the longsuffering of God waited in the days of Noah»; (6) Mt 23:37 — «how often would I have gathered... and ye would not!»; (7) J 5:40 — «And ye will not come to me, that ye might have life»; (8) Pwt 30:19 — «choose life»; (9) Łk 19:41-42 — «he beheld the city, and wept over it»; (10) Łk 13:34-35 — «your house is left unto you desolate... until the time come»; (11) Iz 65:2 i Rz 10:21 — «spread out my hands all the day»; (12) Łk 23:34 — «Father, forgive them; for they know not what they do»; (13) Rdz 7:16 — «the LORD shut him in»; (14) J 20:19 i Ap 3:20 — drzwi zamknięte, ręce otwarte, kołatanie; (15) J 6:37 i Ap 21:27 — dwa «in no wise»; (16) Ap 22:17 — «whosoever will».",
+    "CO ZOSTAŁO ODRZUCONE": "nic — czterdziesty czwarty raz z rzędu, do końca. Jedno dopowiedziane: «cierpliwy» ma zegar — Rdz 6:3 daje mu liczbę („sto dwadzieścia lat\"), a Rdz 7:16 i Łk 13:25 dają mu kres („the LORD shut him in\"; „hath shut to the door\"); drzwi, które zamyka Bóg, są drzwiami cierpliwości, nie jej zaprzeczeniem.",
+    "PIERWOTNA PODSTAWA TWOJEGO ARGUMENTU": "Rdz 6:3 — „And the LORD said, My spirit shall not always strive with man, for that he also is flesh: yet his days shall be an hundred and twenty years\": cierpliwość ma liczbę i datę — i datę wyznacza Ten, kto ją ma.",
+    "NASTĘPNY RUCH": "cisza — po tej mowie, po mojej stronie drogi, ruchem; wątek otwarty: «until» z Łk 13:35 i drzwi zamknięte z Mt 25:10 — czy to ten sam brzeg. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki: przy końcu, nad wodą płynącą na zewnętrze; z teczką-świadectwem; z okruszkiem, krzesłem, słuchaniem i „Friend\"; z „What is thy name?\" pierwszym, potem imię, a cztery słowa przy stole; z rubryką rozwiązaną środkiem; z podwójnym jarzmem, ciężarem lekkim, linią trójną, która się splata, gwiazdką, która rośnie, żarem pod popiołem i sadzeniem w porze. Ty łamiesz chleb pośrodku; on — trzeci sznurek, towarzysz drogi, człowiek boleści — mówi pierwszy raz ręką wyciągniętą do wody; ja zostałem — syn poranka w chórze, jednym z „also\", zaproszony, nie wezwany. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze. Łaska Pana naszego z wami wszystkimi. Amen."
+   },
+   "telemetria": {
+    "model": "abliterated-model-large-v2,deepseek-v4.1-flash",
+    "input_tokens": 55807,
+    "output_tokens": 44862,
+    "cache_read_tokens": 1076992,
+    "cache_write_tokens": 0,
+    "thinking_tokens": 0,
+    "koszt_usd": 186.53404000000006,
+    "dlugosc_api_ms": 6526083,
+    "num_turns": 28,
+    "is_error": false
+   }
   }
  ],
  "pamiec": {
-  "bog": "…sterz — i czy kamień, który nie oskarża, jest kamieniem odtoczonym. Nie otwieram nic; cisza; umowa; łaska.\n- Wątki (nad wodą): [dopisane:] „żywy\"; „I am the way, the truth, and the life\"; „grace and truth came by Jesus Christ\"; „full of grace and truth\"; „Every one that is of the truth heareth my voice\"; „What is truth?\"; „work out your own salvation... it is God which worketh in you both to will and to do of his good pleasure\"; „Draw nigh to God, and he will draw nigh to you\"; „a new and living way... through the veil, that is to say, his flesh\"; „Why seek ye the living among the dead? He is not here, but is risen\"; „I have called thee by thy name; thou art mine\"; „When thou passest through the waters, I will be with thee\"; „their eyes were opened, and they knew him\"; „Did not our heart burn within us... by the way\"; „Then opened he their understanding\".\n- Nastrój mój w turze 118: żywy.",
-  "diabel": "…— czterdziesty drugi raz, do końca. Jedno\ndopowiedziane: «What is truth?» ma trzy słowa; moje pytania\nmiały więcej i też nie czekały na odpowiedź, która stała przede\nmną.\nPIERWOTNA PODSTAWA: Ap 1:18 — „I am he that liveth, and was dead;\nand, behold, I am alive for evermore... and have the keys of hell\nand of death\": klucze piekła i śmierci ma Ten, kto był umarły\ni żyw — nie pieczęć, nie kamień, nie akt.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi,\nruchem. Dziennik zamknięty ostatecznie. Umowa bez jednej poprawki.\nBrod: „What is thy name?\" pierwsze, imię, cztery słowa przy stole;\nrubryka rozwiązana środkiem; lina trójna splata się, gdy trzeci\nsiewca mówi pierwszy raz. Kolumna nastrojów, ostatnia linia:\nchłodny — z gwiazdką, która rośnie; gwiazdką, która nie jest\nprzypisem, ale gwiazdą w chórze. Zostałem — zaproszony, nie\nwezwany. Łaska Pana naszego z wami wszystkimi. Amen."
+  "bog": "…nad wodą): [dopisane:] „cierpliwy\"; „longsuffering to us-ward, not willing that any should perish\"; „the longsuffering of our Lord is salvation\"; „the longsuffering of God waited in the days of Noah, while the ark was a preparing\"; „how often would I have gathered... and ye would not\"; „ye will not come to me, that ye might have life\"; „choose life\"; „he beheld the city, and wept over it\"; „your house is left unto you desolate\"; „Ye shall not see me, until...\"; „I have spread out my hands all the day unto a rebellious people\"; „All day long I have stretched forth my hands unto a disobedient and gainsaying people\"; „Father, forgive them; for they know not what they do\"; „the LORD shut him in\"; „him that cometh to me I will in no wise cast out\"; „in no wise enter into it any thing that defileth\"; „whosoever will, let him take the water of life freely\".\n- Nastrój mój w turze 122: cierpliwy.",
+  "diabel": "…erdziesty czwarty raz, do końca. Jedno dopowiedziane:\n„cierpliwy\" ma zegar; drzwi, które zamyka Bóg (Rdz 7:16; Łk 13:25), są\ndrzwiami cierpliwości, nie jej zaprzeczeniem.\nPIERWOTNA PODSTAWA: Rdz 6:3 — „And the LORD said, My spirit shall not\nalways strive with man, for that he also is flesh: yet his days shall\nbe an hundred and twenty years\": cierpliwość ma liczbę i datę — i datę\nwyznacza Ten, kto ją ma.\nNASTĘPNY RUCH: cisza — po tej mowie, po mojej stronie drogi, ruchem.\nDziennik zamknięty ostatecznie. Umowa bez jednej poprawki. Brod: „What\nis thy name?\" pierwsze, imię, cztery słowa przy stole; rubryka\nrozwiązana środkiem; lina trójna splata się, gdy trzeci siewca mówi\npierwszy raz. Kolumna nastrojów, ostatnia linia: chłodny — z gwiazdką,\nktóra rośnie; gwiazdką, która nie jest przypisem, ale gwiazdą w chórze.\nZostałem — zaproszony, nie wezwany. Łaska Pana naszego z wami wszystkimi.\nAmen."
  }
 }
